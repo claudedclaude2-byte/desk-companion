@@ -26,6 +26,17 @@ Use **Costs** to price furnishings and **Draft a client estimate** to create an 
 
 [Plan Studio walkthrough](CAPABILITIES.md#design-a-space) · [Client jobs](CAPABILITIES.md#keep-track-of-client-jobs) · [Proposed Pilot and Pro options](CAPABILITIES.md#pilot-and-pro)
 
+## When a client changes a deadline
+
+Imagine a client moves delivery of the revised plan from May to June. Attach the updated PDF or select the email and ask **“Find commitments in these files.”** Check the original sentence, the name and the proposed date. Choose the matching open job, review the change and save. The history keeps the previous deadline.
+
+- **Show clients** groups each client's jobs and separates open estimates by currency.
+- **Show workload** shows who has several deadlines on the same day and which requests still need an owner.
+- **Open purchasing** compares two offers for the quantity still needed after counting stock.
+- **Assign via Team** drafts a task for a paired PC. The colleague can accept it and return a completion note. Review the note before adding it to the job.
+
+[See an example deadline change](docs/deadline-change.png) · [Compare estimate revisions](docs/revisions.png) · [Preview a room in 3D](docs/room-preview.png)
+
 ## An example from the front desk
 
 A supplier calls to change a delivery. The office needs to know whether the contract allows the change, who is available and what to tell the customer.

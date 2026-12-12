@@ -72,6 +72,14 @@ The evidence workflow accepts selected document files, up to 24 MiB of originals
 
 The layout parser recognizes common English, German and Serbian terms. The optional local model can interpret more complex briefs. **Ask about plan** uses drawing details and a bounded page text excerpt. Verify dimensions, quantities and real-world clearances. This is a concept tool for planning and discussion. Structural work, construction drawings and compliance require professional review.
 
+### Preview the room in 3D
+
+Choose **3D** under the drawing, including while comparing a proposed layout. Drag to orbit, use the arrow keys to look around, pan and zoom, or reset the view. **Back to 2D** returns to the editable drawing. The compact widget gives the preview the full drawing area.
+
+[View a fictional eight-desk office](docs/room-preview.png)
+
+The preview uses drawn or generated objects. Trace an uploaded plan first and calibrate a known distance before relying on scale. Heights are approximate. A background scan, freehand marks, labels and measurements stay in the 2D view. Use the preview to discuss a concept. It cannot verify clearances or construction requirements.
+
 ## Keep track of client jobs
 
 > New job Reception refit
@@ -84,6 +92,41 @@ Start a job for the active project or draft one from Plan Studio. Choose a check
 
 [View a fictional draft estimate with an unpriced line](docs/draft-estimate.png)
 
+## Review commitments
+
+Choose **Review commitments** or ask **“Find commitments in these files.”** With a highlighted passage, the assistant checks only that passage. Otherwise it checks the selected documents or messages. You can also paste meeting or call notes into **Client jobs → Commitments**.
+
+1. Read the source sentence and page. Common requests and deadlines in English, German, Serbian and Russian can suggest a name or date. Check the source date before using a relative term such as *tomorrow*. Ambiguous dates can stay blank.
+2. Compare any suggested match with open jobs. Choose an existing job yourself or draft a new one. Similar wording can refer to different clients.
+3. Review the owner, next step, date and quoted text under **Internal notes**. **Save job** retains that text even after the attachment expires. Closing the review clears pasted notes. Job data is separate from chat history.
+4. In **Office**, use **Draft job** on an appointment or callback. Check the date in the office time zone. The original calendar item and any alerts remain independent.
+
+[Review a change from May to June](docs/deadline-change.png)
+
+The local reader considers up to five selected sources, 120,000 characters and 40 suggestions per review, or up to 12,000 characters of pasted notes. It can miss unusual wording, sentences longer than 400 characters and pages without readable text. Check the originals.
+
+## Hand work to the next shift
+
+Use **Assign via Team** on a saved job to prepare a task. Inspect the title, next step, date and link code before choosing a paired PC. Remove any sensitive details from those fields. The task leaves out client, estimate, notes and attachments unless you put them in the shared text yourself. Keep the final code line intact to link the reply.
+
+The recipient can **Draft local job**, pick up the task and report completion. On the sending PC, check **Sent → Review job update** in the original project. Review the result and save the notes if appropriate. The sender still decides when to mark the job completed.
+
+This is a handoff between local copies. Each PC keeps its own records. When two windows edit the same local job, the assistant can combine changes to different fields and ask which conflicting values to keep. Review the combined draft before saving. A deleted record cannot be restored this way.
+
+## Compare estimates and prepare an invoice draft
+
+**History & revisions** keeps up to 40 activity entries and 10 estimate versions per job. Compare quantities, unit prices, currency and client details. Record an existing approval or decline once against the current revision. Changing the estimate creates a fresh revision. You can bring an older estimate back as an editable draft. Deleting a job removes its local history.
+
+[See two estimate versions](docs/revisions.png)
+
+A recorded decision is an internal note, with no message or electronic signature. **Invoice draft · CSV** requires a client, complete prices and a current approved version. It downloads line data for manual import. Prices and the single final subtotal use integer cents. Check the receiving software's fields and units before importing. Tax calculation, posting and payment collection remain outside this preview.
+
+## Check clients, deadlines and supplies
+
+- **Show clients** groups jobs by client name and shows open estimate amounts by currency. Unpriced lines stay visible. These totals cover quoted work only.
+- **Show workload** shows weekly due dates by owner, crowded dates, overdue items and undated jobs. A clear day cannot establish staff availability. Check the actual calendar before promising a visit.
+- **Open purchasing** uses the selected open jobs. Matching descriptions and currencies share stock unless you separate the lines. Check model names and units, enter stock on hand and compare two suppliers for the shortfall. Export a CSV before closing Client jobs if you need a copy. The entries are temporary and no order is placed.
+
 ## Pilot and Pro
 
 These are proposed editions. The private development build has billing turned off. Access settings and approvals still apply.
@@ -92,8 +135,8 @@ These are proposed editions. The private development build has billing turned of
 | --- | --- | --- |
 | Everyday work | Local chat, personal memory, reminders, calendar and reviewed mail | Reusable routines, scheduled reports and multi-step work |
 | Documents | Find files and check answers against selected passages | Company library, evidence dossiers, timelines and reconciliation |
-| Design | Draw, preview a first layout, trace, calibrate and save an editable plan | Alternative layouts, plan questions, furnishing budgets and spreadsheet exports |
-| Clients and teams | Track a request, owner, due date and next step | Estimate preparation from plans, team handoffs and reception workflows |
+| Design | Draw, preview a first layout, trace, calibrate and save an editable plan | Alternative layouts, 3D previews, plan questions, furnishing budgets and spreadsheet exports |
+| Clients and teams | Track a request, owner, due date and next step | Commitments, estimate revisions, invoice drafts, workload, purchasing, Team handoffs and reception |
 
 The proposed monthly option includes updates during the subscription. The proposed one-time option keeps the purchased version and includes 12 months of updates. Both would offer the same Pro tools. There is no checkout or final price. Separately configured mail or phone providers may have their own costs.
 
