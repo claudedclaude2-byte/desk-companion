@@ -80,6 +80,24 @@ Choose **3D** under the drawing, including while comparing a proposed layout. Dr
 
 The preview uses drawn or generated objects. Trace an uploaded plan first and calibrate a known distance before relying on scale. Heights are approximate. A background scan, freehand marks, labels and measurements stay in the 2D view. Use the preview to discuss a concept. It cannot verify clearances or construction requirements.
 
+### Compare layouts
+
+In **Plan Studio → Costs**, name a layout and choose **Capture**. Change the drawing or furniture prices, then capture the next option. Select two versions to compare dimensions, rooms, item counts and costs. A total difference requires complete prices in one currency. **Restore** brings an option back into the editor. Use **Undo** to reverse that step.
+
+Keep up to four options in memory for the current drawing. Opening a different drawing or page clears them. Save the editable drawing separately for each version you want to keep.
+
+## Keep project knowledge
+
+> Search knowledge for receiving
+
+Choose **Company knowledge** from the widget or **Knowledge** in Client jobs. Write a note, or highlight a passage in the document reader, choose **Ask about selection**, then **Save passage**. Review the text, give it a title and save. The note stays in the active project on this PC after the attachment session expires.
+
+Search looks for all your words across the title, body and source label. Try a shorter phrase if there are no matches. You can open these office screens in English, German, Serbian or Russian. Examples include “Öffne die Wissensdatenbank”, “Prikaži inventar” and “Покажи бронирования”.
+
+To send a copy, pair both PCs in Team. Open **Allowed recipients** on the note, select the PC and save. Select one recipient, choose **Review copy**, check the fingerprint and read the preview before choosing **Send encrypted copy**. Only the title and note text travel with the message. Check that the text itself contains nothing you want to keep private.
+
+The other desk checks Team and chooses **Review knowledge copy**. It opens as an unsaved private draft. Saving makes an independent copy. Editing or deleting your original, changing its recipient list or unpairing a PC cannot recall earlier copies.
+
 ## Keep track of client jobs
 
 > New job Reception refit
@@ -121,11 +139,17 @@ This is a handoff between local copies. Each PC keeps its own records. When two 
 
 A recorded decision is an internal note, with no message or electronic signature. **Invoice draft · CSV** requires a client, complete prices and a current approved version. It downloads line data for manual import. Prices and the single final subtotal use integer cents. Check the receiving software's fields and units before importing. Tax calculation, posting and payment collection remain outside this preview.
 
+The revision view groups changes by exact description. Moving a row does not change its quantity or cost. Expand the revision to inspect the individual unit prices. Missing prices stay unknown and different currencies remain separate.
+
+For a decimal-price CSV, open **Prepare accounting import** on the current approved estimate. Supply the invoice reference, issue date and due date. Match the column names to your software and check the preview. The downloaded file is a draft for manual import. Desk Companion does not post to your accounts.
+
 ## Check clients, deadlines and supplies
 
 - **Show clients** groups jobs by client name and shows open estimate amounts by currency. Unpriced lines stay visible. These totals cover quoted work only.
 - **Show workload** shows weekly due dates by owner, crowded dates, overdue items and undated jobs. A clear day cannot establish staff availability. Check the actual calendar before promising a visit.
-- **Open purchasing** uses the selected open jobs. Matching descriptions and currencies share stock unless you separate the lines. Check model names and units, enter stock on hand and compare two suppliers for the shortfall. Export a CSV before closing Client jobs if you need a copy. The entries are temporary and no order is placed.
+- **Show bookings** opens reservations for saved jobs. Enter a person, equipment or both and choose the start and end in local time. Reuse the same staff or equipment identifier so overlaps across projects on this PC can be detected. Release a booking separately if you delete its job. Other PCs and external calendars keep independent schedules.
+- **Show inventory** records counts, deliveries and use in the current project. Check each movement and give a reason. An uncounted item stays unknown until you count it, even if the count is zero. The screen keeps the latest 200 movements. Saving a job does not deduct stock.
+- **Open purchasing** compares two supplier offers against the selected open jobs. Matching descriptions and currencies use the saved count once. Include model names and units in the description. Separate lines require their own counts. Manual worksheet overrides and offers clear when Client jobs closes. Export a CSV if you need a copy. No order is placed.
 
 ## Pilot and Pro
 
@@ -136,7 +160,7 @@ These are proposed editions. The private development build has billing turned of
 | Everyday work | Local chat, personal memory, reminders, calendar and reviewed mail | Reusable routines, scheduled reports and multi-step work |
 | Documents | Find files and check answers against selected passages | Company library, evidence dossiers, timelines and reconciliation |
 | Design | Draw, preview a first layout, trace, calibrate and save an editable plan | Alternative layouts, 3D previews, plan questions, furnishing budgets and spreadsheet exports |
-| Clients and teams | Track a request, owner, due date and next step | Commitments, estimate revisions, invoice drafts, workload, purchasing, Team handoffs and reception |
+| Clients and teams | Track a request, owner, due date and next step | Project knowledge, commitments, estimate revisions, accounting drafts, workload, bookings, inventory, purchasing, Team handoffs and reception |
 
 The proposed monthly option includes updates during the subscription. The proposed one-time option keeps the purchased version and includes 12 months of updates. Both would offer the same Pro tools. There is no checkout or final price. Separately configured mail or phone providers may have their own costs.
 

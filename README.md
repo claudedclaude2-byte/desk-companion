@@ -37,6 +37,18 @@ Imagine a client moves delivery of the revised plan from May to June. Attach the
 
 [See an example deadline change](docs/deadline-change.png) · [Compare estimate revisions](docs/revisions.png) · [Preview a room in 3D](docs/room-preview.png)
 
+## From a plan to a delivery
+
+A client wants twelve chairs. Five are in storage. The installer also needs the van.
+
+1. In Plan Studio, open **Costs** and capture two layouts. Compare the furniture counts, check the prices and restore the version the client chose.
+2. Ask **“Show inventory”**. Record the count of five with a reason. **Purchasing** uses that count to compare offers for the remaining seven chairs.
+3. Ask **“Show bookings”**. Link the installer and van to a saved job. Desk Companion checks for overlapping bookings across projects on this PC.
+4. Highlight the receiving instructions in a document and choose **Save passage**. Ask **“Search knowledge for receiving”** to find the note. To share it, choose an allowed PC and review the exact copy in **Knowledge**.
+5. Open an approved, fully priced estimate with a named client. Choose **Prepare accounting import** to preview a CSV with your invoice reference, dates and column names.
+
+[How project notes and sharing work](CAPABILITIES.md#keep-project-knowledge) · [Bookings and inventory](CAPABILITIES.md#check-clients-deadlines-and-supplies)
+
 ## An example from the front desk
 
 A supplier calls to change a delivery. The office needs to know whether the contract allows the change, who is available and what to tell the customer.
