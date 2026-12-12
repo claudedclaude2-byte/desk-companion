@@ -10,6 +10,17 @@
 
 If you have the Windows build, open **Desk Companion** from Start. Once it is running, **Ctrl + Alt + D** brings the widget back. A grey suggestion is there to edit. Press **Enter** once to insert it, then again to submit. Use **Esc** to dismiss it. The globe sets the language of text replies.
 
+## Start with the work that needs attention
+
+Ask **“What needs my attention today?”** to open the daily briefing for your current project. A late supplier bill, a client waiting for a reply and two jobs due on the same day can appear together. Pick an item to see the relevant record or tool.
+
+- **Follow a bill.** Choose one readable invoice and press **Read invoice**. Check the details, choose income or expense and save it. Record partial payments to keep the outstanding amount current.
+- **Follow a conversation.** Choose a message and press **Track reply**. Set who owes the reply and when. A follow-up can become a job, with a link back to the original follow-up.
+- **Repeat a task.** Open a saved job and choose **Make recurring**. Edit the steps and schedule. While the assistant runs, it checks the active project and creates local jobs when due.
+- **Coordinate a shift.** Ask **“Show team board”**. Choose what to share with one paired colleague. The recipient can review the update before saving a copy.
+
+These actions leave payments, outgoing mail and calls in your hands. [Walk through the project tools](CAPABILITIES.md#start-the-day).
+
 ## Work from the original documents
 
 Open **Documents** to find wording inside a folder you choose. The Windows build includes the Records Intelligence evidence engine. Existing users can preview their Records Intelligence folder and connect it for a read-only session. Conversations and settings stay separate.
@@ -80,7 +91,7 @@ With two paired PCs and pickup enabled, Alex can see the assignment in Team. Ale
 
 **Desktop foundation** · The local Windows prototype includes the widget, a local language model, document reading, research tools and reminders.
 
-**Current development** · The private build includes Assistant Manager, chat scheduling, expanded mail setup, Solution Finder, company search, team handoffs and optional telephone reception. Local checks have covered chat, drawing, PDF import, client estimates and reminders with fictional data. A live office rollout still needs validation. See the [capability guide](CAPABILITIES.md) for the limits of each.
+**Current development** · The private build includes Assistant Manager, chat scheduling, expanded mail setup, Solution Finder, company search, team handoffs and optional telephone reception with English and German menus. Local checks have covered chat, drawing, PDF import, client estimates and reminders with fictional data. A live office rollout still needs validation. See the [capability guide](CAPABILITIES.md) for the limits of each.
 
 **Setup matters** · Local model work runs on your PC. Mail, public research, phone service and office sharing use the connections you configure. Read [how information moves](OFFICE.md) before connecting a real account or company folder.
 

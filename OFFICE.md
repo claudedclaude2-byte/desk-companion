@@ -32,6 +32,12 @@ The office can adopt one capability at a time.
 
 A named handoff uses encrypted files. Folder observers may still see metadata. A general shared-folder copy is readable by everyone with access, so it requires separate confirmation. The preview accepts a limited set of document formats up to 2 MiB for Team transfers. A posted file does not prove a colleague has read it. Check the receipt and task status.
 
+## Control what appears on the Team board
+
+A sender chooses the recipient, day, availability and optional details. Job titles and notes may contain personal information. Read the outgoing preview carefully. Recipients review each update and choose whether to save it. The board keeps one local copy per sender, project and desk in browser storage. Clearing that storage can remove those copies. Removing a copy from the board leaves the Team message intact.
+
+Finance records, tracked replies and recurring jobs stay in the selected project. The widget can display a count of due items. A copied briefing or downloaded ledger may include business names and amounts. Keep exported copies in an appropriate location.
+
 ## Search the office library
 
 Choose a dedicated folder that your Windows account is allowed to read. Search is limited to 120 documents, 8 MiB per document and 64 MiB combined per request. You can inspect up to 20 ranked hits. The assistant reports when it reaches a limit. A failed match does not establish that a document is absent. Windows shares that cannot provide reliable file identities may be refused.
@@ -44,7 +50,7 @@ Yahoo, Gmail and iCloud may require a provider-issued app password. Outlook.com 
 
 The desktop alone cannot answer an ordinary phone line. The optional integration needs a Twilio voice number, a configured account and a dedicated HTTPS route to the separate phone receiver. Keep the desktop chat interface local. The office decides which answers callers can hear and which time slots they can book.
 
-Callers can request a callback or confirm an offered appointment. The owner can pause new bookings. The preview does not dial out or synchronize third-party calendars. No phone number is connected by default.
+The main menu offers German with key 7 and English with key 6. Supply the actual wording of published questions and answers in a language your callers understand. Callers can request a callback or confirm an offered appointment. The owner can pause new bookings. The preview does not dial out or synchronize third-party calendars. No phone number is connected by default.
 
 ## Manage retained information
 

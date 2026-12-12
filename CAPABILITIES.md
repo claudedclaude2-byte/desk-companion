@@ -15,6 +15,34 @@ Use **Ctrl + Alt + D** while the desktop helper is running, or open Desk Compani
 - Open **Private chat** for a temporary exchange without saved notes or file tools. Close it to clear the conversation from that view.
 - Use the writing tools to work on a draft. Public research is a separate online action. Review the sources before using a claim.
 
+## Start the day
+
+> Show my briefing
+
+The widget shows how many items are due today or overdue in the active project. Open **Briefing** to filter overdue items, today’s work, things to review or the next seven days. A job can need attention because its next step, owner or price is missing. The briefing also flags shared deadlines, bookings after a deadline and shortages against counted stock. An unknown count stays unknown.
+
+Open a row to inspect the job, ledger entry, email follow-up or related planning tool. A warning names any section that could not be read. **Prepare a status note** gives you the first 12 priorities for review. Check the names and amounts before copying the text.
+
+## Follow the money
+
+> Read this invoice
+>
+> Show finance
+
+Select one invoice with readable text or highlight a passage. Check the proposed reference, business name, due date, currency and total. Unclear fields may be empty. Choose income or expense before saving. Image-only pages need text recognition first. A current approved estimate can also supply a draft through **Prepare income entry**.
+
+For a €1,234.50 bill, record a €234.50 payment and the outstanding balance becomes €1,000.00. Finance keeps currencies separate. You can undo the latest recorded payment or download the ledger as CSV if file creation is enabled. These are local records. Bank transfers, tax calculations and posting to an accounting service remain separate.
+
+Use **Draft job** on an outstanding entry to plan a collection or review. When you save the job, **Open ledger entry** takes you back to that record. Completing the job leaves the balance unchanged.
+
+## Give a task a schedule
+
+> Show workflows
+
+Start a daily, weekly or monthly checklist. Alternatively, choose **Make recurring** on a saved job. Check the client, owner, start date and steps. The draft takes the next step from the job and leaves out internal notes, prices and attachments. Save the workflow to enable it.
+
+Desk Companion checks the active project while running. Each scheduled date creates one local job. The first step becomes the next action and the checklist goes into the job notes. Review the run history, run due work in batches of up to seven or pause the workflow. Existing jobs stay in place. Workflows have no authority to send messages, share files or move money.
+
 ## Keep decisions with the work
 
 > Remember that our delivery reports need a one-paragraph summary.
@@ -157,10 +185,10 @@ These are proposed editions. The private development build has billing turned of
 
 | Area | Free Pilot | Pro additions |
 | --- | --- | --- |
-| Everyday work | Local chat, personal memory, reminders, calendar and reviewed mail | Reusable routines, scheduled reports and multi-step work |
+| Everyday work | Local chat, personal memory, reminders, calendar and reviewed mail | Recurring job checklists, the project briefing, reply tracking and multi-step work |
 | Documents | Find files and check answers against selected passages | Company library, evidence dossiers, timelines and reconciliation |
 | Design | Draw, preview a first layout, trace, calibrate and save an editable plan | Alternative layouts, 3D previews, plan questions, furnishing budgets and spreadsheet exports |
-| Clients and teams | Track a request, owner, due date and next step | Project knowledge, commitments, estimate revisions, accounting drafts, workload, bookings, inventory, purchasing, Team handoffs and reception |
+| Clients and teams | Track a request, owner, due date and next step | Project knowledge, commitments, estimate revisions, accounting drafts, finance tracking, workload, bookings, inventory, purchasing, the Team board and reception |
 
 The proposed monthly option includes updates during the subscription. The proposed one-time option keeps the purchased version and includes 12 months of updates. Both would offer the same Pro tools. There is no checkout or final price. Separately configured mail or phone providers may have their own costs.
 
@@ -183,6 +211,14 @@ A clear request creates a local reminder with a date, time and time zone. If the
 
 Use **Mail** to select Yahoo, Gmail, iCloud, Outlook.com, Microsoft 365 or a compatible custom IMAP and SMTP service. Open a message, inspect a supported attachment or prepare a reply. The send screen shows the account, server, address, subject and body. It asks for approval of that exact message to one recipient. Provider sign-in and mail access rules apply.
 
+### Keep track of replies
+
+> Show replies
+
+Select a message or attach an email file and choose **Track reply**. Check the subject and contact, choose who owes the reply and set a due date. The tracker stores those details and status separately from the email body. You can snooze a follow-up or mark it replied. It relies on your updates and never sends a reply by itself.
+
+Choose **Draft job** to turn the follow-up into work. Save the job to get an **Open email follow-up** link. Choosing **Draft job** again opens the linked job if that reference is still present.
+
 ## Run reception
 
 > Schedule a meeting with Alex Monday at 10:30 for 45 minutes and remind me.
@@ -190,6 +226,16 @@ Use **Mail** to select Yahoo, Gmail, iCloud, Outlook.com, Microsoft 365 or a com
 After you set office hours and a time zone, the assistant prepares a proposal. It checks for conflicts and can offer other times. Check the exact slot before confirming. A calendar entry and a confirmation email are separate actions.
 
 The **Office** panel holds the local agenda, business hours, approved answers, callback requests and times you are willing to offer. **Away** pauses new bookings. A separate phone connection can present approved answers, take a callback request and ask a caller to confirm an available appointment. A local booking does not update another calendar service.
+
+Callers can press **7** for German prompts or **6** for English from the main menu. Published answers stay in the language the office supplied. An appointment or callback needs the caller’s confirmation. The phone integration is optional and off by default. Live calls still need validation.
+
+## Share availability
+
+> Show team board
+
+Choose a paired desk, day and availability. Add just the job titles, booking windows and note you want to share. Review the preview before sending the encrypted update. Booking windows omit staff and equipment names.
+
+The receiving desk checks the shared folder in Team. Open **Team board** and refresh the local inbox. Review a newer update before replacing the saved copy for that colleague in the current project. Removing a copy leaves the original message in Team. Each update describes one day. Check with your colleague before making a booking.
 
 ## Bring in a colleague
 
