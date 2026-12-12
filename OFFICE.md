@@ -15,7 +15,7 @@ The office can adopt one capability at a time.
 | Chat, memory and planning | Local model and application data folder | Local conversation and notes. Each project has its own chat. |
 | Solution Finder | Give the assistant a goal and choose supporting material | A local job history shared across your projects stores goals, selected context, drafts and answers. |
 | File search | Permit folder access and open a result | Personal filename search reads names and metadata. Opening a file reads its contents. |
-| Company search | Connect a permitted subfolder and run a search | Matching documents are read on demand. The preview uses a temporary search session. |
+| Company search | Connect a permitted subfolder and run a search | Supported documents are read on demand. The folder connection lasts 30 minutes and result links expire after five minutes. A document added to chat becomes a temporary source. |
 | Email | Compatible provider account and permitted mail protocols | Your mail server receives login requests and approved outgoing messages. |
 | Public research | Choose an online research action | External search and web services receive the requests you approve. |
 | Reception | Configure business hours, answers and explicitly available times | Appointment details and callback requests stay in the local agenda. The phone provider processes a connected call. |
@@ -28,7 +28,13 @@ The office can adopt one capability at a time.
 3. Exchange the pairing codes directly. Compare the displayed fingerprints through an independent trusted channel, then pin the other desk on each PC.
 4. Choose **Check folder** manually, or enable two-minute pickup for the current desktop page. Restarting the page clears this choice. A sleeping or disconnected PC can delay delivery.
 
+5. For each verified PC, choose whether direct posting from typed commands or local drafting of incoming tasks is appropriate. These two choices are separate and last for the current page. Review remains the default.
+
 A named handoff uses encrypted files. Folder observers may still see metadata. A general shared-folder copy is readable by everyone with access, so it requires separate confirmation. The preview accepts a limited set of document formats up to 2 MiB for Team transfers. A posted file does not prove a colleague has read it. Check the receipt and task status.
+
+## Search the office library
+
+Choose a dedicated folder that your Windows account is allowed to read. Search is limited to 120 documents, 8 MiB per document and 64 MiB combined per request. You can inspect up to 20 ranked hits. The assistant reports when it reaches a limit. A failed match does not establish that a document is absent. Windows shares that cannot provide reliable file identities may be refused.
 
 ## Connect mail
 

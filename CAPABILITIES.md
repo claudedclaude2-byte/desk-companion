@@ -16,7 +16,7 @@ Use **Ctrl + Alt + D** while the desktop helper is running, or open Desk Compani
 
 > Remember that our delivery reports need a one-paragraph summary.
 
-The assistant proposes a note you can edit and save. Organize notes by project, pin important decisions, record a correction and add dates to follow-ups. The brief groups overdue items, work due today and upcoming deadlines. **Plan my day** uses those notes to suggest priorities.
+The assistant proposes a note you can edit and save. Organize notes by project, pin important decisions, record a correction and add dates to follow-ups. The brief groups overdue items, work due today and upcoming deadlines. **Plan my day** uses those notes to suggest priorities. You can include timed reminders and office commitments for the next 24 hours. The office contribution includes times and appointment type. Caller details stay in Office. Expand the plan to see which times were used.
 
 Use **Memory** to inspect, edit, export or forget notes. Pause recall to keep saved notes out of new answers. Shared project preferences apply across your own projects and do not send anything to a colleague.
 
@@ -44,7 +44,7 @@ See intermediate work, stop a job, resume it, forget it, copy the result or prep
 > Remind me on Monday at 10:30 to call the supplier.  
 > Remind me in 20 minutes to check the delivery.
 
-A clear request creates a local reminder with a date, time and time zone. Missing or conflicting details need clarification. Daily and weekly repeats, snooze and completion controls are available. Keep the desktop assistant running for alerts. A project follow-up with a date and a timed reminder are separate items.
+A clear request creates a local reminder with a date, time and time zone. If the time is missing, reply “10:30” within three minutes. An unrelated message, a project change or cancellation clears the pending request. Conflicting dates need a new request. Daily and weekly repeats, snooze and completion controls are available. Keep the desktop assistant running for alerts. A project follow-up with a date and a timed reminder are separate items.
 
 ## Read and reply to mail
 
@@ -52,17 +52,29 @@ Use **Mail** to select Yahoo, Gmail, iCloud, Outlook.com, Microsoft 365 or a com
 
 ## Run reception
 
+> Schedule a meeting with Alex Monday at 10:30 for 45 minutes and remind me.
+
+After you set office hours and a time zone, the assistant prepares a proposal. It checks for conflicts and can offer other times. Check the exact slot before confirming. A calendar entry and a confirmation email are separate actions.
+
 The **Office** panel holds the local agenda, business hours, approved answers, callback requests and times you are willing to offer. **Away** pauses new bookings. A separate phone connection can present approved answers, take a callback request and ask a caller to confirm an available appointment. A local booking does not update another calendar service.
 
 ## Bring in a colleague
 
 > Tell Alex that the supplier can deliver on Thursday.  
+> Assign Alex to compare the quotes.  
 > Share this file with Alex.  
 > Send a copy to the shared folder.
 
 Paired handoffs and general folder copies have different audiences. Review the prepared recipient and item in **Team**. A paired desk can receive an encrypted note, assignment or selected file. A plain copy can be read by everyone with access to that folder.
 
-With pickup enabled, the receiving assistant checks the shared folder periodically while the desktop page is running. The recipient can pick up a task, use Solution Finder, respond and mark it complete. Incoming text and files do not run instructions on arrival.
+With pickup enabled, the receiving assistant checks the shared folder periodically while the desktop page is running. The recipient can pick up a task, use Solution Finder, respond and mark it complete. A paired PC can also allow **private drafts** for new signed tasks. Solution Finder receives just the task text and desk identity. It cannot send a reply, book a meeting or search the receiving PC on its own. The recipient chooses when to return the result.
+
+Two permissions can be enabled separately for a paired desk.
+
+- **Direct posting** lets a specific typed chat instruction post an unambiguous note, task or eligible file from the file picker without a second preview. Pasted, dictated or generated messages use the review flow. A general folder copy always needs separate confirmation.
+- **Private drafts** lets the receiving assistant prepare a written result locally for a newly collected assignment. It accepts up to two new eligible tasks per pickup. Notes and files do not trigger a job. Additional tasks remain available for manual pickup.
+
+Both permissions start off and reset when the desktop page reloads. The local job history keeps drafts until you remove them.
 
 [Read about setup, storage and access](OFFICE.md)
 

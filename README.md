@@ -17,6 +17,12 @@ A supplier calls to change a delivery. The office needs to know whether the cont
 
 This is an illustrative workflow for the preview. It describes separate actions, each with its own access requirements.
 
+## One task across two desks
+
+> “Assign Alex to compare the quotes and prepare a recommendation.”
+
+With two paired PCs and pickup enabled, Alex can see the assignment in Team. Alex may allow private drafts from your desk. In that case the local model on Alex’s PC prepares a response using only the task text. Alex can review it, add evidence and send the result back. Each desk controls who may request drafts. A request gives the sending desk no access to the recipient’s files or mailbox.
+
 ## What the assistant is being built to do
 
 | At your desk | In the office |
@@ -31,7 +37,7 @@ This is an illustrative workflow for the preview. It describes separate actions,
 
 **Desktop foundation** · The local Windows prototype includes the widget, a local language model, document reading, research tools and reminders.
 
-**Current development** · The new manager, chat scheduling, expanded mail setup, Solution Finder, office library, team handoffs and telephone reception are under integration. These features have not been validated in a live office. See the [capability guide](CAPABILITIES.md) for the limits of each.
+**Current development** · The private build includes Assistant Manager, chat scheduling, expanded mail setup, Solution Finder, company search, team handoffs and optional telephone reception. The code is untested. No live office rollout has been verified. See the [capability guide](CAPABILITIES.md) for the limits of each.
 
 **Setup matters** · Local model work runs on your PC. Mail, public research, phone service and office sharing use the connections you configure. Read [how information moves](OFFICE.md) before connecting a real account or company folder.
 
