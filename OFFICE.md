@@ -32,6 +32,10 @@ The office can adopt one capability at a time.
 
 A named handoff uses encrypted files. Folder observers may still see metadata. A general shared-folder copy is readable by everyone with access, so it requires separate confirmation. The preview accepts a limited set of document formats up to 2 MiB for Team transfers. A posted file does not prove a colleague has read it. Check the receipt and task status.
 
+## Check a delayed delivery
+
+Check Team health and the destination before sending. If a handoff is waiting, check the shared folder, project and recipient. A retry rechecks the desk, original folder and project. Older items without that information may stay blocked. Check conflicting receipts before choosing an outcome. A desk key identifies the paired installation. It cannot prove which individual is sitting at the PC.
+
 ## Control what appears on the Team board
 
 A sender chooses the recipient, day, availability and optional details. Job titles and notes may contain personal information. Read the outgoing preview carefully. Recipients review each update and choose whether to save it. The board keeps one local copy per sender, project and desk in browser storage. Clearing that storage can remove those copies. Removing a copy from the board leaves the Team message intact.

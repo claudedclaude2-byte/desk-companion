@@ -6,6 +6,12 @@
 
 > **Development preview** · This repository is the public product guide. The application and Windows builds are private. There is no public installer yet.
 
+## Start your day
+
+Type **Show my priorities**. Open a deadline, check a tracked reply or prepare a task for a colleague. Snooze a suggestion without moving the real deadline. Press **Ctrl + K** in the project window to search the tools and star favorites.
+
+Choose **Side chat** to explore a question without losing the message you are writing. Bring an answer back as an editable draft when you are ready. [Read the guide](CAPABILITIES.md#start-the-day).
+
 ## Start a conversation
 
 If you have the Windows build, open **Desk Companion** from Start. Once it is running, **Ctrl + Alt + D** brings the widget back. A grey suggestion is there to edit. Press **Enter** once to insert it, then again to submit. Use **Esc** to dismiss it. The globe sets the language of text replies.

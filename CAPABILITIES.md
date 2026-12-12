@@ -12,6 +12,8 @@ Use **Ctrl + Alt + D** while the desktop helper is running, or open Desk Compani
 - The globe opens **Reply language**. Automatic follows your question. Pick a fixed language for this window, or enter a standard language code. The language setting applies to ordinary chat, private chat and questions about selected excerpts. The local model’s fluency varies. Menus, speech support and recognized commands have separate language coverage.
 - Select **Tools** or press **Ctrl + K** inside the assistant. Search for an action, such as “calendar” or “writing”.
 - Dictate a request, ask a question about a selected file or listen to a reply. Speech input requires the local speech components and a working microphone.
+- Choose **Side chat** from the conversation header for a separate question. It uses the local model without file or email tools. Include a preview of the latest main reply for one turn if you choose. The next question can use the last three side exchanges. Closing the panel keeps this draft in the window. Clearing it, reloading or changing projects removes the conversation.
+- **Use as main draft** puts an answer in the composer. **Append to main draft** keeps your original text above it. Finish pending approvals and clear attachments before transferring a reply. Review the draft before sending.
 - Open **Private chat** for a temporary exchange without saved notes or file tools. Close it to clear the conversation from that view.
 - Use the writing tools to work on a draft. Public research is a separate online action. Review the sources before using a claim.
 
@@ -22,9 +24,9 @@ Use **Ctrl + Alt + D** while the desktop helper is running, or open Desk Compani
 Search the active project for a client, a reference or a few words. Choose **Best match** for relevance or **Timeline** for dates. Undated items come last. Filter by record type to narrow the results. Expand a result to check its details before using it.
 
 1. **Add context.** Choose **File record** to capture a meeting, call, message, milestone or document. Add a client, owner, date and source label when you know them. For an attachment, select one document or highlight a passage and choose **File in memory**. Check up to 4,000 characters before saving.
-2. **Check a scan.** Ask **“Scan page”**, choose an image or PDF up to 8 MiB and enter the page number starting at 1. For a longer PDF, open **Language and multiple pages**. Choose an installed Windows OCR language and a range of up to 64 pages. Read eight pages at a time. Resume or retry failed pages in the same editor with the original file. Select the pages to use. Stop cancels the rest of the range. A failed page stays visible for review. Check each page against its original. Check dates, decimal separators and amounts. **Prepare ledger entry** opens a draft in Finance. Save the text and ledger entry separately.
+2. **Check a scan.** Ask **“Scan page”**, choose an image or PDF up to 8 MiB and enter the page number starting at 1. For a longer PDF, open **Language and multiple pages**. Choose an installed Windows OCR language and a range of up to 64 pages. Read eight pages at a time. Retry failed pages or use **Save progress**. After a restart, choose the same document and resume the saved range. The bookmark keeps a fingerprint and settings. It reads the original again. From a linked citation, reselect that file to view the page and highlight a uniquely matched line. An incorrect OCR language can change a price, a minus sign or a date. Select the pages to use. Stop cancels the rest of the range. A failed page stays visible for review. Check each page against its original. Check dates, decimal separators and amounts. **Prepare ledger entry** opens a draft in Finance. Save the text and ledger entry separately.
 3. **Connect the work.** A filed document can become a job draft. After saving, open the linked record from the job. Search also includes eligible project notes, decisions, jobs, estimates, tracked replies, ledger entries, bookings and workflows.
-4. **Ask a specific question.** Select up to 12 records, choose **Ask about selection** and check the excerpts. Remove notes and decisions and keep the combined excerpt under 4,000 characters. Starting local review saves the request and result in Solution Finder. If a record has changed, refresh and select it again.
+4. **Ask a specific question.** Select up to 12 records, choose **Ask about selection** and check the excerpts. Remove notes and decisions and keep the combined excerpt under 4,000 characters. Starting local review saves the request and result in Solution Finder. Solution Finder checks the wording of the answer against the selected versions. A wording match alone cannot establish that a conclusion is true. Reopening a linked review checks access and versions again. If a source changed or was removed, select the current records for a fresh review. Older estimates stay in the history with their original decisions. A replaced, undecided estimate no longer appears pending.
 
 The view uses the current project. It skips private Knowledge notes and global notebook entries. It does not crawl a mailbox, a shared drive or other desks. [See who can read a record](https://claudedclaude2-byte.github.io/desk-companion/memory.html).
 
@@ -73,10 +75,10 @@ Use the task options to change the owner or deadline and add a local reminder. R
 > Show meetings
 
 1. Start with a selected email or fill in a title, attendees, start, end and time zone. Check the suggested details. A request without a clear date and zone needs manual entry.
-2. Expand **Check an external calendar** to read a chosen iCalendar file up to 512 KiB. Specify the zone for dates without offsets. Repeating events and custom time zones need a separate check.
+2. Expand **Check an external calendar** to read a chosen iCalendar file up to 512 KiB. Specify the zone for dates without offsets. The reader expands a limited set of daily and weekly repeats with a defined end, up to 512 occurrences per series. Check unsupported exceptions, ambiguous times, custom zones and partial imports yourself.
 3. For an online check, enable **Read email** in Access. Use your Google desktop client registration with Calendar API enabled, or a Microsoft public client registration with delegated calendar access. Sign in to the intended account in your browser. Never enter your account password into the calendar form.
 4. Choose **Read busy times**. Online checks use one primary calendar for 31 days starting today UTC. Google uses free/busy access. Microsoft reads the default calendar view and requests start, end, cancellation and availability fields. Partial responses require manual checking. A new snapshot replaces the previous one. Busy times remain in memory for up to 15 minutes.
-5. Check the proposed time against this project’s appointments, bookings and available calendar snapshot. Choose an alternative if needed. Save locally, reschedule or cancel here. An optional reminder is separate and stays at its original time until changed. With one attendee you can prepare an email invitation for review. The assistant never writes to the provider calendar in this flow.
+5. Check the proposed time against this project’s appointments, bookings and available calendar snapshot. Choose an alternative if needed. Save locally, reschedule or cancel here. An optional reminder is separate and stays at its original time until changed. With one attendee you can prepare an email invitation for review. You can also review and download an iCalendar invitation, update or cancellation. Check the organizer, attendees and local times. Changes keep the invitation identifier. To change recipients, cancel the old invitation and prepare a new one. All-day events end at the start of the following day. Decide separately whether to move or cancel a linked reminder. Downloading does not send an email or write to the provider calendar.
 
 ### Move selected records to another PC
 
@@ -88,9 +90,17 @@ On the destination PC, open the intended project, choose the file and enter the 
 
 The basic archive contains only the selected current entries. For a larger **project snapshot**, choose optional prior versions, jobs with estimate history, ledger entries with payments or specific original files. You can select up to eight files, each up to 2 MiB and together up to 4 MiB. The encrypted snapshot limit is 8 MiB.
 
-Restore a snapshot into an empty project. Review the section counts, totals, conflicts and file hashes first. Populated destination sections block restoration. Restored estimates need a fresh decision. Original files stay in local project data until removed. Select a file to download it. Keep the passphrase separate and practice restoring to another profile before relying on the archive. Mail, credentials, pairings, permissions, task queues, appointments and settings require separate arrangements.
+Choose **Include inactive history** to take a reference copy of task batches, appointments or individually chosen reminders. Choose **Rehearse only** to check the encrypted file, section counts, totals and broken links without restoring anything. Keep the report private. Enter the passphrase again to preview a restore. History stays inactive and cannot trigger alerts or deliveries.
+
+Restore a snapshot into an empty project. Review the section counts, totals, conflicts and file hashes first. Populated destination sections block restoration. Restored estimates need a fresh decision. Original files stay in local project data until removed. Select a file to download it. Keep the passphrase separate and practice restoring to another profile before relying on the archive. Mail, credentials, pairings, permissions, active task queues, live appointments and settings require separate arrangements.
 
 ## Start the day
+
+> Show my priorities
+
+**Today** ranks work in the active project, including deadlines, appointments, invoices, tasks and tracked replies. It can also show reminders and decisions on this PC. It does not scan your inbox. Read the source and reason before opening an item. Choose **Delegate** on a job to prepare it for Team review.
+
+Use **Urgent** for overdue and time-sensitive items. Snooze a suggestion for one, four or 24 hours. **Bring back** restores it sooner. The original reminder, email, job and due date stay unchanged. If a record changes, review the new version. Press **Ctrl + K** inside the project window to search tools, return to a recent view or star up to eight favorites.
 
 > Show my briefing
 
