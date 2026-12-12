@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who can see a record? · Desk Companion</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fafbfd;color:#172339;font:17px/1.55 "Segoe UI",system-ui,sans-serif}
+main{max-width:1024px;margin:auto;padding:clamp(16px,4vw,48px)}
+small{color:#294ddd;font-weight:650;letter-spacing:.08em}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.06;letter-spacing:-.04em;margin:14px 0 28px}
+section{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+h2{font-size:20px;line-height:1.2;margin:0 0 8px}
+p{margin:0;color:#455571}article{border-top:1px solid #d8dfed;padding:22px 0}
+svg{display:block;width:100%;max-width:440px;margin:auto;background:white;border:1px solid #d8dfed;border-radius:20px}
+text{text-anchor:middle;font-size:15px;font-weight:600;fill:#172339}
+.route{fill:none;stroke:#51617a;stroke-width:1.6;marker-end:url(#arr)}
+.step{fill:#f0f4ff;stroke:#9cb0f8}
+.end{fill:#e1f4ee;stroke:#77b5a7}
+@media(max-width:760px){section{grid-template-columns:1fr;gap:18px}main{max-width:510px}}
+</style>
+</head>
+<body>
+<main>
+<small>DESK COMPANION  /  COMPANY MEMORY</small>
+<h1>Who can see a record?</h1>
+<section aria-label="How a record travels">
+<svg viewBox="0 0 368 536" role="img" aria-labelledby="memory-title memory-desc">
+<title id="memory-title">Three ways to use a project record</title>
+<desc id="memory-desc">Choose a record in the current project. If it changed, refresh and select again. Otherwise read it here, check an excerpt for local review or choose one paired desk and approve a note.</desc>
+<defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" orient="auto" markerWidth="6" markerHeight="6"><path fill="#51617a" d="M0 0L8 4 0 8Z"/></marker></defs>
+<rect class="step" x="24" y="24" width="320" height="44" rx="20"/>
+<text x="184" y="51">Choose a project record</text>
+<path class="route" d="M184 68V91"/>
+<path class="step" d="M184 92L292 148 184 204 76 148Z"/>
+<text x="184" y="145">Still current</text><text x="184" y="163">and visible?</text>
+<path class="route" d="M76 148H20V240H35"/>
+<text x="45" y="138">No</text>
+<rect x="36" y="216" width="128" height="48" rx="20" fill="#fff2e2" stroke="#daaa6c"/>
+<text x="100" y="236">Refresh and</text><text x="100" y="254">reselect</text>
+<path class="route" d="M292 148H324V291"/>
+<text x="321" y="138">Yes</text>
+<rect x="24" y="292" width="320" height="44" rx="6" class="step"/>
+<text x="184" y="319">Choose what to do</text>
+<path class="route" d="M64 336V419"/><path class="route" d="M184 336V419"/><path class="route" d="M304 336V419"/>
+<g stroke="white" stroke-width="9" paint-order="stroke">
+<text x="64" y="380">Read</text><text x="184" y="380">Ask</text><text x="304" y="380">Share</text>
+</g>
+<rect class="end" x="8" y="420" width="112" height="88" rx="20"/>
+<rect class="end" x="128" y="420" width="112" height="88" rx="20"/>
+<rect class="end" x="248" y="420" width="112" height="88" rx="20"/>
+<text x="64" y="460">On this</text><text x="64" y="479">PC</text>
+<text x="184" y="450">Reviewed</text><text x="184" y="469">text to</text><text x="184" y="488">local AI</text>
+<text x="304" y="450">Approved</text><text x="304" y="469">note to</text><text x="304" y="488">one desk</text>
+</svg>
+<div>
+<article><h2>Read the original</h2><p>Search the current project and expand a result. Filing a scan saves the text and labels you review. The original file stays where it was.</p></article>
+<article><h2>Ask the local model</h2><p>Check the excerpts before starting Solution Finder. The request and result stay in its history on this PC. Company memory excludes note and decision text from this route.</p></article>
+<article><h2>Share a specific update</h2><p>On a supported record, choose a paired desk, edit the note and check the recipient. Press <strong>Send encrypted note</strong> to share the text. The recipient keeps a separate copy. Later edits and deletions stay on your desk.</p></article>
+</div>
+</section>
+</main>
+</body>
+</html>

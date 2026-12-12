@@ -10,6 +10,14 @@
 
 If you have the Windows build, open **Desk Companion** from Start. Once it is running, **Ctrl + Alt + D** brings the widget back. A grey suggestion is there to edit. Press **Enter** once to insert it, then again to submit. Use **Esc** to dismiss it. The globe sets the language of text replies.
 
+## Pick up a client’s story
+
+Ask **“Find in company memory Example Studio”**. Switch to **Timeline** to put a call, a repair job, a scanned invoice and a follow-up in date order. Open an item to check the source. Select the repair and invoice, then choose **Plan across departments** to see who needs to do what.
+
+If the bill is €1,234.50 and you expect to start with €2,000, ask **“Show forecast”**. With no other movements, that leaves €765.50. Try postponing incoming payments to see where cash might run short.
+
+[Try the company memory walkthrough](CAPABILITIES.md#use-company-memory) · [See who can read a record](https://claudedclaude2-byte.github.io/desk-companion/memory.html)
+
 ## Start with the work that needs attention
 
 Ask **“What needs my attention today?”** to open the daily briefing for your current project. A late supplier bill, a client waiting for a reply and two jobs due on the same day can appear together. Pick an item to see the relevant record or tool.
