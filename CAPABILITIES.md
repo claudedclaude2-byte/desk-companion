@@ -58,6 +58,45 @@ The exact comparison requires two distinct complete UTF-8 CSV exports with the h
 
 The evidence workflow accepts selected document files, up to 24 MiB of originals in total. Remove email messages first. Scanned pages require text recognition before these features can read them. The reader inspects up to 40 PDF pages and limits extracted text to 100,000 characters per document. Review any extraction warnings.
 
+## Design a space
+
+> Sketch a 12 × 8 m office with 8 desks, a meeting room on the right and reception on the left.
+
+1. Open **Plan Studio** from the widget, the Tools menu or Assistant Manager. Start from the empty sheet, type a brief in **Design** or open a PDF, PNG, JPEG or WebP file up to 8 MiB. With one eligible PDF attached in chat, choose **Sketch over PDF**.
+2. For an imported page, draw a line with **Measure** over a distance you know. Enter the distance in metres and rescale the sheet. The drawing keeps the original page underneath. Page text appears in **Source** when available. Scans can be traced manually. The assistant does not read geometry from pixels or perform OCR.
+3. Draw rooms, walls, windows and doors. Add text or sketch freehand. The Objects list lets you select, rename, resize or remove objects. Use Undo to reverse an edit.
+4. Compare the proposed drawing with the original. **Use layout** replaces the drawing objects on a whole-sheet preview. To change just one room, draw or select its outline and choose **Furnish this room**. Try “One table with six chairs”. Accepting replaces furnishings entirely inside the selected rectangle. Review overlaps and any objects crossing boundaries.
+5. Enter unit prices in **Costs**. Download a CSV or use **Draft a client estimate**. Missing prices stay visible and are excluded from the subtotal. A changed currency label does not convert prices.
+
+**Save** downloads an editable .deskplan file containing the drawing, entered prices and any imported page and extracted text. Treat it as a copy of the source. **PNG** exports a picture. Use the original PDF to open a different page. Save before changing projects or quitting.
+
+The layout parser recognizes common English, German and Serbian terms. The optional local model can interpret more complex briefs. **Ask about plan** uses drawing details and a bounded page text excerpt. Verify dimensions, quantities and real-world clearances. This is a concept tool for planning and discussion. Structural work, construction drawings and compliance require professional review.
+
+## Keep track of client jobs
+
+> New job Reception refit
+
+Start a job for the active project or draft one from Plan Studio. Choose a checklist for a client enquiry, site visit, renewal, interior project, supplier order or employee setup. Enter the client, owner, next step, stage and due date. **Save job** keeps it on this PC. Names entered under file or email references persist until you edit or delete the job. They do not grant access to the underlying documents.
+
+- **Which jobs need attention?** shows overdue and due-today jobs, waiting items, missing owners, missing next steps and unpriced lines. **Today** can include up to three of these job titles in the brief. Reading it aloud may speak the titles.
+- **Set reminder** opens a time to review. A due date alone does not set an alert. **Draft Team note** prepares the title, next step and due date for review. Saving the job does not send a message or synchronize the record across computers.
+- **Download estimate** creates printable HTML with the title, client, line items, prices and currency. Review the contents before sharing it. Internal notes, staff assignments, references and original documents stay out of the estimate. The estimate is a snapshot. Subsequent plan edits do not update it automatically.
+
+[View a fictional draft estimate with an unpriced line](docs/draft-estimate.png)
+
+## Pilot and Pro
+
+These are proposed editions. The private development build has billing turned off. Access settings and approvals still apply.
+
+| Area | Free Pilot | Pro additions |
+| --- | --- | --- |
+| Everyday work | Local chat, personal memory, reminders, calendar and reviewed mail | Reusable routines, scheduled reports and multi-step work |
+| Documents | Find files and check answers against selected passages | Company library, evidence dossiers, timelines and reconciliation |
+| Design | Draw, preview a first layout, trace, calibrate and save an editable plan | Alternative layouts, plan questions, furnishing budgets and spreadsheet exports |
+| Clients and teams | Track a request, owner, due date and next step | Estimate preparation from plans, team handoffs and reception workflows |
+
+The proposed monthly option includes updates during the subscription. The proposed one-time option keeps the purchased version and includes 12 months of updates. Both would offer the same Pro tools. There is no checkout or final price. Separately configured mail or phone providers may have their own costs.
+
 ## Give a task to Solution Finder
 
 > Solve this using the selected documents. Compare the two delivery options and draft a short recommendation.

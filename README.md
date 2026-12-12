@@ -16,6 +16,16 @@ Open **Documents** to find wording inside a folder you choose. The Windows build
 
 The selected files guide the next step. For a supplier agreement, look for the actual notice clause. For a pair of compatible CSV exports, assign each file a role and compare the rows. Open a date on the timeline to see where it came from. Review a dossier before downloading a ZIP containing the originals. See [document tools and limits](CAPABILITIES.md#work-with-the-documents-you-selected).
 
+## From a sketch to a client estimate
+
+Ask **“Sketch a 12 × 8 m office with eight desks, reception on the left and a meeting room on the right.”** Compare a second arrangement. Select the meeting room and try a table with six chairs. The desks outside that room stay in place.
+
+[![The Windows Plan Studio showing a fictional office, reception and six-seat meeting room](docs/plan-studio.png)](docs/plan-studio.png)
+
+Use **Costs** to price furnishings and **Draft a client estimate** to create an editable job. Give the job an owner and a next step. Ask **“Which jobs need attention?”** to find overdue requests, missing prices or decisions waiting for someone. A service visit, supplier order or contract renewal can start directly in **Client jobs**.
+
+[Plan Studio walkthrough](CAPABILITIES.md#design-a-space) · [Client jobs](CAPABILITIES.md#keep-track-of-client-jobs) · [Proposed Pilot and Pro options](CAPABILITIES.md#pilot-and-pro)
+
 ## An example from the front desk
 
 A supplier calls to change a delivery. The office needs to know whether the contract allows the change, who is available and what to tell the customer.
@@ -47,7 +57,7 @@ With two paired PCs and pickup enabled, Alex can see the assignment in Team. Ale
 
 **Desktop foundation** · The local Windows prototype includes the widget, a local language model, document reading, research tools and reminders.
 
-**Current development** · The private build includes Assistant Manager, chat scheduling, expanded mail setup, Solution Finder, company search, team handoffs and optional telephone reception. The widget and controls have had a limited visual check. Document workflows and a live office rollout still need validation. See the [capability guide](CAPABILITIES.md) for the limits of each.
+**Current development** · The private build includes Assistant Manager, chat scheduling, expanded mail setup, Solution Finder, company search, team handoffs and optional telephone reception. Local checks have covered chat, drawing, PDF import, client estimates and reminders with fictional data. A live office rollout still needs validation. See the [capability guide](CAPABILITIES.md) for the limits of each.
 
 **Setup matters** · Local model work runs on your PC. Mail, public research, phone service and office sharing use the connections you configure. Read [how information moves](OFFICE.md) before connecting a real account or company folder.
 
