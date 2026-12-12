@@ -64,7 +64,11 @@ Ask **“Show desk roles”** on the sending PC. Select a paired desk and save i
 
 Changing a role clears its direct-send approval. A retry checks current permissions. Older queued messages without review information may require a fresh review. When a paired desk is restricted, Team also prevents an unencrypted shared-folder copy that could expose the file to that desk.
 
-The activity panel shows recent decisions without storing message contents in its log. Changing the role cannot recall delivered copies. An unlocked profile can change these settings. These controls do not grant or revoke Windows file access.
+The activity panel shows recent decisions without storing message contents in its log. Changing the role cannot recall delivered copies. By default an unlocked profile can change these settings. To restrict changes, expand **Protect Team by project**. Complete pending handoffs first. Older unscoped items remain stored but hidden when protection is enabled.
+
+Enter the local administrator’s name and a passphrase of 12 or more characters. Store the passphrase safely. It can be changed with the old one. There is no built-in reset. Each desk enrolls independently. Set the operator label for the paired PC and use the same unique project code on both desks. Set each permission explicitly for receiving, sending, reading, working on tasks, transferring files and sharing. A pairing identifies the PC by its key. The name is a local label and does not verify who is at the keyboard.
+
+A changed policy invalidates pending approvals. Keep copies already delivered in mind when revoking access. These controls do not grant or revoke Windows file access.
 
 ## Protect company memory
 

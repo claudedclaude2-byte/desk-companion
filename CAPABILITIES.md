@@ -22,7 +22,7 @@ Use **Ctrl + Alt + D** while the desktop helper is running, or open Desk Compani
 Search the active project for a client, a reference or a few words. Choose **Best match** for relevance or **Timeline** for dates. Undated items come last. Filter by record type to narrow the results. Expand a result to check its details before using it.
 
 1. **Add context.** Choose **File record** to capture a meeting, call, message, milestone or document. Add a client, owner, date and source label when you know them. For an attachment, select one document or highlight a passage and choose **File in memory**. Check up to 4,000 characters before saving.
-2. **Check a scan.** Ask **“Scan page”**, choose an image or PDF up to 8 MiB and enter the page number starting at 1. For a longer PDF, open **Language and multiple pages**. Choose an installed Windows OCR language and read up to eight pages at a time. Select the pages to use. Stop cancels the rest of the range. A failed page stays visible for review. Check each page against its original. Check the wording, date, decimal separator and amount against the original. **Prepare ledger entry** opens a draft in Finance. Save the text and ledger entry separately.
+2. **Check a scan.** Ask **“Scan page”**, choose an image or PDF up to 8 MiB and enter the page number starting at 1. For a longer PDF, open **Language and multiple pages**. Choose an installed Windows OCR language and a range of up to 64 pages. Read eight pages at a time. Resume or retry failed pages in the same editor with the original file. Select the pages to use. Stop cancels the rest of the range. A failed page stays visible for review. Check each page against its original. Check dates, decimal separators and amounts. **Prepare ledger entry** opens a draft in Finance. Save the text and ledger entry separately.
 3. **Connect the work.** A filed document can become a job draft. After saving, open the linked record from the job. Search also includes eligible project notes, decisions, jobs, estimates, tracked replies, ledger entries, bookings and workflows.
 4. **Ask a specific question.** Select up to 12 records, choose **Ask about selection** and check the excerpts. Remove notes and decisions and keep the combined excerpt under 4,000 characters. Starting local review saves the request and result in Solution Finder. If a record has changed, refresh and select it again.
 
@@ -31,6 +31,8 @@ The view uses the current project. It skips private Knowledge notes and global n
 ### Check the original wording
 
 Select records and choose **Find exact quotes**. Enter a short phrase such as **Oak delivery**. The local search shows matching sentences, a revision identifier and line numbers in the filed text. Page labels come from the saved scan. Choose **Check source** to recheck the selection and highlight the wording in context. This search does not send an AI request. If the wording is missing, try another term or open the original document.
+
+Choose **Check a statement** and paste an answer or a short list of claims. For each sentence, look for exact wording, a possible disagreement or missing support. Source labels stay searchable but cannot prove a claim. Check the highlighted text and the page number against the original. A matching quotation establishes what a record says. The record itself could be wrong.
 
 The assistant flags some changes in prices, dates and negation for review. It can miss paraphrases or flag a change in formatting. For two selected items, use **Compare two records**. The comparison follows selection order, shows up to 72 changed rows and switches to line positions for long documents. Check the underlying sources before making a decision.
 
@@ -64,6 +66,18 @@ Choose one currency and enter starting cash. Set an income delay to see how late
 
 In **Versions**, select up to 25 eligible Knowledge notes, review the text and confirm. Keep up to ten backups per project on this PC. Compare one with today’s notes. Restoring a changed or missing note creates a private copy and preserves the current text. Reader lists stay out of the backup. See [office storage and access](OFFICE.md#protect-company-memory).
 
+Use the task options to change the owner or deadline and add a local reminder. Reusing an archived batch creates a new plan to review. If two desks edit a step, inspect the competing versions before resubmitting. The same completion receipt cannot finish a step twice. Reminders stay independent, so update them separately after changes.
+
+### Prepare a meeting
+
+> Show meetings
+
+1. Start with a selected email or fill in a title, attendees, start, end and time zone. Check the suggested details. A request without a clear date and zone needs manual entry.
+2. Expand **Check an external calendar** to read a chosen iCalendar file up to 512 KiB. Specify the zone for dates without offsets. Repeating events and custom time zones need a separate check.
+3. For an online check, enable **Read email** in Access. Use your Google desktop client registration with Calendar API enabled, or a Microsoft public client registration with delegated calendar access. Sign in to the intended account in your browser. Never enter your account password into the calendar form.
+4. Choose **Read busy times**. Online checks use one primary calendar for 31 days starting today UTC. Google uses free/busy access. Microsoft reads the default calendar view and requests start, end, cancellation and availability fields. Partial responses require manual checking. A new snapshot replaces the previous one. Busy times remain in memory for up to 15 minutes.
+5. Check the proposed time against this project’s appointments, bookings and available calendar snapshot. Choose an alternative if needed. Save locally, reschedule or cancel here. An optional reminder is separate and stays at its original time until changed. With one attendee you can prepare an email invitation for review. The assistant never writes to the provider calendar in this flow.
+
 ### Move selected records to another PC
 
 > Open portable recovery
@@ -72,7 +86,9 @@ Select up to 25 eligible filed records. Enter a passphrase of at least 12 charac
 
 On the destination PC, open the intended project, choose the file and enter the original passphrase. Preview the new records before confirming. The assistant skips exact duplicates and adds new copies without replacing existing records. Check the restored text and source labels before relying on them.
 
-This archive contains the selected current entries. It excludes original documents, prior versions, other project data, accounts, permissions and pairings. Keep separate backups for those items.
+The basic archive contains only the selected current entries. For a larger **project snapshot**, choose optional prior versions, jobs with estimate history, ledger entries with payments or specific original files. You can select up to eight files, each up to 2 MiB and together up to 4 MiB. The encrypted snapshot limit is 8 MiB.
+
+Restore a snapshot into an empty project. Review the section counts, totals, conflicts and file hashes first. Populated destination sections block restoration. Restored estimates need a fresh decision. Original files stay in local project data until removed. Select a file to download it. Keep the passphrase separate and practice restoring to another profile before relying on the archive. Mail, credentials, pairings, permissions, task queues, appointments and settings require separate arrangements.
 
 ## Start the day
 

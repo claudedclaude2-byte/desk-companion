@@ -16,7 +16,9 @@ Ask **“Find in company memory Example Studio”**. Switch to **Timeline** to p
 
 If the first page says “approved” and the second says “not approved”, choose **Find exact quotes** and check the page labels before acting. For two filed records, choose **Compare two records** to see the changed wording and amounts.
 
-When the plan is ready, choose **Review task queue**. Approving it sets up five linked tasks. A colleague can return a completion receipt through Team. You decide whether to use it.
+When a customer asks to meet, open the email and choose **Prepare meeting** or ask **“Show meetings”**. Check appointments and bookings, read an optional calendar snapshot, try an alternative time and prepare an invitation for review. [See how calendar access works](CAPABILITIES.md#prepare-a-meeting).
+
+When the plan is ready, choose **Review task queue**. Approving it sets up five linked tasks. A colleague can return a completion receipt through Team. You decide whether to use it. Change the owner, add a deadline or set a local reminder. Archive the batch when finished.
 
 [Set handoff permissions](OFFICE.md#choose-what-each-desk-can-receive) · [Back up selected records](CAPABILITIES.md#move-selected-records-to-another-pc)
 
