@@ -74,6 +74,12 @@ Enter the local administrator’s name and a passphrase of 12 or more characters
 
 A changed policy invalidates pending approvals. Keep copies already delivered in mind when revoking access. These controls do not grant or revoke Windows file access.
 
+### Give each local operator a key
+
+In **Desk roles**, protect the desk with the administrator passphrase, then issue a private key for each person who needs this project’s Team inbox. Give the key to its owner privately. The key is shown only once. Each operator signs in to **Team** on this PC for up to 15 minutes. Sign out before handing the PC to someone else. Signing out or expiry clears unsent Team drafts on that page.
+
+Replace a lost key or revoke it when access ends. Old offline deliveries cannot be retried with a new key. Review waiting items before changing the policy. Operators share the same local project inbox and desk permissions. Other PCs still authenticate the paired desk. Use separate Windows accounts for operating-system file isolation.
+
 ## Protect company memory
 
 A project is the boundary for searching records on one PC. Anyone using that same unlocked profile may see the project. Use separate Windows accounts for people who need separate access. Pairing desks does not grant access to each other’s histories.

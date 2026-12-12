@@ -10,7 +10,7 @@
 
 Type **Show my priorities**. Open a deadline, check a tracked reply or prepare a task for a colleague. Snooze a suggestion without moving the real deadline. Press **Ctrl + K** in the project window to search the tools and star favorites.
 
-Choose **Side chat** to explore a question without losing the message you are writing. Bring an answer back as an editable draft when you are ready. [Read the guide](CAPABILITIES.md#start-the-day).
+Choose **Side chat** to explore a question without losing the message you are writing. Bring an answer back as an editable draft, or choose **Pin to day plan** to turn it into a project checklist item. Type **Show tomorrow’s plan** to see what is coming up. [Read the guide](CAPABILITIES.md#start-the-day).
 
 ## Start a conversation
 
