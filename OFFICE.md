@@ -52,6 +52,20 @@ The desktop alone cannot answer an ordinary phone line. The optional integration
 
 The main menu offers German with key 7 and English with key 6. Supply the actual wording of published questions and answers in a language your callers understand. Callers can request a callback or confirm an offered appointment. The owner can pause new bookings. The preview does not dial out or synchronize third-party calendars. No phone number is connected by default.
 
+## Choose what each desk can receive
+
+Ask **“Show desk roles”** on the sending PC. Select a paired desk and save its outbound role. The role applies across projects on that PC. Existing pairing and review requirements still apply.
+
+| Role | What can leave this PC for that desk |
+| --- | --- |
+| All handoffs | Existing permitted notes, files, tasks and receipts |
+| Notes only | Text notes, including information you put into a note |
+| Blocked | No new outgoing Team delivery to that desk |
+
+Changing a role clears its direct-send approval. A retry checks current permissions. Older queued messages without review information may require a fresh review. When a paired desk is restricted, Team also prevents an unencrypted shared-folder copy that could expose the file to that desk.
+
+The activity panel shows recent decisions without storing message contents in its log. Changing the role cannot recall delivered copies. An unlocked profile can change these settings. These controls do not grant or revoke Windows file access.
+
 ## Protect company memory
 
 A project is the boundary for searching records on one PC. Anyone using that same unlocked profile may see the project. Use separate Windows accounts for people who need separate access. Pairing desks does not grant access to each other’s histories.
@@ -59,7 +73,7 @@ A project is the boundary for searching records on one PC. Anyone using that sam
 - **Local copies.** Filing text creates a separate project record. Deleting the original file does not remove that record. Remove filed copies from Memory and saved AI reviews from Solution Finder separately.
 - **Sharing.** For a job, estimate, invoice, booking, tracked reply or workflow, choose **Prepare Team note**. Select one paired desk and review the exact text. Sending gives that desk an independent encrypted message. Removing your record cannot recall the message.
 - **Retention.** Versions stores selected eligible Knowledge notes on this PC alongside the project. Review titles, bodies and source labels before capture. Delete old versions when you no longer need them. A restored note starts private. Decide separately who may receive it.
-- **Recovery.** These versions help with an accidental edit or deletion. Losing the drive can also lose its local versions. Keep a separate protected backup of critical business records and test that you can restore it.
+- **Recovery.** These versions help with an accidental edit or deletion. Losing the drive can also lose its local versions. Use [portable recovery](CAPABILITIES.md#move-selected-records-to-another-pc) for selected current filed entries. Keep a separate protected backup of other critical records. Practice restoring a copy into an empty project.
 
 ## Manage retained information
 

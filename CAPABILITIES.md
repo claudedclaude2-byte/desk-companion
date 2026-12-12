@@ -22,17 +22,35 @@ Use **Ctrl + Alt + D** while the desktop helper is running, or open Desk Compani
 Search the active project for a client, a reference or a few words. Choose **Best match** for relevance or **Timeline** for dates. Undated items come last. Filter by record type to narrow the results. Expand a result to check its details before using it.
 
 1. **Add context.** Choose **File record** to capture a meeting, call, message, milestone or document. Add a client, owner, date and source label when you know them. For an attachment, select one document or highlight a passage and choose **File in memory**. Check up to 4,000 characters before saving.
-2. **Check a scan.** Ask **“Scan page”**, choose an image or PDF up to 8 MiB and enter the page number starting at 1. Windows reads that page locally. Available recognition languages depend on the PC. Check the wording, date, decimal separator and amount against the original. **Prepare ledger entry** opens a draft in Finance. Save the text and ledger entry separately.
+2. **Check a scan.** Ask **“Scan page”**, choose an image or PDF up to 8 MiB and enter the page number starting at 1. For a longer PDF, open **Language and multiple pages**. Choose an installed Windows OCR language and read up to eight pages at a time. Select the pages to use. Stop cancels the rest of the range. A failed page stays visible for review. Check each page against its original. Check the wording, date, decimal separator and amount against the original. **Prepare ledger entry** opens a draft in Finance. Save the text and ledger entry separately.
 3. **Connect the work.** A filed document can become a job draft. After saving, open the linked record from the job. Search also includes eligible project notes, decisions, jobs, estimates, tracked replies, ledger entries, bookings and workflows.
 4. **Ask a specific question.** Select up to 12 records, choose **Ask about selection** and check the excerpts. Remove notes and decisions and keep the combined excerpt under 4,000 characters. Starting local review saves the request and result in Solution Finder. If a record has changed, refresh and select it again.
 
 The view uses the current project. It skips private Knowledge notes and global notebook entries. It does not crawl a mailbox, a shared drive or other desks. [See who can read a record](https://claudedclaude2-byte.github.io/desk-companion/memory.html).
+
+### Check the original wording
+
+Select records and choose **Find exact quotes**. Enter a short phrase such as **Oak delivery**. The local search shows matching sentences, a revision identifier and line numbers in the filed text. Page labels come from the saved scan. Choose **Check source** to recheck the selection and highlight the wording in context. This search does not send an AI request. If the wording is missing, try another term or open the original document.
+
+The assistant flags some changes in prices, dates and negation for review. It can miss paraphrases or flag a change in formatting. For two selected items, use **Compare two records**. The comparison follows selection order, shows up to 72 changed rows and switches to line positions for long documents. Check the underlying sources before making a decision.
+
+When correcting a filed record, tick **Keep the previous version** to retain the old text. Open **Versions** on that record to review up to five older copies. Loading a version fills a draft. The current record changes only when you save. Removing the filed record also removes its version history.
+
+Ordinary local chat checks some explicit word counts in English, German, Serbian and Russian. If the first answer misses the request, it tries one text-only revision. A warning marks a remaining mismatch. Short forms, punctuation and quoted requests can affect the count.
 
 ### Plan across departments
 
 > Ask departments to prepare the delivery
 
 Or select records in Memory and choose **Plan across departments**. Describe the goal and choose **Build department plan**. Local rules prepare five checklists for Sales, Finance, Operations, Purchasing and Administration. Inspect the source numbers and any conflicting dates. Open **Draft job** to edit a proposal before saving. For a second look, review the brief and explicitly start Solution Finder. It runs on the local model. These steps leave orders, messages and commitments for you to approve.
+
+### Hand a task to another desk
+
+> Show task queue
+
+In Departments, choose **Review task queue**. Approval adds five linked tasks to the current project. Sales confirms the scope first. Finance and Purchasing can then work in parallel. Operations follows both, and Administration closes the sequence. Enter an owner and record what was done. Completed steps remain available when you reopen the app.
+
+For a ready step choose **Prepare Team task**. Select one paired desk and check the task before sending. Leave the queue reference at the end. The other desk can pick up the task and send a completion receipt. Check Team, open **Sent** and choose **Review queue receipt**. Use the receipt to fill in the owner or completion text. Confirm the update in your queue to release dependent tasks. Each desk retains its own history.
 
 ### Try a 30-day forecast
 
@@ -45,6 +63,16 @@ Choose one currency and enter starting cash. Set an income delay to see how late
 > Open knowledge backups
 
 In **Versions**, select up to 25 eligible Knowledge notes, review the text and confirm. Keep up to ten backups per project on this PC. Compare one with today’s notes. Restoring a changed or missing note creates a private copy and preserves the current text. Reader lists stay out of the backup. See [office storage and access](OFFICE.md#protect-company-memory).
+
+### Move selected records to another PC
+
+> Open portable recovery
+
+Select up to 25 eligible filed records. Enter a passphrase of at least 12 characters twice and choose **Download encrypted backup**. Keep the resulting .dcr file on a separate protected drive. Store the passphrase separately. You need it to read the file.
+
+On the destination PC, open the intended project, choose the file and enter the original passphrase. Preview the new records before confirming. The assistant skips exact duplicates and adds new copies without replacing existing records. Check the restored text and source labels before relying on them.
+
+This archive contains the selected current entries. It excludes original documents, prior versions, other project data, accounts, permissions and pairings. Keep separate backups for those items.
 
 ## Start the day
 
@@ -219,7 +247,7 @@ These are proposed editions. The private development build has billing turned of
 | Everyday work | Local chat, personal memory, reminders, calendar and reviewed mail | Recurring job checklists, the project briefing, reply tracking and multi-step work |
 | Documents | Find files and check answers against selected passages | Company library, page recognition, evidence dossiers, timelines and reconciliation |
 | Design | Draw, preview a first layout, trace, calibrate and save an editable plan | Alternative layouts, 3D previews, plan questions, furnishing budgets and spreadsheet exports |
-| Clients and teams | Track a request, owner, due date and next step | Company memory, department plans, note versions, forecasts, project knowledge, commitments, estimate revisions, accounting drafts, finance tracking, workload, bookings, inventory, purchasing, the Team board and reception |
+| Clients and teams | Track a request, owner, due date and next step | Company memory, document comparisons, department tasks, desk roles, portable recovery, note versions, forecasts, project knowledge, commitments, estimate revisions, accounting drafts, finance tracking, workload, bookings, inventory, purchasing, the Team board and reception |
 
 The proposed monthly option includes updates during the subscription. The proposed one-time option keeps the purchased version and includes 12 months of updates. Both would offer the same Pro tools. There is no checkout or final price. Separately configured mail or phone providers may have their own costs.
 

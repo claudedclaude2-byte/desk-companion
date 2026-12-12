@@ -14,6 +14,12 @@ If you have the Windows build, open **Desk Companion** from Start. Once it is ru
 
 Ask **“Find in company memory Example Studio”**. Switch to **Timeline** to put a call, a repair job, a scanned invoice and a follow-up in date order. Open an item to check the source. Select the repair and invoice, then choose **Plan across departments** to see who needs to do what.
 
+If the first page says “approved” and the second says “not approved”, choose **Find exact quotes** and check the page labels before acting. For two filed records, choose **Compare two records** to see the changed wording and amounts.
+
+When the plan is ready, choose **Review task queue**. Approving it sets up five linked tasks. A colleague can return a completion receipt through Team. You decide whether to use it.
+
+[Set handoff permissions](OFFICE.md#choose-what-each-desk-can-receive) · [Back up selected records](CAPABILITIES.md#move-selected-records-to-another-pc)
+
 If the bill is €1,234.50 and you expect to start with €2,000, ask **“Show forecast”**. With no other movements, that leaves €765.50. Try postponing incoming payments to see where cash might run short.
 
 [Try the company memory walkthrough](CAPABILITIES.md#use-company-memory) · [See who can read a record](https://claudedclaude2-byte.github.io/desk-companion/memory.html)
