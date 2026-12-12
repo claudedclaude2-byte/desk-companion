@@ -1,0 +1,46 @@
+# Office setup and privacy
+
+[Overview](README.md) · [Capability guide](CAPABILITIES.md)
+
+This page describes the development design. The software is still in private development. No public package or hosted service is offered here.
+
+## Start on one desk
+
+Each Windows user has a local profile. The desktop needs an installed local language model and the approved runtime components. The office installation scripts are designed for an administrator to prepare an offline kit and independently supply approved dependencies. An installation does not transfer another person’s accounts, conversations, pairings or documents.
+
+The office can adopt one capability at a time.
+
+| Capability | Required setup | Where information goes |
+| --- | --- | --- |
+| Chat, memory and planning | Local model and application data folder | Local conversation and notes. Each project has its own chat. |
+| Solution Finder | Give the assistant a goal and choose supporting material | A local job history shared across your projects stores goals, selected context, drafts and answers. |
+| File search | Permit folder access and open a result | Personal filename search reads names and metadata. Opening a file reads its contents. |
+| Company search | Connect a permitted subfolder and run a search | Matching documents are read on demand. The preview uses a temporary search session. |
+| Email | Compatible provider account and permitted mail protocols | Your mail server receives login requests and approved outgoing messages. |
+| Public research | Choose an online research action | External search and web services receive the requests you approve. |
+| Reception | Configure business hours, answers and explicitly available times | Appointment details and callback requests stay in the local agenda. The phone provider processes a connected call. |
+| Team | A private mapped drive and paired desks | Selected handoffs travel through a shared folder. Each recipient has its own local history. |
+
+## Pair two desks
+
+1. Ask the office administrator for a dedicated, access-controlled exchange folder on a mapped drive. Keep this separate from the company document library and private app data.
+2. Open **Team** on both PCs. Give each desk a distinct name and select the same exchange folder.
+3. Exchange the pairing codes directly. Compare the displayed fingerprints through an independent trusted channel, then pin the other desk on each PC.
+4. Choose **Check folder** manually, or enable two-minute pickup for the current desktop page. Restarting the page clears this choice. A sleeping or disconnected PC can delay delivery.
+
+A named handoff uses encrypted files. Folder observers may still see metadata. A general shared-folder copy is readable by everyone with access, so it requires separate confirmation. The preview accepts a limited set of document formats up to 2 MiB for Team transfers. A posted file does not prove a colleague has read it. Check the receipt and task status.
+
+## Connect mail
+
+Yahoo, Gmail and iCloud may require a provider-issued app password. Outlook.com and Microsoft 365 use a registered Microsoft client and device sign-in. Your organization must permit IMAP and SMTP access. Other compatible providers need a public server name and encrypted mail ports. Account policies and authentication options vary.
+
+## Add phone reception
+
+The desktop alone cannot answer an ordinary phone line. The optional integration needs a Twilio voice number, a configured account and a dedicated HTTPS route to the separate phone receiver. Keep the desktop chat interface local. The office decides which answers callers can hear and which time slots they can book.
+
+Callers can request a callback or confirm an offered appointment. The owner can pause new bookings. The preview does not dial out or synchronize third-party calendars. No phone number is connected by default.
+
+## Manage retained information
+
+Local history is protected by the Windows account and storage permissions. Limit access to the PC, its backups and the shared drive. Remove completed jobs that contain sensitive material. Forgetting a note or unpairing a PC cannot recall a copy that someone has already received. Keep sensitive documents, account details and customer information out of public GitHub issues.
+

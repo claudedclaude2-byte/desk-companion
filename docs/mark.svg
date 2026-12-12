@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" role="img" aria-label="Desk Companion"><defs>
+    <linearGradient id="dc-azure" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#122dbf"/><stop offset=".48" stop-color="#3963fa"/><stop offset="1" stop-color="#98ccff"/>
+    </linearGradient>
+    <linearGradient id="dc-iris" x1="0" y1=".9" x2=".9" y2="0">
+      <stop stop-color="#7ae2fb"/><stop offset=".4" stop-color="#5461eb"/><stop offset=".8" stop-color="#8f87ff"/><stop offset="1" stop-color="#d1bfff"/>
+    </linearGradient>
+  </defs>
+    <path d="M43 7C17 7 4 34 15 56c3 7 12 14 21 18C25 64 24 51 30 41c6-12 18-16 29-13 6 1 14 6 20 17C80 24 65 7 43 7Z" fill="url(#dc-azure)"/>
+    <path d="M45 81c26 0 39-27 28-49-4-7-11-14-21-18 11 10 12 23 6 33-6 12-18 16-29 13-6-1-14-6-20-17-1 21 14 38 36 38Z" fill="url(#dc-iris)"/>
+    <circle cx="44" cy="44" r="7.5" fill="url(#dc-azure)"/>
+  </svg>

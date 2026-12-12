@@ -1,0 +1,37 @@
+# Desk Companion
+
+**A Windows assistant for personal work and the front desk.** Ask a question in a small desktop widget, pick up the thread in Assistant Manager and bring in a colleague when a task needs another pair of hands.
+
+[Explore the project page](https://claudedclaude2-byte.github.io/desk-companion/) · [Capability guide](CAPABILITIES.md) · [Office setup and privacy](OFFICE.md)
+
+> **Development preview** · This repository is the public product guide. The application and Windows builds are private. There is no public installer yet.
+
+## An example from the front desk
+
+A supplier calls to change a delivery. The office needs to know whether the contract allows the change, who is available and what to tell the customer.
+
+1. **Find the evidence.** Ask “Search company documents for delivery changes.” The assistant looks in the connected library and shows matching passages. Open the source to see the exact wording.
+2. **Work out the response.** Select the relevant document and ask “Solve this using the attached file. Give me two options and draft a reply.” Solution Finder divides the work into planning, drafting, critique and revision. You can follow each step.
+3. **Coordinate locally.** Say “Tell Alex that the supplier can deliver on Thursday.” Check the handoff in Team. Alex’s assistant can pick it up from the office share. Alex can accept the task and send back the outcome.
+4. **Close the loop.** Ask “Remind me on Monday at 10:30 to confirm the delivery.” Review the draft email, choose the sending account and approve the exact message.
+
+This is an illustrative workflow for the preview. It describes separate actions, each with its own access requirements.
+
+## What the assistant is being built to do
+
+| At your desk | In the office |
+| --- | --- |
+| Open a compact chat, dictate a question and hear a reply. | Work with an office calendar, offered times, callbacks and reminders. |
+| Search local filenames, open selected documents and compare passages. | Find a procedure or agreement inside an approved shared folder. |
+| Keep project notes, corrections, decisions and follow-ups. | Exchange selected notes, assignments and files with paired colleagues. |
+| Use several local AI roles to turn one request into a draft and a decision. | Hand the result to another desk for follow-up and track the reply. |
+| Read a mailbox, prepare a response and approve a send. | Give callers approved answers and offer appointments through an optional phone connection. |
+
+## Development status
+
+**Desktop foundation** · The local Windows prototype includes the widget, a local language model, document reading, research tools and reminders.
+
+**Current development** · The new manager, chat scheduling, expanded mail setup, Solution Finder, office library, team handoffs and telephone reception are under integration. These features have not been validated in a live office. See the [capability guide](CAPABILITIES.md) for the limits of each.
+
+**Setup matters** · Local model work runs on your PC. Mail, public research, phone service and office sharing use the connections you configure. Read [how information moves](OFFICE.md) before connecting a real account or company folder.
+

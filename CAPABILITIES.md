@@ -1,0 +1,68 @@
+# What you can ask Desk Companion to do
+
+[Overview](README.md) · [Office setup and privacy](OFFICE.md)
+
+The examples below describe the Windows development preview. The new office features are in development and have not been validated with live accounts, users or calls.
+
+## Open the widget and get to work
+
+Use **Ctrl + Alt + D** while the desktop helper is running, or open Desk Companion from Start. The small view has chat, a file picker, a local file search and Mail. Expand to see **Assistant Manager** next to the conversation.
+
+- Dictate a request, ask a question about a selected file or listen to a reply. Speech input requires the local speech components and a working microphone.
+- Open **Private chat** for a temporary exchange without saved notes or file tools. Close it to clear the conversation from that view.
+- Use the writing tools to work on a draft. Public research is a separate online action. Review the sources before using a claim.
+
+## Keep decisions with the work
+
+> Remember that our delivery reports need a one-paragraph summary.
+
+The assistant proposes a note you can edit and save. Organize notes by project, pin important decisions, record a correction and add dates to follow-ups. The brief groups overdue items, work due today and upcoming deadlines. **Plan my day** uses those notes to suggest priorities.
+
+Use **Memory** to inspect, edit, export or forget notes. Pause recall to keep saved notes out of new answers. Shared project preferences apply across your own projects and do not send anything to a colleague.
+
+## Find a document or a clause
+
+| Request | Where to look |
+| --- | --- |
+| “Find my latest PDF” | Local filenames and modification dates in common personal folders. Choose another folder when needed. |
+| “Search company documents for cancellation terms” | A connected folder the office has authorized. Check the matching passage in the original file. |
+| “What needs my attention?” | The files or messages you selected. Check the linked wording for requests, deadlines and follow-ups. |
+| “Compare the sources” | Select two or more files, then ask what changed. |
+
+The file picker accepts PDF, DOCX, XLSX, saved email, CSV, TSV, Markdown, JSON, log and plain text files. The chat reader supports up to five selected sources, up to 8 MiB each. Extraction has limits. A scanned image, protected file or complex spreadsheet may yield little or no usable text. A search can be partial.
+
+## Give a task to Solution Finder
+
+> Solve this using the selected documents. Compare the two delivery options and draft a short recommendation.
+
+One local model works through five roles in sequence. The **planner** identifies the questions. The **worker** drafts an answer. The **critic** looks for mistakes. **Revision** addresses the gaps. The **writer** returns the deliverable with unresolved questions.
+
+See intermediate work, stop a job, resume it, forget it, copy the result or prepare a Team handoff. When a desktop session is interrupted, unfinished jobs wait for you to resume them. The roles share one model and can repeat the same mistake. An answer marked complete only means the final draft was produced.
+
+## Set a reminder from chat
+
+> Remind me on Monday at 10:30 to call the supplier.  
+> Remind me in 20 minutes to check the delivery.
+
+A clear request creates a local reminder with a date, time and time zone. Missing or conflicting details need clarification. Daily and weekly repeats, snooze and completion controls are available. Keep the desktop assistant running for alerts. A project follow-up with a date and a timed reminder are separate items.
+
+## Read and reply to mail
+
+Use **Mail** to select Yahoo, Gmail, iCloud, Outlook.com, Microsoft 365 or a compatible custom IMAP and SMTP service. Open a message, inspect a supported attachment or prepare a reply. The send screen shows the account, server, address, subject and body. It asks for approval of that exact message to one recipient. Provider sign-in and mail access rules apply.
+
+## Run reception
+
+The **Office** panel holds the local agenda, business hours, approved answers, callback requests and times you are willing to offer. **Away** pauses new bookings. A separate phone connection can present approved answers, take a callback request and ask a caller to confirm an available appointment. A local booking does not update another calendar service.
+
+## Bring in a colleague
+
+> Tell Alex that the supplier can deliver on Thursday.  
+> Share this file with Alex.  
+> Send a copy to the shared folder.
+
+Paired handoffs and general folder copies have different audiences. Review the prepared recipient and item in **Team**. A paired desk can receive an encrypted note, assignment or selected file. A plain copy can be read by everyone with access to that folder.
+
+With pickup enabled, the receiving assistant checks the shared folder periodically while the desktop page is running. The recipient can pick up a task, use Solution Finder, respond and mark it complete. Incoming text and files do not run instructions on arrival.
+
+[Read about setup, storage and access](OFFICE.md)
+
