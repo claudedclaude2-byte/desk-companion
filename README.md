@@ -6,6 +6,16 @@
 
 > **Development preview** · This repository is the public product guide. The application and Windows builds are private. There is no public installer yet.
 
+## Start a conversation
+
+If you have the Windows build, open **Desk Companion** from Start. Once it is running, **Ctrl + Alt + D** brings the widget back. A grey suggestion is there to edit. Press **Enter** once to insert it, then again to submit. Use **Esc** to dismiss it. The globe sets the language of text replies.
+
+## Work from the original documents
+
+Open **Documents** to find wording inside a folder you choose. The Windows build includes the Records Intelligence evidence engine. Existing users can preview their Records Intelligence folder and connect it for a read-only session. Conversations and settings stay separate.
+
+The selected files guide the next step. For a supplier agreement, look for the actual notice clause. For a pair of compatible CSV exports, assign each file a role and compare the rows. Open a date on the timeline to see where it came from. Review a dossier before downloading a ZIP containing the originals. See [document tools and limits](CAPABILITIES.md#work-with-the-documents-you-selected).
+
 ## An example from the front desk
 
 A supplier calls to change a delivery. The office needs to know whether the contract allows the change, who is available and what to tell the customer.
@@ -37,7 +47,7 @@ With two paired PCs and pickup enabled, Alex can see the assignment in Team. Ale
 
 **Desktop foundation** · The local Windows prototype includes the widget, a local language model, document reading, research tools and reminders.
 
-**Current development** · The private build includes Assistant Manager, chat scheduling, expanded mail setup, Solution Finder, company search, team handoffs and optional telephone reception. The code is untested. No live office rollout has been verified. See the [capability guide](CAPABILITIES.md) for the limits of each.
+**Current development** · The private build includes Assistant Manager, chat scheduling, expanded mail setup, Solution Finder, company search, team handoffs and optional telephone reception. The widget and controls have had a limited visual check. Document workflows and a live office rollout still need validation. See the [capability guide](CAPABILITIES.md) for the limits of each.
 
 **Setup matters** · Local model work runs on your PC. Mail, public research, phone service and office sharing use the connections you configure. Read [how information moves](OFFICE.md) before connecting a real account or company folder.
 

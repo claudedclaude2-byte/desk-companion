@@ -8,6 +8,9 @@ The examples below describe the Windows development preview. The new office feat
 
 Use **Ctrl + Alt + D** while the desktop helper is running, or open Desk Companion from Start. The small view has chat, a file picker, a local file search and Mail. Expand to see **Assistant Manager** next to the conversation.
 
+- Type in the chat field. While a grey suggestion is visible, press **Enter** to accept it as editable text. Press **Enter** again to submit. Use **↓** to cycle available suggestions, **Esc** to dismiss and **Shift + Enter** to add a line. Suggestions use a local phrase list and the selected document type.
+- The globe opens **Reply language**. Automatic follows your question. Pick a fixed language for this window, or enter a standard language code. The language setting applies to ordinary chat, private chat and questions about selected excerpts. The local model’s fluency varies. Menus, speech support and recognized commands have separate language coverage.
+- Select **Tools** or press **Ctrl + K** inside the assistant. Search for an action, such as “calendar” or “writing”.
 - Dictate a request, ask a question about a selected file or listen to a reply. Speech input requires the local speech components and a working microphone.
 - Open **Private chat** for a temporary exchange without saved notes or file tools. Close it to clear the conversation from that view.
 - Use the writing tools to work on a draft. Public research is a separate online action. Review the sources before using a claim.
@@ -26,10 +29,34 @@ Use **Memory** to inspect, edit, export or forget notes. Pause recall to keep sa
 | --- | --- |
 | “Find my latest PDF” | Local filenames and modification dates in common personal folders. Choose another folder when needed. |
 | “Search company documents for cancellation terms” | A connected folder the office has authorized. Check the matching passage in the original file. |
+| “Search Records Intelligence documents for renewal” | Preview the saved Records folder. Confirm the folder before the search starts. |
 | “What needs my attention?” | The files or messages you selected. Check the linked wording for requests, deadlines and follow-ups. |
 | “Compare the sources” | Select two or more files, then ask what changed. |
 
 The file picker accepts PDF, DOCX, XLSX, saved email, CSV, TSV, Markdown, JSON, log and plain text files. The chat reader supports up to five selected sources, up to 8 MiB each. Extraction has limits. A scanned image, protected file or complex spreadsheet may yield little or no usable text. A search can be partial.
+
+### Work with the documents you selected
+
+1. Use **Files** to select documents, or **Documents** to search inside a local or mapped folder. **File names** looks for a file by name. **Inside documents** looks for matching text.
+2. If you have the earlier Windows app, **Use Records Intelligence folder** shows its saved document location. Confirming gives read-only access for 30 minutes. The earlier app can stay closed. Its history, notes, approvals and account settings stay there.
+3. Select **Add to chat** on a result. Open the file chip to return to the matching passage. A folder search covers up to 120 eligible documents and 64 MiB per request, with additional time and depth limits. Check partial-result notices. Disconnecting ends the folder search. Remove existing attachments separately.
+4. Open **Document tools**. The assistant looks for wording and structure and suggests relevant questions. A suggested document type can be wrong. Check the linked text.
+
+| Selected material | What to try |
+| --- | --- |
+| Contracts and policies | Find notice, renewal or termination wording, steps or exceptions. |
+| Invoices and payment records | Inspect dates, references and amounts in the original passages. |
+| Two compatible CSVs | Choose the prepared and source files. Confirm their roles to compare matches, differences, unmatched rows and exceptions. |
+| Correspondence and meeting notes | Look for requested actions, decisions and owners. |
+| Mixed material | Ask a question or open a timeline. General suggestions appear when the type is uncertain. |
+
+The exact comparison requires two distinct complete UTF-8 CSV exports with the header `row_id,document_id,reference,currency,amount`. The limit is 5,000 rows per file. An Excel preview uses stored values. It does not run formulas or convert a workbook into that CSV format.
+
+**Timeline and dossier.** Ask “Show a timeline” after attaching documents. The timeline orders recognized year-month-day and dotted day.month.year mentions. A date in a document may refer to an offer, a deadline or a past event. An undated preview stays separate. Click through to the original extracted text.
+
+**Prepare an evidence dossier** opens a preview. Downloading the ZIP requires confirmation. The package includes copies of the original files, extracted text and a manifest. Local temporary files are used during preparation. The Records Intelligence verifier checks package integrity and exact passage matches where available. It cannot establish whether a claim is true. Original documents may contain information outside the visible excerpts. Keep the ZIP private.
+
+The evidence workflow accepts selected document files, up to 24 MiB of originals in total. Remove email messages first. Scanned pages require text recognition before these features can read them. The reader inspects up to 40 PDF pages and limits extracted text to 100,000 characters per document. Review any extraction warnings.
 
 ## Give a task to Solution Finder
 
