@@ -6,6 +6,10 @@
 
 > **Development preview** · This repository is the public product guide. The application and Windows builds are private. There is no public installer yet.
 
+## Catch up before a client call
+
+Type **Show client history for Field Studio**. Use the client's full recorded name. Check overdue work, current approved estimates and past versions alongside filed correspondence and bookings. Open a source before promising a date or price.
+
 ## Start your day
 
 Type **Show my priorities**. Open a deadline, check a tracked reply or prepare a task for a colleague. Snooze a suggestion without moving the real deadline. Press **Ctrl + K** in the project window to search the tools and star favorites.

@@ -80,6 +80,10 @@ In **Desk roles**, protect the desk with the administrator passphrase, then issu
 
 Replace a lost key or revoke it when access ends. Old offline deliveries cannot be retried with a new key. Review waiting items before changing the policy. Operators share the same local project inbox and desk permissions. Other PCs still authenticate the paired desk. Use separate Windows accounts for operating-system file isolation.
 
+### Compare a task between two desks
+
+Open **Receipt history** on a shared task. Compare the same step on each desk, such as pickup or completion. A matching SHA-256 fingerprint links both desks to the same encrypted packet. A queued task can still be waiting for delivery. A copy in a shared folder does not establish that a colleague opened it. Resolve conflicting results with the other desk before applying a change.
+
 ## Protect company memory
 
 A project is the boundary for searching records on one PC. Anyone using that same unlocked profile may see the project. Use separate Windows accounts for people who need separate access. Pairing desks does not grant access to each other’s histories.

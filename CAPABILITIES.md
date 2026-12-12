@@ -32,6 +32,16 @@ Search the active project for a client, a reference or a few words. Choose **Bes
 
 The view uses the current project. It skips private Knowledge notes and global notebook entries. It does not crawl a mailbox, a shared drive or other desks. [See who can read a record](https://claudedclaude2-byte.github.io/desk-companion/memory.html).
 
+### Open a client timeline
+
+Type **Show client history for Field Studio** or choose **Client history** on a matching record. Examples include **Zeige Kundenverlauf für Field Studio** and **Prikaži istoriju klijenta Field Studio**. The view matches the full recorded name in the active project. The search normalizes Unicode characters, letter case and spaces. For example, Blaße and Blasse match. Clients whose names match after normalization can appear together. A different email address or longer legal name may require a separate search. Check the source before acting.
+
+Use **Overdue** for missed deadlines and **Approved estimates** for current approvals. **Needs review** includes pending and withdrawn estimates. Older estimates appear under **Past estimates** even when an earlier version was approved. Open a record to inspect its source or versions. Dates can be planned deadlines, booking dates or dates filed. A saved meeting or message appears if filed under that client. This view does not scan an entire mailbox or infer connections between names.
+
+### Double-check a scanned amount
+
+Choose **Check amounts** on a scanned page. Desk Companion tries a local second reading of up to six numeric lines with an available English recognizer. Compare both readings against the page. A disagreement may involve just spacing or a changed sign. Even matching readings can be wrong. If the crop is unavailable, inspect the original. A correction needs your explicit acceptance before you apply it to the draft. Confirm the amount again when opening Finance from the scan or a saved version. This prepares a draft. Saving remains a separate action.
+
 ### Check the original wording
 
 Select records and choose **Find exact quotes**. Enter a short phrase such as **Oak delivery**. The local search shows matching sentences, a revision identifier and line numbers in the filed text. Page labels come from the saved scan. Choose **Check source** to recheck the selection and highlight the wording in context. This search does not send an AI request. If the wording is missing, try another term or open the original document.
@@ -86,6 +96,12 @@ Use the task options to change the owner or deadline and add a local reminder. R
 
 In **Show meetings**, select **Reply to .ics** and choose an invitation. **Check and track file** records its revision locally. Select the invited address and your answer. Review the organizer, event, time zone and response before downloading the reply. A newer update or cancellation can invalidate an earlier invitation. Saving the reply file does not send a message, reserve time or update an online calendar.
 
+### Record an attendee reply
+
+After you send an exported invitation yourself, choose **Record as sent** on that exact revision. Select **Import reply (.ics)** and check the event and attendee. Verify the sender independently before you record the response. A calendar file alone cannot establish who sent it. The local list shows the latest reply for each attendee. An identical reply is recognized on a second import. An old reply cannot update a rescheduled appointment.
+
+The availability panel displays when it last read busy times and when they expire. Reconnect or reselect a file for a fresh check. Neither the reply import nor the availability check sends mail.
+
 ### Move selected records to another PC
 
 > Open portable recovery
@@ -99,6 +115,10 @@ The basic archive contains only the selected current entries. For a larger **pro
 Choose **Include inactive history** to take a reference copy of task batches, appointments or individually chosen reminders. Choose **Rehearse only** to check the encrypted file, section counts, totals and broken links without restoring anything. Keep the report private. Enter the passphrase again to preview a restore. History stays inactive and cannot trigger alerts or deliveries.
 
 A preview first stages the snapshot in an empty temporary project. Compare the records and choose local files to match names and SHA-256 hashes. Restore a snapshot into an empty project. The receipt offers **Undo snapshot restore** while the imported sections remain unchanged. Refresh after ten minutes for a fresh check. Undo leaves any files already downloaded in place. Review the section counts, totals, conflicts and file hashes first. Populated destination sections block restoration. Restored estimates need a fresh decision. Original files stay in local project data until removed. Select a file to download it. Keep the passphrase separate and practice restoring to another profile before relying on the archive. Mail, credentials, pairings, permissions, active task queues, live appointments and settings require separate arrangements.
+
+### Keep a recovery report
+
+Download a report after rehearsal, during snapshot preview or after restoring. The preview separates verified copies, changed files, missing files, extra files and unchecked items. Reports include counts, exclusions and next steps. Client names, original filenames, document text, passwords and amounts stay out of the report. Compare files in the original preview if you need to find a specific mismatch.
 
 ## Start the day
 
