@@ -46,17 +46,23 @@ Use **Overdue** for missed deadlines and **Approved estimates** for current appr
 
 ### Double-check a scanned amount
 
-Choose **Check amounts** on a scanned page. Desk Companion tries a local second reading of up to six numeric lines with an available English recognizer. Compare both readings against the page. A harmless spacing difference can be distinguished from a change to signs, separators or currency. Even matching readings can be wrong. If the crop is unavailable, inspect the original.
+Choose **Check amounts** on a scanned page. Desk Companion tries a second local reading of up to six numeric lines with an available English recognizer. Start with disagreements between **First reading** and **Second reading**. Choose **Show on page** to inspect the crop for a stamp, currency or missing sign. Choose **Check field** to review the editable value. If the line location is unavailable, choose **View original**.
+
+For example, **−1.234,50 EUR** and **1.234,50 EUR** have the same digits but opposite signs. Check the minus sign, parentheses, currency and decimal separator before accepting a correction. Even two matching readings can be wrong.
 
 Accept each correction you want, then choose **Use selected pages** to transfer the reviewed text to the draft. Where available, select **Save correction history with this document** before **Save to memory**. The local history ties the edits to the file fingerprint, page and original line. It can include both readings. If you edit the draft again, return to the source and check it again. **Save progress** is a separate way to resume an unfinished scan.
 
-When you reopen a filed document, **Saved scan review · history only** shows retained edits. Editing or deleting the record can remove this history. It stays on this PC. Confirm the numeric amount when preparing a Finance draft, even if you skipped the second reading or used an earlier saved version. Saving the entry is a separate action.
+When you reopen a filed document, **Saved scan review · history only** shows retained edits. Editing or deleting the record can remove this history. It stays local unless you include it in a supported [project snapshot](#move-selected-records-to-another-pc). Confirm the numeric amount again in a Finance draft, even if you skipped the second reading or used an earlier saved version. Saving the ledger entry is a separate action.
 
 ### Check the original wording
 
 Select records and choose **Find exact quotes**. Enter a short phrase such as **Oak delivery**. The local search shows matching sentences, a revision identifier and line numbers in the filed text. Page labels come from the saved scan. Choose **Check source** to recheck the selection and highlight the wording in context. This search does not send an AI request. If the wording is missing, try another term or open the original document.
 
 Choose **Check a statement** and paste an answer or a short list of claims. For each sentence, look for exact wording, a possible disagreement or missing support. Source labels stay searchable but cannot prove a claim. Check the highlighted text and the page number against the original. A matching quotation establishes what a record says. The record itself could be wrong.
+
+In **Solution Finder**, look for **Dates in the selected records**, **Amounts in the selected records**, **Related commitments** and **Other terms to review**. Each section can show up to six passages. Select fewer records to narrow the search. These passages provide context. Only a complete statement can count as an exact wording match.
+
+If the source reads “Delivery on 12 March was cancelled”, finding “12 March” cannot establish that delivery will happen. Check the client ID, revision and any later correction. A price can belong to an old estimate or a different client with the same name.
 
 The assistant flags some changes in prices, dates and negation for review. It can miss paraphrases or flag a change in formatting. For two selected items, use **Compare two records**. The comparison follows selection order, shows up to 72 changed rows and switches to line positions for long documents. Check the underlying sources before making a decision.
 
@@ -117,25 +123,38 @@ After you send an exported invitation yourself, choose **Record as sent** on tha
 
 The availability panel displays when it last read busy times and when they expire. Reconnect or reselect a file for a fresh check. Neither the reply import nor the availability check sends mail.
 
+Choose **Check status** if you are unsure whether the calendar is current. If sign-in is pending, finish it in the browser and wait for the indicated retry time. For expired access, reconnect the intended account. For denied access, review its permissions first. If the service is unavailable, try again later or choose a current calendar file. Read the updated busy times and recheck the proposed time. Missing information cannot establish that the time is free.
+
 ### Move selected records to another PC
 
 > Open portable recovery
 
-Select up to 25 eligible filed records. Enter a passphrase of at least 12 characters twice and choose **Download encrypted backup**. Keep the resulting .dcr file on a separate protected drive. Store the passphrase separately. You need it to read the file.
+For a **records-only backup**, select up to 25 eligible filed records. Enter a passphrase of at least 12 characters twice and choose **Download encrypted backup**. Keep the resulting .dcr file on a separate protected drive. Store the passphrase separately. You need it to read the file.
 
-On the destination PC, open the intended project, choose the file and enter the original passphrase. Preview the new records before confirming. The assistant skips exact duplicates and adds new copies without replacing existing records. Check the restored text and source labels before relying on them.
+On the destination PC, open the intended project, choose the file and enter the original passphrase. Preview new records before confirming. A records-only restore skips exact duplicates and adds copies without replacing existing entries. A project snapshot uses the additional checks below.
 
 The basic archive contains only the selected current entries. For a larger **project snapshot**, choose optional prior versions, jobs with estimate history, ledger entries with payments or specific original files. You can select up to eight files, each up to 2 MiB and together up to 4 MiB. The encrypted snapshot limit is 8 MiB.
 
+#### Decide which client details can travel
+
+Check the options in your private build before relying on a backup. The basic archive leaves out client profiles and saved scan reviews. If the snapshot offers these options, decide on each separately.
+
+- **All client profiles.** This can include the entire project directory, including clients with no selected record, plus approved aliases, billing contacts and addresses. Only links to included records, jobs, estimate versions and ledger entries can travel. The original client labels remain visible. Directory undo history stays on the original PC.
+- **Scan corrections for selected documents.** Take the retained review for eligible selected documents. It can contain the original wording and both readings. Keep the original file separately for future comparisons. A restored correction cannot approve a financial entry.
+
+Expand **Review incoming profiles** and compare billing details. Names and aliases can match after normalization. The destination gives each imported profile a new ID. Check the counts and, when matches are reported, confirm **I reviewed the matches. Keep incoming profiles separate.** If you cannot identify the right client, cancel and review the source project.
+
 Choose **Include inactive history** to take a reference copy of task batches, appointments or individually chosen reminders. Choose **Rehearse only** to check the encrypted file, section counts, totals and broken links without restoring anything. Keep the report private. Enter the passphrase again to preview a restore. History stays inactive and cannot trigger alerts or deliveries.
 
-A preview first stages the snapshot in an empty temporary project. Compare the records and choose local files to match names and SHA-256 hashes. Restore a snapshot into an empty project. The receipt offers **Undo snapshot restore** while the imported sections remain unchanged. Refresh after ten minutes for a fresh check. Undo leaves any files already downloaded in place. Review the section counts, totals, conflicts and file hashes first. Populated destination sections block restoration. Restored estimates need a fresh decision. Original files stay in local project data until removed. Select a file to download it. Keep the passphrase separate and practice restoring to another profile before relying on the archive. Mail, credentials, pairings, permissions, active task queues, live appointments and settings require separate arrangements.
+Preview the snapshot before writing anything. Compare section counts, totals, conflicts and attachment hashes. An empty project is the simplest destination. Existing records, jobs, ledger entries or files in a section you want to restore can block the restore. Review each warning before proceeding. Refresh an expired preview after ten minutes.
+
+After restoring, check the client histories and review estimates again before approving a price. Download any original files you need from local project storage. **Undo snapshot restore** is available only while the required project data remains unchanged. Undo leaves files already downloaded in place. Mail, credentials, Team pairings, permissions, active queues, live appointments and settings require separate arrangements.
 
 ### Keep a recovery report
 
 Download a report after rehearsal, during snapshot preview or after restoring. The preview separates verified copies, changed files, missing files, extra files and unchecked items. Reports include counts, exclusions and next steps. Client names, original filenames, document text, passwords and amounts stay out of the report. Compare files in the original preview if you need to find a specific mismatch.
 
-Use **Recovery checklist** to compare the originals and review client links, Access, Mail, Calendar and Team. The checkmarks reset when you reload. They never reconnect accounts or grant permissions. Permanent client profiles, billing contacts, aliases, identity links and saved scan correction history stay outside the portable backup. Create the profiles you need on the destination PC, then [link each restored record](#open-a-client-timeline).
+Use **Recovery checklist** to compare the originals and review client links, Access, Mail, Calendar and Team. The checkmarks reset when you reload. They never reconnect accounts or grant permissions. If you omitted the directory or restored an older archive, create any missing profiles and [link each restored record](#open-a-client-timeline) after checking its original label.
 
 If someone changes the destination while you review a restore, refresh the preview and compare again. A later edit may prevent undo. Resolve missing or mismatched files before relying on the copy.
 
@@ -143,9 +162,19 @@ If someone changes the destination while you review a restore, refresh the previ
 
 Choose **Morning follow-up** or type **Show my follow-ups**. Use **Show** to filter jobs, tracked mail, invitations, invoices, the task queue or Team. Check the commitment, latest decision and next owner. Only accessible sources in this project are considered. An unavailable source can leave a gap in the list.
 
-Choose **Review** to recheck an item. Open the original when available. Resolve a disputed item at its source. For eligible items, use **Draft reply**, **Draft task** or **Draft reminder**. Check the recipient, edit the text and use **Check and copy**. A changed source may require a new review. The clipboard receives text only. No file is attached. Closing the draft discards the edits.
+Choose **Review** and open the original when available. Check the latest balance, deadline and client ID. If a job and its estimate point to different clients, resolve the links first. A deadline can still matter while the amount is in doubt.
 
-Paste the text into the appropriate tool and explicitly confirm any send, task or reminder there. You can also use the broader Today view.
+| What you need | What to check |
+| --- | --- |
+| A reminder about an invoice | Choose **Draft reminder**, edit the text and select **Review reminder**. Check the day, local time and time zone before choosing **Schedule reminder**. |
+| A task for unfinished work | Choose **Draft task**, edit the text and select **Review task**. Check the source and wording before choosing **Create task**. Sharing through Team takes a separate action. |
+| A reply to a tracked message | **Draft reply** appears on eligible items with a recipient. Choose **Review reply** and check the address and wording. **Open in Mail** leaves the draft unsent. |
+
+Direct actions depend on your build. Choose **Edit draft** to make changes before confirming. A reply still needs separate approval in Mail.
+
+If you see **Check and copy**, it rechecks the source and copies the text without attachments. Copying never schedules a reminder or sends a message. Paste into the appropriate tool and confirm there.
+
+If a source, permission or client link changes, refresh and review the item again. If you lose the result of a save, check the destination. Use **Retry same request** when offered to avoid creating another request. Keep any unsaved text you need before closing a draft.
 
 > Show my priorities
 

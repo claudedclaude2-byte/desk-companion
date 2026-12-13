@@ -8,7 +8,15 @@ This page describes the development design. The software is still in private dev
 
 Each Windows user has a local profile. The desktop needs an installed local language model and the approved runtime components. The office installation scripts are designed for an administrator to prepare an offline kit and independently supply approved dependencies. An installation does not transfer another person’s accounts, conversations, pairings or documents.
 
-For a private installation, have an administrator verify the expected publisher and file integrity before opening the kit. A package check alone cannot tell you whether the widget starts on a particular PC, whether **Ctrl + Alt + D** is available or whether its offline language packs work. Check these in a separate Windows profile with fictional material. Signed-installer and clean-machine validation remain outstanding.
+### Check a private installation
+
+1. Ask the administrator for the expected publisher and file fingerprints through a trusted channel. Check the kit before running it. Stop if a script has changed or the publisher cannot be verified.
+2. Start the widget in a separate Windows profile with fictional material. Check the displayed shortcut, type a question and open a test file. Confirm the required language packs are available. If the default shortcut is occupied, use the one the launcher registered.
+3. If an update fails verification, preserve the profile, installation folders and recovery information. A fallback selects a previously verified build. It leaves the damaged copy in place. If no verified fallback exists, ask the administrator to inspect the installation before proceeding.
+
+Where a separate repair tool is supplied, use an independently verified package for the exact version. Review the target and confirm the repair. Keep the damaged copy for diagnosis if one is retained. Repairing a version while a healthy fallback is selected leaves the fallback active. Check the selected version afterward. A successful package check cannot establish that the widget starts on this PC.
+
+A signed installer, clean-machine installation and physical shortcut activation still require verification.
 
 The office can adopt one capability at a time.
 
@@ -36,7 +44,13 @@ A named handoff uses encrypted files. Folder observers may still see metadata. A
 
 ## Check a delayed delivery
 
-Check Team health and the destination before sending. If a handoff is waiting, check the shared folder, project and recipient. A retry rechecks the desk, original folder and project. Older items without that information may stay blocked. Check conflicting receipts before choosing an outcome. A desk key identifies the paired installation. It cannot prove which individual is sitting at the PC.
+Open **Team** and check the destination and delivery status before sending a second copy.
+
+- **Original folder offline.** Reconnect the same share and choose **Check folder**. If **Retry** is available, use it on the waiting item. The same sealed copy is checked against current permissions.
+- **Access changed.** Check the paired desk, project code and operator key. For a file, check file transfer permission too. A replaced key may require a new review. Check whether the first copy arrived before preparing another handoff.
+- **Conflicting files or receipts.** Keep both copies. Ask the folder owner to check the conflict. [Compare the receipt for the same step on both desks](#compare-a-task-between-two-desks) before applying a task update.
+
+A posted file may still be waiting for pickup. A desk key identifies the paired installation. It cannot identify the person at the keyboard.
 
 ## Control what appears on the Team board
 
@@ -98,12 +112,20 @@ Open **Receipt history** on a shared task. Compare the same step on each desk, s
 A project is the boundary for searching records on one PC. Anyone using that same unlocked profile may see the project. Use separate Windows accounts for people who need separate access. Pairing desks does not grant access to each other’s histories.
 
 - **Client profiles.** Record only the contact and address details needed for billing. An approved alias can suggest a profile. Review the record and link it manually. Original labels stay on the records, even after a merge.
-- **Drafts.** Morning follow-ups recheck the source before copying text. Clipboard contents can be visible to other applications. Check where you paste and review the recipient and attachments separately.
+- **Morning actions.** A confirmed task or reminder can change local data. Check the project, client and time zone. A reply handed to Mail is an unsent draft. Check the sending account and recipient separately. Clipboard contents can be visible to other applications.
 - **Local copies.** Filing text creates a separate project record. Deleting the original file does not remove that record. Remove filed copies from Memory and saved AI reviews from Solution Finder separately.
 - **Sharing.** For a job, estimate, invoice, booking, tracked reply or workflow, choose **Prepare Team note**. Select one paired desk and review the exact text. Sending gives that desk an independent encrypted message. Removing your record cannot recall the message.
 - **Retention.** Versions stores selected eligible Knowledge notes on this PC alongside the project. Review titles, bodies and source labels before capture. Delete old versions when you no longer need them. A restored note starts private. Decide separately who may receive it.
 - **Recovery.** These versions help with an accidental edit or deletion. Losing the drive can also lose its local versions. Use [portable recovery](CAPABILITIES.md#move-selected-records-to-another-pc) for selected current filed entries. Keep a separate protected backup of other critical records. Practice restoring a copy into an empty project.
-- **After a move.** Portable backups omit permanent client profiles, aliases, client links and saved scan correction histories. Recreate the profiles and link each original label to the right client. Use the [recovery checklist](CAPABILITIES.md#keep-a-recovery-report) to review access, mail, calendars and paired desks separately.
+- **Before a move.** Review who needs the encrypted copy. An optional directory transfer can include every client’s billing contact, aliases and address, even if you selected just one document. A saved scan correction can contain line text. Decide whether to include each section and keep the passphrase separate.
+
+### Practice a move
+
+1. In a test project, create two clients called Field Studio and give them different contacts. Link a fictional invoice to one client and a repair job to the other. Save a correction on a sample scan if your build supports it.
+2. Make an encrypted project snapshot. Review **All client profiles** and **Scan corrections for selected documents** separately when available. Include the associated invoice, job and document. Keep the original scan if you need to check it later.
+3. On the destination, choose **Rehearse only**. Check the counts and file matches. Then preview a restore in a test project without overlapping records. If the destination already has its own Field Studio profile, review the incoming profiles and confirm they should stay separate.
+4. After restoration, open each client’s history. New profile IDs are expected. Check that the original contact and links on the destination survived, the incoming invoice and job are separate, and the correction can be reviewed. If an option was missing, [recreate the links](CAPABILITIES.md#open-a-client-timeline) from the original labels.
+5. Use the [recovery checklist](CAPABILITIES.md#keep-a-recovery-report) to review access, mail, calendars and paired desks. Reconnect the intended calendar account and read current busy times before confirming a new appointment. If you are testing undo, do it before editing the restored data.
 
 ## Manage retained information
 

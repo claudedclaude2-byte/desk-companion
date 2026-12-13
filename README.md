@@ -14,7 +14,7 @@ In **Company memory → Clients**, each saved profile has its own ID. You decide
 
 ## Start your day
 
-Choose **Morning follow-up** or type **Show my follow-ups**. Check an unanswered invitation, a tracked email or unfinished work. Review the original and prepare editable text for a reply, task or reminder. Copy it to the appropriate tool and approve any action there.
+Type **Show my follow-ups** and open an invoice. Check the balance and client ID. In builds with direct actions you can create a local task or set a reminder after reviewing the date, time and time zone. On a tracked message with a recipient, open an editable reply in Mail. You decide whether to send it. [Try the morning review](CAPABILITIES.md#start-the-day).
 
 Type **Show my priorities**. Open a deadline, check a tracked reply or prepare a task for a colleague. Snooze a suggestion without moving the real deadline. Press **Ctrl + K** in the project window to search the tools and star favorites.
 
@@ -22,7 +22,9 @@ Choose **Side chat** to explore a question without losing the message you are wr
 
 ## Start a conversation
 
-If you have the Windows build, open **Desk Companion** from Start. Once it is running, **Ctrl + Alt + D** brings the widget back. A grey suggestion is there to edit. Press **Enter** once to insert it, then again to submit. Use **Esc** to dismiss it. The globe sets the language of text replies.
+If you have the Windows build, open **Desk Companion** from Start. Once it is running, **Ctrl + Alt + D** brings the widget back. A grey suggestion is there to edit. Press **Enter** once to insert it, then again to submit. Use **Esc** to dismiss it. The globe sets the language of text replies. If the shortcut is busy, check **Keyboard shortcut** in the tray menu.
+
+Use the sun or moon in the top bar to switch between dark and light mode. The choice stays in this browser profile. The welcome eye follows the pointer. Turn off Windows animation effects to keep it centered. Some document and planning views keep their own colors.
 
 ## Pick up a client’s story
 
@@ -30,11 +32,19 @@ Ask **“Find in company memory Example Studio”**. Switch to **Timeline** to p
 
 If the first page says “approved” and the second says “not approved”, choose **Find exact quotes** and check the page labels before acting. For two filed records, choose **Compare two records** to see the changed wording and amounts.
 
+A date in an answer can match the record even when the rest of the sentence has no exact match. Open the linked passage and check for a correction or cancellation. [Read a source check](CAPABILITIES.md#check-the-original-wording).
+
 When a customer asks to meet, open the email and choose **Prepare meeting** or ask **“Show meetings”**. Check appointments and bookings, read an optional calendar snapshot, try an alternative time and prepare an invitation for review. [See how calendar access works](CAPABILITIES.md#prepare-a-meeting).
 
 When the plan is ready, choose **Review task queue**. Approving it sets up five linked tasks. A colleague can return a completion receipt through Team. You decide whether to use it. Change the owner, add a deadline or set a local reminder. Archive the batch when finished.
 
 [Set handoff permissions](OFFICE.md#choose-what-each-desk-can-receive) · [Back up selected records](CAPABILITIES.md#move-selected-records-to-another-pc)
+
+## Move a project to another PC
+
+Ask **Open portable recovery**. A basic backup takes selected current records. For a project snapshot, check whether your build offers separate choices for the client directory and saved scan corrections. The directory can include billing contacts for clients outside your selection. Review the scope before export.
+
+Rehearse the restore first. If the new PC already has a client named Field Studio, compare the two profiles before linking any work. A matching name is only a suggestion. [Practice a move with fictional records](OFFICE.md#practice-a-move).
 
 If the bill is €1,234.50 and you expect to start with €2,000, ask **“Show forecast”**. With no other movements, that leaves €765.50. Try postponing incoming payments to see where cash might run short.
 
