@@ -8,6 +8,8 @@ This page describes the development design. The software is still in private dev
 
 Each Windows user has a local profile. The desktop needs an installed local language model and the approved runtime components. The office installation scripts are designed for an administrator to prepare an offline kit and independently supply approved dependencies. An installation does not transfer another person’s accounts, conversations, pairings or documents.
 
+For a private installation, have an administrator verify the expected publisher and file integrity before opening the kit. A package check alone cannot tell you whether the widget starts on a particular PC, whether **Ctrl + Alt + D** is available or whether its offline language packs work. Check these in a separate Windows profile with fictional material. Signed-installer and clean-machine validation remain outstanding.
+
 The office can adopt one capability at a time.
 
 | Capability | Required setup | Where information goes |
@@ -78,7 +80,14 @@ A changed policy invalidates pending approvals. Keep copies already delivered in
 
 In **Desk roles**, protect the desk with the administrator passphrase, then issue a private key for each person who needs this project’s Team inbox. Give the key to its owner privately. The key is shown only once. Each operator signs in to **Team** on this PC for up to 15 minutes. Sign out before handing the PC to someone else. Signing out or expiry clears unsent Team drafts on that page.
 
-Replace a lost key or revoke it when access ends. Old offline deliveries cannot be retried with a new key. Review waiting items before changing the policy. Operators share the same local project inbox and desk permissions. Other PCs still authenticate the paired desk. Use separate Windows accounts for operating-system file isolation.
+For a protected project, start in **Desk roles** and use **Issue private key**. Review each operator separately. Both sensitive permissions start off.
+
+- Choose **Allow file transfers** for a person who needs to handle Team files. Permissions for the paired desk and project still apply.
+- Choose **Allow finance approvals** for a person responsible for recording financial changes and estimate decisions. The person must sign in to Team and review the individual action. Granting permission never approves a price or sends money.
+
+Before changing access, check the waiting handoffs. Use **Replace key** for a lost key or **Revoke** when access ends. A replacement starts without the old grants. Old offline deliveries cannot be retried with a new key. After a permissions change, sign in again and check the recipient and files before preparing a fresh handoff. Delivered copies remain with their recipients.
+
+Operators share the local project inbox. These controls limit actions inside Desk Companion. Use separate Windows accounts to isolate files. A private-network trial on two physical PCs remains outstanding.
 
 ### Compare a task between two desks
 
@@ -88,10 +97,13 @@ Open **Receipt history** on a shared task. Compare the same step on each desk, s
 
 A project is the boundary for searching records on one PC. Anyone using that same unlocked profile may see the project. Use separate Windows accounts for people who need separate access. Pairing desks does not grant access to each other’s histories.
 
+- **Client profiles.** Record only the contact and address details needed for billing. An approved alias can suggest a profile. Review the record and link it manually. Original labels stay on the records, even after a merge.
+- **Drafts.** Morning follow-ups recheck the source before copying text. Clipboard contents can be visible to other applications. Check where you paste and review the recipient and attachments separately.
 - **Local copies.** Filing text creates a separate project record. Deleting the original file does not remove that record. Remove filed copies from Memory and saved AI reviews from Solution Finder separately.
 - **Sharing.** For a job, estimate, invoice, booking, tracked reply or workflow, choose **Prepare Team note**. Select one paired desk and review the exact text. Sending gives that desk an independent encrypted message. Removing your record cannot recall the message.
 - **Retention.** Versions stores selected eligible Knowledge notes on this PC alongside the project. Review titles, bodies and source labels before capture. Delete old versions when you no longer need them. A restored note starts private. Decide separately who may receive it.
 - **Recovery.** These versions help with an accidental edit or deletion. Losing the drive can also lose its local versions. Use [portable recovery](CAPABILITIES.md#move-selected-records-to-another-pc) for selected current filed entries. Keep a separate protected backup of other critical records. Practice restoring a copy into an empty project.
+- **After a move.** Portable backups omit permanent client profiles, aliases, client links and saved scan correction histories. Recreate the profiles and link each original label to the right client. Use the [recovery checklist](CAPABILITIES.md#keep-a-recovery-report) to review access, mail, calendars and paired desks separately.
 
 ## Manage retained information
 

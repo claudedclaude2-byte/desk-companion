@@ -2,7 +2,7 @@
 
 [Overview](README.md) · [Office setup and privacy](OFFICE.md)
 
-The examples below describe the Windows development preview. The new office features are in development and have not been validated with live accounts, users or calls.
+This guide describes features in development. Availability varies by private Windows build. There is no public installer. Testing with two physical PCs, live calendar accounts, a signed installer and a clean Windows machine remains outstanding.
 
 ## Open the widget and get to work
 
@@ -34,13 +34,23 @@ The view uses the current project. It skips private Knowledge notes and global n
 
 ### Open a client timeline
 
-Type **Show client history for Field Studio** or choose **Client history** on a matching record. Examples include **Zeige Kundenverlauf für Field Studio** and **Prikaži istoriju klijenta Field Studio**. The view matches the full recorded name in the active project. The search normalizes Unicode characters, letter case and spaces. For example, Blaße and Blasse match. Clients whose names match after normalization can appear together. A different email address or longer legal name may require a separate search. Check the source before acting.
+Type **Show client history for Field Studio** or choose **Client history** on a record. Other examples include **Zeige Kundenverlauf für Field Studio** and **Prikaži istoriju klijenta Field Studio**.
+
+1. In **Company memory → Clients**, choose **Add client**. Enter the name, optional billing contact and address. Enter approved aliases one per line, then choose **Save client**. Every profile has its own ID in this project. Two businesses can share a name.
+2. Open **Records** and choose **Multiple matches** to find names that could refer to more than one profile. Read the original label and excerpt, compare the ID and billing details, choose the client and press **Link record**. You can also start from **Assign client** on an eligible search result. Creating a profile never links a record by itself.
+3. Open a profile and choose **Client history** to see only linked records. A search matching one profile name or alias opens its history. When multiple profiles match, select **Choose client**. Without a matching profile, the search groups unassigned records by their full recorded name. Unicode, case and spacing differences can disappear during matching. For example, Blaße and Blasse may appear together.
+
+To correct one link, choose **Review client**, then **Move record** or **Unlink record**. To split a history, create a second client and move the relevant records individually. To combine duplicate profiles, open the profile to retire, choose **Merge clients**, check **Keep this client** and confirm **Merge into selected client**. Links move to the chosen profile. Original labels stay on the records. Review the surviving profile’s aliases and billing details separately. Use **Undo last change** when offered to reverse the most recent directory change. If a record changed or access was withdrawn, refresh and review the current source.
 
 Use **Overdue** for missed deadlines and **Approved estimates** for current approvals. **Needs review** includes pending and withdrawn estimates. Older estimates appear under **Past estimates** even when an earlier version was approved. Open a record to inspect its source or versions. Dates can be planned deadlines, booking dates or dates filed. A saved meeting or message appears if filed under that client. This view does not scan an entire mailbox or infer connections between names.
 
 ### Double-check a scanned amount
 
-Choose **Check amounts** on a scanned page. Desk Companion tries a local second reading of up to six numeric lines with an available English recognizer. Compare both readings against the page. A disagreement may involve just spacing or a changed sign. Even matching readings can be wrong. If the crop is unavailable, inspect the original. A correction needs your explicit acceptance before you apply it to the draft. Confirm the amount again when opening Finance from the scan or a saved version. This prepares a draft. Saving remains a separate action.
+Choose **Check amounts** on a scanned page. Desk Companion tries a local second reading of up to six numeric lines with an available English recognizer. Compare both readings against the page. A harmless spacing difference can be distinguished from a change to signs, separators or currency. Even matching readings can be wrong. If the crop is unavailable, inspect the original.
+
+Accept each correction you want, then choose **Use selected pages** to transfer the reviewed text to the draft. Where available, select **Save correction history with this document** before **Save to memory**. The local history ties the edits to the file fingerprint, page and original line. It can include both readings. If you edit the draft again, return to the source and check it again. **Save progress** is a separate way to resume an unfinished scan.
+
+When you reopen a filed document, **Saved scan review · history only** shows retained edits. Editing or deleting the record can remove this history. It stays on this PC. Confirm the numeric amount when preparing a Finance draft, even if you skipped the second reading or used an earlier saved version. Saving the entry is a separate action.
 
 ### Check the original wording
 
@@ -90,7 +100,12 @@ Use the task options to change the owner or deadline and add a local reminder. R
 2. Expand **Check an external calendar** to read a chosen iCalendar file up to 512 KiB. Specify the zone for dates without offsets. The reader expands a limited set of daily and weekly repeats with a defined end, up to 512 occurrences per series. Check unsupported exceptions, ambiguous times, custom zones and partial imports yourself.
 3. For an online check, enable **Read email** in Access. Use your Google desktop client registration with Calendar API enabled, or a Microsoft public client registration with delegated calendar access. Enter the primary calendar email and sign in to that account in your browser. The online form asks permission to check the address before reading availability. A mismatch stops the read. A pending Microsoft sign-in can be retried after the displayed delay. Never enter your account password into the calendar form.
 4. Choose **Read busy times**. Online checks use one primary calendar for 31 days starting today UTC. Google uses free/busy access. Microsoft reads the default calendar view and requests start, end, cancellation and availability fields. Partial responses require manual checking. A new snapshot replaces the previous one. Busy times remain in memory for up to 15 minutes.
-5. Check the proposed time against this project’s appointments, bookings and available calendar snapshot. Choose an alternative if needed. Save locally, reschedule or cancel here. An optional reminder is separate and stays at its original time until changed. With one attendee you can prepare an email invitation for review. You can also review and download an iCalendar invitation, update or cancellation. Check the organizer, attendees and local times. Changes keep the invitation identifier. To change recipients, cancel the old invitation and prepare a new one. All-day events end at the start of the following day. Decide separately whether to move or cancel a linked reminder. Downloading does not send an email or write to the provider calendar.
+5. Choose **Check proposed time**. Compare the local time, time zone, UTC offsets and elapsed minutes. A meeting across a clock change can last a different number of minutes than the clock suggests. If a time is skipped or repeated, choose an unambiguous one. All-day events use an exclusive end date. Check again after changing the calendar or refreshing busy times.
+6. Save locally. With one attendee you can draft an email invitation for review. For a calendar file, choose **Invitation file** and check the organizer, guests and time. Downloading a file neither sends email nor changes an online calendar.
+
+Use **Reschedule** for a time change. The updated invitation keeps its identifier and starts a new revision. Review existing reminders separately. Replies to the previous revision no longer count.
+
+If you change the guest list after exporting an invitation, check the proposed time again. Compare both lists before choosing **Replace appointment**. This clears prior replies and keeps the old appointment under **Cancellations** with any linked reminder still active. Review the **Cancellation file** for the original attendees and the new **Invitation file** for the revised guest list separately. The new appointment has its own identifier and starts unsent. Nobody is contacted automatically.
 
 ### Reply to a calendar file
 
@@ -120,7 +135,17 @@ A preview first stages the snapshot in an empty temporary project. Compare the r
 
 Download a report after rehearsal, during snapshot preview or after restoring. The preview separates verified copies, changed files, missing files, extra files and unchecked items. Reports include counts, exclusions and next steps. Client names, original filenames, document text, passwords and amounts stay out of the report. Compare files in the original preview if you need to find a specific mismatch.
 
+Use **Recovery checklist** to compare the originals and review client links, Access, Mail, Calendar and Team. The checkmarks reset when you reload. They never reconnect accounts or grant permissions. Permanent client profiles, billing contacts, aliases, identity links and saved scan correction history stay outside the portable backup. Create the profiles you need on the destination PC, then [link each restored record](#open-a-client-timeline).
+
+If someone changes the destination while you review a restore, refresh the preview and compare again. A later edit may prevent undo. Resolve missing or mismatched files before relying on the copy.
+
 ## Start the day
+
+Choose **Morning follow-up** or type **Show my follow-ups**. Use **Show** to filter jobs, tracked mail, invitations, invoices, the task queue or Team. Check the commitment, latest decision and next owner. Only accessible sources in this project are considered. An unavailable source can leave a gap in the list.
+
+Choose **Review** to recheck an item. Open the original when available. Resolve a disputed item at its source. For eligible items, use **Draft reply**, **Draft task** or **Draft reminder**. Check the recipient, edit the text and use **Check and copy**. A changed source may require a new review. The clipboard receives text only. No file is attached. Closing the draft discards the edits.
+
+Paste the text into the appropriate tool and explicitly confirm any send, task or reminder there. You can also use the broader Today view.
 
 > Show my priorities
 

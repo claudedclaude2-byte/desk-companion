@@ -8,9 +8,13 @@
 
 ## Catch up before a client call
 
-Type **Show client history for Field Studio**. Use the client's full recorded name. Check overdue work, current approved estimates and past versions alongside filed correspondence and bookings. Open a source before promising a date or price.
+Type **Show client history for Field Studio**. If two companies use that name, choose the right profile by its ID and billing details. Check current estimates and past versions before promising a date or price. [Set up a client and link records](CAPABILITIES.md#open-a-client-timeline).
+
+In **Company memory → Clients**, each saved profile has its own ID. You decide which records belong to it. An approved alias helps find possible matches. It never joins two companies by itself.
 
 ## Start your day
+
+Choose **Morning follow-up** or type **Show my follow-ups**. Check an unanswered invitation, a tracked email or unfinished work. Review the original and prepare editable text for a reply, task or reminder. Copy it to the appropriate tool and approve any action there.
 
 Type **Show my priorities**. Open a deadline, check a tracked reply or prepare a task for a colleague. Snooze a suggestion without moving the real deadline. Press **Ctrl + K** in the project window to search the tools and star favorites.
 
@@ -118,6 +122,8 @@ With two paired PCs and pickup enabled, Alex can see the assignment in Team. Ale
 **Desktop foundation** · The local Windows prototype includes the widget, a local language model, document reading, research tools and reminders.
 
 **Current development** · The private build includes Assistant Manager, chat scheduling, expanded mail setup, Solution Finder, company search, team handoffs and optional telephone reception with English and German menus. Local checks have covered chat, drawing, PDF import, client estimates and reminders with fictional data. A live office rollout still needs validation. See the [capability guide](CAPABILITIES.md) for the limits of each.
+
+**Availability** · These guides describe features in development. Your private build may differ. A physical two-PC handoff, live calendar accounts, a signed installer and a clean-machine installation still need verification.
 
 **Setup matters** · Local model work runs on your PC. Mail, public research, phone service and office sharing use the connections you configure. Read [how information moves](OFFICE.md) before connecting a real account or company folder.
 
