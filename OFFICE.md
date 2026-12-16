@@ -48,6 +48,17 @@ The office can adopt one capability at a time.
 
 A named handoff uses encrypted files. Folder observers may still see metadata. A general shared-folder copy is readable by everyone with access, so it requires separate confirmation. The preview accepts a limited set of document formats up to 2 MiB for Team transfers. A posted file does not prove a colleague has read it. Check the receipt and task status.
 
+### Share one note
+
+Suppose reception needs a delivery instruction from a supplier agreement. Write **Delivery** as the title and **Use bay 3.** as the note. Put the document name in **Source**. Anything you put in the title or note will be in the copy.
+
+1. Open **Company knowledge** in the right project. Under **Allowed recipients**, choose the paired PC and select **Save note**. Saving sends nothing.
+2. Choose the recipient and select **Review copy**. Compare the desk name and fingerprint with the intended PC. Read the title and the entire note.
+3. Select **Cancel** to keep the saved note and recipient choice. The keyboard returns to **Review copy**, so Enter opens the preview again. Changing the note or recipient requires a new review.
+4. To send the reviewed text, select **Send encrypted copy** once. Check **Team** for delivery status. Removing access later cannot recall a delivered copy.
+
+[Try the fictional example](https://claudedclaude2-byte.github.io/desk-companion/#share-note)
+
 ## Check a delayed delivery
 
 Open **Team** and check the destination and delivery status before sending a second copy.

@@ -50,6 +50,8 @@
 
 The language model runs on your PC. You choose which files and folders to use. Mail, online research, telephone services and sharing with another desk each need their own connection. Side chat is temporary, so you can explore a question without replacing your main draft.
 
+**Share one note.** The receiving desk sees the title and text you approve. The source label stays on your PC. [Preview a delivery note](https://claudedclaude2-byte.github.io/desk-companion/#share-note) · [Follow the steps](OFFICE.md#share-one-note)
+
 [Privacy and office setup](OFFICE.md) · [Who can see a record?](https://claudedclaude2-byte.github.io/desk-companion/memory.html) · [More examples and keyboard shortcuts](EXAMPLES.md)
 
 ## Windows pilot
@@ -59,6 +61,8 @@ The language model runs on your PC. You choose which files and folders to use. M
 Two independent Windows builds produced identical ZIPs. The packaged app verified all **370 files**. Publisher signing and a clean Windows installation are still ahead.
 
 [Ask for a file in one folder](EXAMPLES.md#ask-for-a-file-in-one-folder) in English or Serbian. An offline check of the packaged widget confirmed the folder selection using simulated results.
+
+In a restart test, a saved personal note came back and a cancelled draft stayed gone. In a separate test on one PC, only the selected desk received the approved note. Both checks used fictional data.
 
 **[Read the pilot results and next steps →](PILOT.md)**
 
