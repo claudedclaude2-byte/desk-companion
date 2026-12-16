@@ -21,6 +21,8 @@ For a personal note, start in **Personal**. Type one of these examples in chat.
 | English | Remember that my pottery class is on Wednesdays. |
 | Serbian Latin | Zapamti da čas keramike imam sredom. |
 | Serbian Cyrillic | Запамти да час керамике имам средом. |
+| Formal Serbian Latin | Molim vas, upišite da čas keramike imam sredom. |
+| Formal Serbian Cyrillic | Молим вас, упишите да час керамике имам средом. |
 
 Read the proposed note. Keep **Use across all projects in this workspace** off to keep it in Personal. Select **Save note** to remember it, or close the review to leave it unsaved.
 
@@ -107,6 +109,11 @@ The selected files guide the next step. For a supplier agreement, look for the a
 
 Ask **“Sketch a 12 × 8 m office with eight desks, reception on the left and a meeting room on the right.”** Compare a second arrangement. Select the meeting room and try a table with six chairs. The desks outside that room stay in place.
 
+**Try it with the keyboard.** In Plan Studio, choose **Preview layout**. When the preview is ready, **Use layout** has keyboard focus. Check the drawing before you choose.
+
+- Press **Enter** to apply the layout and move to the drawing.
+- Press **Tab** to reach **Discard**, then **Enter** to try another idea. Your brief stays in place. On a narrow screen, choose **Design** to get back to it.
+
 [![The Windows Plan Studio showing a fictional office, reception and six-seat meeting room](docs/plan-studio.png)](docs/plan-studio.png)
 
 Use **Costs** to price furnishings and **Draft a client estimate** to create an editable job. Give the job an owner and a next step. Ask **“Which jobs need attention?”** to find overdue requests, missing prices or decisions waiting for someone. A service visit, supplier order or contract renewal can start directly in **Client jobs**.
@@ -135,6 +142,18 @@ A client wants twelve chairs. Five are in storage. The installer also needs the 
 5. Open an approved, fully priced estimate with a named client. Choose **Prepare accounting import** to preview a CSV with your invoice reference, dates and column names.
 
 [How project notes and sharing work](CAPABILITIES.md#keep-project-knowledge) · [Bookings and inventory](CAPABILITIES.md#check-clients-deadlines-and-supplies)
+
+## Schedule a private appointment
+
+Suppose you want to set aside half an hour for a supplier visit.
+
+1. Open **Office** and expand **Schedule an appointment or callback**. Choose **Private appointment**.
+2. Enter “Supplier visit”, a start time within office hours and a duration of 30 minutes. Choose **Check availability**.
+3. If the slot is available, read the date and time under **Confirm appointment**. Choose **Edit** to change the details. To book from the review heading, press **Tab** once, then **Enter**.
+
+The appointment stays in your local agenda. The supplier receives no invitation.
+
+**Agenda missing after reopening Office?** Choose **Refresh** when you see “Refresh to load your agenda.” Check the agenda before entering the appointment again.
 
 ## An example from the front desk
 
