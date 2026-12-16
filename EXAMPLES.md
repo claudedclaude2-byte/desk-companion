@@ -2,6 +2,16 @@
 
 [Overview](README.md) · [Pilot progress](PILOT.md) · [Office setup](OFFICE.md)
 
+## Use it on your own
+
+You can start on one Windows PC without pairing a second desk. The preview needs a local language model and the Windows components described in [setup and privacy](OFFICE.md#start-on-one-desk).
+
+- **“Show tomorrow’s plan.”** Look over the day and mark finished tasks done.
+- **“Remind me on Monday at 10:30 to return the library books.”** Check the day and local time. Keep the desktop app running to receive the alert.
+- **“Find my latest PDF.”** Check the file name, folder and modification date before opening the document. A recently edited file may be an older receipt.
+
+[Try the fictional examples for home and work](https://claudedclaude2-byte.github.io/desk-companion/#demo)
+
 ## Catch up before a client call
 
 Type **Show client history for Field Studio**. If two companies use that name, choose the right profile by its ID and billing details. Check current estimates and past versions before promising a date or price. [Set up a client and link records](CAPABILITIES.md#open-a-client-timeline).
@@ -132,4 +142,3 @@ With two paired PCs and pickup enabled, Alex can see the assignment in Team. Ale
 **Availability** · These guides describe features in development. Your private build may differ. A physical two-PC handoff, live calendar accounts, a signed installer and a clean-machine installation still need verification.
 
 **Setup matters** · Local model work runs on your PC. Mail, public research, phone service and office sharing use the connections you configure. Read [how information moves](OFFICE.md) before connecting a real account or company folder.
-

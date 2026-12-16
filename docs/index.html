@@ -3,55 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Meet Desk Companion, a Windows assistant that helps a small office find documents, plan the day and hand work from one desk to the next.">
+  <meta name="description" content="One Windows assistant for home and work. Find files, remember errands, plan a room or coordinate a delivery with your team.">
   <title>Desk Companion · A local assistant for Windows</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <meta name="theme-color" content="#090e20">
-  <meta property="og:title" content="Desk Companion · A Windows assistant for small teams">
+  <meta property="og:title" content="Desk Companion · One assistant for home and work">
   <meta property="og:image" content="https://claudedclaude2-byte.github.io/desk-companion/desk-companion.png">
   <link rel="stylesheet" href="desk.css">
+  <script src="showcase.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="wrap"><a class="brand" href="./"><img src="mark.svg" alt="" width="38" height="38">Desk Companion</a>
-  <nav aria-label="Project"><a href="#how">Workflow</a><a href="#studio">Plan Studio</a><a href="#guide">Capabilities</a><a href="#pilot">Pilot</a><a href="https://github.com/claudedclaude2-byte/desk-companion">GitHub ↗</a></nav></header>
+  <nav aria-label="Project"><a href="#how">Home &amp; work</a><a href="#studio">Plan Studio</a><a href="#guide">Capabilities</a><a href="#pilot">Pilot</a><a href="https://github.com/claudedclaude2-byte/desk-companion">GitHub ↗</a></nav></header>
 <main id="main">
   <section class="wrap hero" aria-labelledby="intro-title">
     <div>
       <p class="status"><span></span>Windows · Private preview</p>
-      <h1 id="intro-title">Your office,<br><em>in one chat.</em></h1>
-      <p class="intro">Find the agreement, check a deadline and draft a reply. Desk Companion brings your files, calendar and team into a small Windows widget.</p>
+      <h1 id="intro-title">Your day,<br><em>in one chat.</em></h1>
+      <p class="intro">Remember an errand, find a file or plan a room. When work starts, the same Windows assistant can help with deadlines, replies and team handoffs.</p>
       <div class="actions">
-        <a class="button" href="#how">See how it works <span aria-hidden="true">↓</span></a>
+        <a class="button" href="#demo">Try the preview <span aria-hidden="true">↓</span></a>
         <a href="#pilot">Pilot progress <span aria-hidden="true">↗</span></a>
       </div>
     </div>
-    <figure class="demo">
+    <figure id="demo" class="demo" aria-label="Four examples for home and work">
       <div class="illustration">
         <img class="orbit" src="orbit.svg" alt="" width="680" height="580">
         <div class="window">
           <div class="title"><img src="mark.svg" alt="" width="27" height="27"> Desk Companion <span>Example</span></div>
-          <p class="bubble">Can we move the delivery to Thursday?</p>
-          <div class="answer"><strong>Get written confirmation first.</strong><p>“Changes to the delivery date require written confirmation from both parties.”</p><small>Supplier agreement.pdf &nbsp; · &nbsp; Page 4</small></div>
+          <div class="options" role="group" aria-label="Choose an example" hidden>
+            <button type="button" aria-pressed="true">Home</button>
+            <button type="button" aria-pressed="false">Files</button>
+            <button type="button" aria-pressed="false">Work</button>
+            <button type="button" aria-pressed="false">Team</button>
+          </div>
+          <div aria-live="polite" aria-atomic="true">
+            <p class="bubble">Remind me on Monday at 10:30 to return the library books.</p>
+            <div class="answer"><strong>Return the library books</strong><p>Monday at 10:30 · One reminder on this PC</p><small>Local time · Keep the desktop app running for alerts.</small></div>
+          </div>
           <details class="draft">
-            <summary>Preview the reply</summary>
-            <p>Could you confirm in writing that Thursday works for the delivery? We’ll keep the current date until we hear from you.</p>
-            <small>Example draft · Nothing sent</small>
+            <summary>Check the reminder</summary>
+            <p>Check the day and time. When you’ve returned the books, mark the task done in your day plan.</p>
+            <small>Preview only · No reminder scheduled</small>
           </details>
         </div>
       </div>
-      <figcaption>Fictional agreement · Open the reply to see the next step.</figcaption>
+      <figcaption>Fictional examples · Nothing is saved or sent.</figcaption>
     </figure>
   </section>
   <section id="how" class="journey"><div class="wrap">
-    <p class="eyebrow">A day at work</p>
-    <h2>From a request to a confirmed date.</h2>
-    <p>A supplier wants to move a delivery. Here’s how the front desk can handle the change.</p>
+    <p class="eyebrow">At home and at work</p>
+    <h2>One assistant for the whole day.</h2>
+    <p>Start on your own PC. Add a mailbox or pair another desk if you want to work together.</p>
     <div class="steps">
-      <article><span>01</span><h3>Find the source</h3><p>Search an approved office folder. Read the relevant passage and check the wording in the original document.</p></article>
-      <article><span>02</span><h3>Work out a plan</h3><p>Ask Solution Finder to compare the options and prepare a recommendation you can review.</p></article>
-      <article><span>03</span><h3>Hand it over</h3><p>Prepare a note or file for a paired desk. The receiving assistant can pick it up through the office share and show who sent it.</p></article>
-      <article><span>04</span><h3>Follow through</h3><p>Review and approve the email. Ask for a reminder on Monday at 10:30 and mark it done when the delivery is confirmed.</p></article>
+      <article><span>01</span><h3>Plan the morning</h3><p>Ask “Show tomorrow’s plan.” Add a reminder to return the books and check off errands as you go.</p></article>
+      <article><span>02</span><h3>Find a receipt</h3><p>Look for the latest PDF in your personal folders. Check its name and date before opening the one you need.</p></article>
+      <article><span>03</span><h3>Reply to a supplier</h3><p>Check the delivery terms in an agreement. Review the reply, recipient and account before you approve sending.</p></article>
+      <article><span>04</span><h3>Work together</h3><p>Choose a file for a paired desk. See when it reaches the shared folder and when the other desk confirms pickup.</p></article>
     </div>
   </div></section>
   <section id="studio" class="wrap studio">
@@ -62,8 +71,14 @@
       <p>Choose 3D to orbit the furniture before accepting an arrangement. Heights are approximate. Uploaded scans need tracing first.</p>
       <a href="room-preview.png">See the 3D preview ↗</a> · <a href="draft-estimate.png">Sample estimate ↗</a>
     </div>
-    <figure><a href="plan-studio.png"><img src="plan-studio.png" width="1160" height="762" loading="lazy" alt="Plan Studio showing reception, eight workstations and a selected meeting room with six chairs."></a>
-      <figcaption>Windows preview · Fictional office layout with German room names</figcaption>
+    <figure>
+      <div class="options" role="group" aria-label="Choose a Plan Studio view" hidden>
+        <button type="button" aria-pressed="true">Plan</button>
+        <button type="button" aria-pressed="false">3D room</button>
+        <button type="button" aria-pressed="false">Estimate</button>
+      </div>
+      <a href="plan-studio.png"><img src="plan-studio.png" width="1160" height="762" loading="lazy" alt="Plan Studio showing reception, eight workstations and a selected meeting room with six chairs."></a>
+      <figcaption aria-live="polite">Windows preview · Fictional office layout with German room names</figcaption>
     </figure>
   </section>
   <section id="commitments" class="wrap studio">
@@ -82,19 +97,20 @@
       <a href="https://github.com/claudedclaude2-byte/desk-companion/blob/main/PILOT.md">Results and next steps ↗</a>
     </div>
     <div>
-      <h3>12 desktop walkthroughs passed</h3>
-      <p>We tried the Windows preview with fictional office data. Two builds produced the same 370 application files. We also checked 116 ways a Side chat could lose track of its original reply.</p>
-      <h3>Next up for offices</h3>
-      <p>We’re preparing a signed kit for a clean Windows PC. Handoffs between two physical PCs and trials with dedicated mail and calendar accounts are still ahead.</p>
+      <h3>Tested in the Windows preview</h3>
+      <p>The team completed 12 walkthroughs with fictional office data. The pilot report lists the build checks, what passed and what still needs a real office.</p>
+      <h3>What happens if something changes?</h3>
+      <p>We’re testing incomplete installation kits, changes to the clock during a handoff and withdrawn mail approvals. A signed installer and trials on separate office PCs are still ahead.</p>
     </div>
   </section>
   <section id="guide" class="wrap guide">
     <div><p class="eyebrow">Capability guide</p><h2>What can I ask?</h2>
-      <p>Explore the desktop prototype and the office features in development.</p>
+      <p>Explore personal tasks and optional office connections in the Windows preview.</p>
       <a href="https://github.com/claudedclaude2-byte/desk-companion/blob/main/CAPABILITIES.md">Read the full guide ↗</a>
     </div>
     <div>
-      <details open><summary>“What needs my attention today?”</summary><p>The daily briefing groups deadlines, waiting replies, stock shortages and outstanding balances by project. Choose a flagged item to open the record or the tool that can resolve it.</p></details>
+      <details open><summary>Can I use it on my own?</summary><p>Yes. You can use the local day plan, reminders and personal file search without pairing another desk. The preview needs a local language model and its Windows components. Mail and team connections have separate setup.</p></details>
+      <details><summary>“What needs my attention today?”</summary><p>The daily briefing groups deadlines, waiting replies, stock shortages and outstanding balances by project. Choose a flagged item to open the record or the tool that can resolve it.</p></details>
       <details><summary>“Show my priorities.”</summary><p>Open Today to see what needs attention and why. Inspect a deadline, snooze a suggestion or prepare a handoff. Search project tools with Ctrl + K and star your favorites.</p></details>
       <details><summary>Can I ask a question without losing my draft?</summary><p>Open Side chat. Ask privately on this PC, optionally include the latest reply for one turn and append a chosen answer to the main draft. You decide what to send.</p></details>
       <details><summary>How do I keep two clients with the same name separate?</summary><p>Open Company memory → Clients. Add a profile for each business, with a billing contact and any names it uses. In Records, select Multiple matches. Compare the client ID and billing details before you link a record. You can move individual records, merge duplicate profiles or undo the last directory change. Original labels stay visible.</p></details>

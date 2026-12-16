@@ -1,15 +1,21 @@
 [![Desk Companion — Your files, calendar and team in one conversation. Windows private preview.](docs/desk-companion.png)](https://claudedclaude2-byte.github.io/desk-companion/)
 
 <p align="center">
-  <a href="https://claudedclaude2-byte.github.io/desk-companion/"><strong>Explore the preview</strong></a> &nbsp; · &nbsp;
-  <a href="CAPABILITIES.md">Capabilities</a> &nbsp; · &nbsp;
-  <a href="OFFICE.md">Office setup</a> &nbsp; · &nbsp;
-  <a href="PILOT.md">Pilot progress</a>
+  <a href="https://claudedclaude2-byte.github.io/desk-companion/#demo"><img src="docs/try.svg" alt="Try four tasks" width="202"></a> &nbsp;
+  <a href="PILOT.md"><img src="docs/results.svg" alt="Pilot progress" width="202"></a>
 </p>
 
-**Desk Companion** is a Windows assistant for small teams. Ask a question in a compact chat, check the original document and prepare a follow-up without leaving your work.
+**Desk Companion is one Windows assistant for home and work.** Use it on your own to plan tomorrow, find a receipt or remember an errand. Connect a mailbox or pair a colleague’s desk when you need to work together.
 
-## One request, from document to draft
+**[At home](https://claudedclaude2-byte.github.io/desk-companion/#demo)** · “Remind me on Monday at 10:30 to return the library books.”
+
+**[At work](https://claudedclaude2-byte.github.io/desk-companion/#commitments)** · “Did the supplier change the delivery date?”
+
+[![A note proposes 15 June. The saved 4 May deadline stays in place until you decide.](docs/deadline-demo.svg)](https://claudedclaude2-byte.github.io/desk-companion/#commitments)
+
+[Capabilities](CAPABILITIES.md) · [Office setup](OFFICE.md) · [Example requests](EXAMPLES.md)
+
+## From an agreement to a draft reply
 
 > Can we move Thursday’s delivery? Find the agreement and help me reply.
 
@@ -23,6 +29,7 @@
 
 | At your desk | What opens |
 | --- | --- |
+| “Find my latest PDF.” | [Search names and dates before opening a file](EXAMPLES.md#use-it-on-your-own) |
 | “Show my priorities.” | [Today’s deadlines, reminders and follow-ups](CAPABILITIES.md#start-the-day) |
 | “Show client history for Field Studio.” | [A client timeline with linked work and estimates](CAPABILITIES.md#open-a-client-timeline) |
 | “Which clause mentions delivery?” | [Selected passages and a way back to the original](CAPABILITIES.md#check-the-original-wording) |
@@ -49,8 +56,8 @@ The language model runs on your PC. You choose which files and folders to use. M
 
 **Private development preview · 16 December 2026**
 
-All 12 desktop walkthroughs passed in the development environment. Two builds produced 370 identical application files. A trusted installer, clean Windows setup and trials with separate office PCs and dedicated accounts are still ahead.
+**In progress** · Testing incomplete installation kits, changes to the clock during a handoff and withdrawn mail approvals. The pilot report separates the latest verified Windows results from the work still ahead.
 
-**[Read the pilot results and next five checks →](PILOT.md)**
+**[Read the pilot results and next steps →](PILOT.md)**
 
 This repository contains the public product guide. The application source and Windows builds remain private. There is no public installer yet.
