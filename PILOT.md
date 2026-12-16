@@ -8,7 +8,7 @@ The latest build passed all 12 desktop walkthroughs. The next milestone is a sig
 
 ## Work in progress
 
-We’re checking how the app handles an incomplete installation kit, a clock change during a handoff and a withdrawn mail approval. We’re also testing **Verify files** from a packaged copy. The results below cover the previous completed build.
+The next build is in testing. It adds recovery for interrupted handoffs and checks for two installations trying to replace the same Windows shortcuts. We’re also checking that Serbian file requests search only the named Windows folder. The results below cover the previous completed build.
 
 ## What changed at the desk
 
@@ -39,7 +39,7 @@ Two runs on the same revision gave matching results. Each row below counts the w
 
 We corrected the earlier count of 1,047. The first environment passed 118 named tests and reported 36 whole files separately. The second passed 920 named tests, with 25 titles in common. We now count each shared title once and leave whole files out of the total.
 
-These checks cover the development build. The desktop walkthroughs used the source version. The packaged **Verify files** button still needs a separate walkthrough. The signing rehearsals used simulated approvals. Live provider sign-in, real speech and delivery between physical PCs were outside this round.
+The 12 walkthroughs used the source version. In a separate check we unpacked the previous build into a temporary folder, opened the packaged app and pressed **Verify files**. It identified the expected build and verified all 370 files. This was a check on one computer, with no changes to its installed copy. The signing rehearsals used simulated approvals. Live provider sign-in, real speech and delivery between physical PCs were outside this round.
 
 ## What comes next
 
