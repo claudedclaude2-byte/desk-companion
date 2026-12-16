@@ -30,6 +30,18 @@ A saved fact can inform a later answer. To get an alert, ask for a reminder with
 
 **Working with a file open?** You can review a new note while keeping the file selected. If you meant to ask about the file, close the review and replace your message with a question about the document.
 
+### Look up one person or invoice
+
+Try this with fictional notes in a private preview.
+
+1. Save “Ada approved invoice INV-17” and “Bea approved invoice INV-18” as separate notes.
+2. Ask **“Who approved invoice INV-17?”** Check that the answer names Ada.
+3. Ask **“Who approved invoice INV-19?”** The assistant should say it has no matching note. A nearby number is a different invoice.
+
+Ask for one reference at a time and keep any leading zeroes. If you ask for a list with one invoice excluded, this preview may still use the excluded note. When switching people, use the full name as written in the note.
+
+**Pausing memory or forgetting a note** can leave earlier replies visible in the chat. Check the conversation separately before sharing your screen.
+
 [How we checked memory and restarts](PILOT.md)
 
 ## Ask for a file in one folder

@@ -71,6 +71,8 @@ A posted file may still be waiting for pickup. A desk key identifies the paired 
 
 ## Control what appears on the Team board
 
+**Inbox busy?** Wait for the current action to finish, then choose **Refresh inbox**. If the board did not finish opening, close it and ask “Show team board” again. Check for the original message before sending another copy.
+
 A sender chooses the recipient, day, availability and optional details. Job titles and notes may contain personal information. Read the outgoing preview carefully. Recipients review each update and choose whether to save it. The board keeps one local copy per sender, project and desk in browser storage. Clearing that storage can remove those copies. Removing a copy from the board leaves the Team message intact.
 
 Finance records, tracked replies and recurring jobs stay in the selected project. The widget can display a count of due items. A copied briefing or downloaded ledger may include business names and amounts. Keep exported copies in an appropriate location.
@@ -82,6 +84,10 @@ Choose a dedicated folder that your Windows account is allowed to read. Search i
 ## Connect mail
 
 Yahoo, Gmail and iCloud may require a provider-issued app password. Outlook.com and Microsoft 365 use a registered Microsoft client and device sign-in. Your organization must permit IMAP and SMTP access. Other compatible providers need a public server name and encrypted mail ports. Account policies and authentication options vary.
+
+### Return to the calendar after a reply
+
+If a reminder update removes a meeting from the list while you are [checking a reply file](CAPABILITIES.md#record-an-attendee-reply), the selected file stays open for review. Choose **Close** to leave the review. Keyboard focus returns to **Import reply (.ics)** if the meeting is still listed, or **Refresh** if it has disappeared.
 
 ## Add phone reception
 
