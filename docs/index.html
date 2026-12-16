@@ -6,39 +6,50 @@
   <meta name="description" content="Meet Desk Companion, a Windows assistant that helps a small office find documents, plan the day and hand work from one desk to the next.">
   <title>Desk Companion · A local assistant for Windows</title>
   <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#090e20">
+  <meta property="og:title" content="Desk Companion · A Windows assistant for small teams">
+  <meta property="og:image" content="https://claudedclaude2-byte.github.io/desk-companion/desk-companion.png">
   <link rel="stylesheet" href="desk.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="wrap"><a class="brand" href="./"><img src="mark.svg" alt="" width="38" height="38">Desk Companion</a>
-  <nav aria-label="Project"><a href="#how">A day at work</a><a href="#studio">Plan Studio</a><a href="#guide">Capabilities</a><a href="https://github.com/claudedclaude2-byte/desk-companion">GitHub ↗</a></nav></header>
-<main>
-  <div class="wrap hero">
+  <nav aria-label="Project"><a href="#how">Workflow</a><a href="#studio">Plan Studio</a><a href="#guide">Capabilities</a><a href="#pilot">Pilot</a><a href="https://github.com/claudedclaude2-byte/desk-companion">GitHub ↗</a></nav></header>
+<main id="main">
+  <section class="wrap hero" aria-labelledby="intro-title">
     <div>
-      <p class="status"><span></span>Windows · Development preview</p>
-      <h1>One request.<br><em>A team at<br>your desk.</em></h1>
-      <p class="intro">Desk Companion helps you find the right document, work through a decision and pass the next step to a colleague. Ask from a small widget on your Windows desktop.</p>
-      <div class="actions"><a class="button" href="#how">Follow a request <span>↓</span></a><a href="https://github.com/claudedclaude2-byte/desk-companion/blob/main/OFFICE.md">Office setup ↗</a><a href="#pilot">Pilot progress ↓</a></div>
+      <p class="status"><span></span>Windows · Private preview</p>
+      <h1 id="intro-title">Your office,<br><em>in one chat.</em></h1>
+      <p class="intro">Find the agreement, check a deadline and draft a reply. Desk Companion brings your files, calendar and team into a small Windows widget.</p>
+      <div class="actions">
+        <a class="button" href="#how">See how it works <span aria-hidden="true">↓</span></a>
+        <a href="#pilot">Pilot progress <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
-    <figure>
+    <figure class="demo">
       <div class="illustration">
-        <div class="orb"><img src="mark.svg" alt=""></div>
+        <img class="orbit" src="orbit.svg" alt="" width="680" height="580">
         <div class="window">
-          <div class="title"><img src="mark.svg" width="25" height="25" alt=""> Desk Companion <span>Local</span></div>
+          <div class="title"><img src="mark.svg" alt="" width="27" height="27"> Desk Companion <span>Example</span></div>
           <p class="bubble">Can we move the delivery to Thursday?</p>
-          <div class="answer"><b>Here’s the clause to check.</b><p>“Changes to the delivery date require written confirmation from both parties.”</p><small>Supplier agreement.pdf &nbsp; · &nbsp; Page 4</small></div>
-          <div class="line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 8h8m-8 4h8m-8 4h5"/></svg> Draft a reply for review <span>↗</span></div>
+          <div class="answer"><strong>Get written confirmation first.</strong><p>“Changes to the delivery date require written confirmation from both parties.”</p><small>Supplier agreement.pdf &nbsp; · &nbsp; Page 4</small></div>
+          <details class="draft">
+            <summary>Preview the reply</summary>
+            <p>Could you confirm in writing that Thursday works for the delivery? We’ll keep the current date until we hear from you.</p>
+            <small>Example draft · Nothing sent</small>
+          </details>
         </div>
       </div>
-      <figcaption>Example only · Open Desk Companion from Windows Start to chat</figcaption>
+      <figcaption>Fictional agreement · Open the reply to see the next step.</figcaption>
     </figure>
-  </div>
+  </section>
   <section id="how" class="journey"><div class="wrap">
     <p class="eyebrow">A day at work</p>
-    <h2>Follow one delivery change.</h2>
-    <p>A supplier calls. The front desk needs an answer, a colleague needs the update and the customer needs a reply.</p>
+    <h2>From a request to a confirmed date.</h2>
+    <p>A supplier wants to move a delivery. Here’s how the front desk can handle the change.</p>
     <div class="steps">
       <article><span>01</span><h3>Find the source</h3><p>Search an approved office folder. Read the relevant passage and check the wording in the original document.</p></article>
-      <article><span>02</span><h3>Work out a plan</h3><p>Give Solution Finder the relevant text. Five roles on one local model plan, draft, critique, revise and write the recommendation.</p></article>
+      <article><span>02</span><h3>Work out a plan</h3><p>Ask Solution Finder to compare the options and prepare a recommendation you can review.</p></article>
       <article><span>03</span><h3>Hand it over</h3><p>Prepare a note or file for a paired desk. The receiving assistant can pick it up through the office share and show who sent it.</p></article>
       <article><span>04</span><h3>Follow through</h3><p>Review and approve the email. Ask for a reminder on Monday at 10:30 and mark it done when the delivery is confirmed.</p></article>
     </div>
