@@ -6,6 +6,10 @@
 
 The latest build passed all 12 desktop walkthroughs. The next milestone is a signed installation kit that an office can verify on a clean Windows PC. There is no public installer or pilot download yet.
 
+## Work in progress
+
+We’re checking how the app handles an incomplete installation kit, a clock change during a handoff and a withdrawn mail approval. We’re also testing **Verify files** from a packaged copy. The results below cover the previous completed build.
+
 ## What changed at the desk
 
 | When you… | What the preview does |
@@ -31,7 +35,9 @@ Two runs on the same revision gave matching results. Each row below counts the w
 | Side chat memory | All 116 scenarios passed in both the interface and the server |
 | Repeat builds | All 370 application files matched byte for byte |
 | Python | 2,858 tests passed. Windows policy blocked one optional PowerShell 5.1 check |
-| JavaScript | 1,047 distinct test titles passed across two test environments. The second covered all 264 checks skipped by the first |
+| JavaScript | 1,013 distinct named tests passed across two environments. The second covered all 264 checks skipped by the first |
+
+We corrected the earlier count of 1,047. The first environment passed 118 named tests and reported 36 whole files separately. The second passed 920 named tests, with 25 titles in common. We now count each shared title once and leave whole files out of the total.
 
 These checks cover the development build. The desktop walkthroughs used the source version. The packaged **Verify files** button still needs a separate walkthrough. The signing rehearsals used simulated approvals. Live provider sign-in, real speech and delivery between physical PCs were outside this round.
 
