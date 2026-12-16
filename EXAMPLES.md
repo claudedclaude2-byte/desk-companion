@@ -12,6 +12,24 @@ You can start on one Windows PC without pairing a second desk. The preview needs
 
 [Try the fictional examples for home and work](https://claudedclaude2-byte.github.io/desk-companion/#demo)
 
+## Remember a fact
+
+For a personal note, start in **Personal**. Type one of these examples in chat.
+
+| Language | What to type |
+| --- | --- |
+| English | Remember that my pottery class is on Wednesdays. |
+| Serbian Latin | Zapamti da čas keramike imam sredom. |
+| Serbian Cyrillic | Запамти да час керамике имам средом. |
+
+Read the proposed note. Keep **Use across all projects in this workspace** off to keep it in Personal. Select **Save note** to remember it, or close the review to leave it unsaved.
+
+A saved fact can inform a later answer. To get an alert, ask for a reminder with a day and time.
+
+**Working with a file open?** You can review a new note while keeping the file selected. If you meant to ask about the file, close the review and replace your message with a question about the document.
+
+[How we checked memory and restarts](PILOT.md)
+
 ## Ask for a file in one folder
 
 | Example language | What to type |

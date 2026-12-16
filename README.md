@@ -50,6 +50,8 @@
 
 The language model runs on your PC. You choose which files and folders to use. Mail, online research, telephone services and sharing with another desk each need their own connection. Side chat is temporary, so you can explore a question without replacing your main draft.
 
+**Remember a fact.** “Remember that my pottery class is on Wednesdays.” Check the proposed note and choose where to save it. [Try it in English or Serbian](EXAMPLES.md#remember-a-fact).
+
 **Share one note.** The receiving desk sees the title and text you approve. The source label stays on your PC. [Preview a delivery note](https://claudedclaude2-byte.github.io/desk-companion/#share-note) · [Follow the steps](OFFICE.md#share-one-note)
 
 [Privacy and office setup](OFFICE.md) · [Who can see a record?](https://claudedclaude2-byte.github.io/desk-companion/memory.html) · [More examples and keyboard shortcuts](EXAMPLES.md)
