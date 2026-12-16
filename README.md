@@ -56,7 +56,9 @@ The language model runs on your PC. You choose which files and folders to use. M
 
 **Private development preview · 16 December 2026**
 
-**New in development** · [Ask for a file in one folder](EXAMPLES.md#ask-for-a-file-in-one-folder) in English or Serbian, using either Serbian alphabet. The team has checked how these requests select a folder. Verification in the rebuilt Windows app is pending.
+Two independent Windows builds produced identical ZIPs. The packaged app verified all **370 files**. Publisher signing and a clean Windows installation are still ahead.
+
+[Ask for a file in one folder](EXAMPLES.md#ask-for-a-file-in-one-folder) in English or Serbian. An offline check of the packaged widget confirmed the folder selection using simulated results.
 
 **[Read the pilot results and next steps →](PILOT.md)**
 
