@@ -4,48 +4,39 @@
 
 **16 December 2026 · Private Windows preview · Pilot on hold**
 
-**The appointment and layout keyboard fixes are in the rebuilt preview.** The installer and three startup scripts are unsigned. One reply included a second fictional account number. Keep testing with fictional data.
-
-## In progress
-
-We’re testing whether a question about one person or invoice can bring in a nearby record. We check both what the assistant reads and what it replies. Work is also underway on publisher checks, interrupted setup, calendar keyboard navigation and sharing a single selected note.
-
-The results below cover the previous preview. The pilot stays on hold.
+The rebuilt assistant kept the second person’s account number out of the original Serbian reply. **Keep using fictional data.** A separate test found that asking to exclude a record could still put it in the assistant’s working context. The installer and three startup scripts are unsigned.
 
 ## What changed
 
-| When you… | What you should see |
+| When you… | What changed in this preview |
 | --- | --- |
-| Check an appointment | Focus moves to the review heading. **Tab** reaches **Confirm appointment**, then **Enter** confirms. If you close and reopen the panel, an earlier check can’t bring back an old review. If the first load failed, the empty view offers **Refresh**. |
-| Preview a layout | **Use layout** returns focus to the drawing. **Discard** returns to the preview control or the compact Design tab. The brief stays intact. |
-| Ask to remember a fact | Polite requests such as “Молим вас, упишите да је испорука у понедељак.” open a draft for review. The text keeps its original alphabet. |
-| Replace a mailbox or reopen a day plan | Late results from the old message or plan stay out of the new view in the cases tested. |
-| Return to a saved draft | If a saved copy is missing or cannot be opened, the assistant explains what happened. |
-| Reconnect an office desk | When the original approval has expired, a blocked reply explains why it cannot be retried. |
+| Ask about a person or invoice | The assistant distinguishes more similar names and exact invoice identifiers. When you change subjects, it filters earlier answers, including a repeated account number. |
+| Start the local assistant | The first request can wait longer for the model to load. The first cold response here still took about 135 seconds. |
+| Check an installation | Setup can identify more missing or mismatched approval records. The recovery tests cover preserving the selected launch behavior and keeping project drafts separate. |
+| Close a calendar reply | Keyboard focus returns to the original button or to **Refresh** if the row disappeared. Reopening a day plan retires the old view. |
+| Open a busy Team inbox | The first view and **Refresh** explain when to wait and retry. A handoff receipt is checked against access for that project. |
 
-## What we verified
+## Memory trial
 
-Two fresh unsigned Windows packages matched byte for byte. Opening **App status → Verify** in a temporary copy confirmed the running build and all 370 files. We also reproduced all 871 entries in the text-only dependency inventory. An intentionally incorrect fingerprint was rejected. Independent approval of those dependencies is still pending. Optional speech components were outside that inventory.
+The local model ran with fictional people and invoices. We checked the notes it selected, the words it received and the reply the user could see.
 
-### What the local model got right and wrong
+- **Original eight questions.** The assistant selected exactly the intended notes in **8 of 8**, up from 3 of 8. All eight replies contained the expected answer. Four followed the exact format requested.
+- **Wider set of 39 questions, including those eight.** The assistant selected the expected notes in **31 of 39**. It missed four Serbian name variants and two invoice lists. Twice it also selected a note that mentioned the invoice without proving approval. The unrelated approver and number were filtered out of those two prompts.
+- **Answer quality.** Only 12 of 39 replies followed the exact requested format. Nine passed every strict check. One reply gave the correct account and then contradicted itself by saying the answer was unknown.
+- **Ten conversations, 26 turns.** Each answer contained the intended value or said it was unknown. We found no neighboring test account number in the model input or replies. Twelve replies used the exact requested format. Four follow-up checks flagged a missing repeat citation. The trial reopened saved data eight times within the same running process.
 
-The first cold chat request timed out after 90 seconds. We kept that result and ran the following checks separately with the model already loaded.
-
-- **Personal memory.** All 13 answers contained the right value or said “UNKNOWN.” Twelve followed the exact requested format. One gave the correct code in a sentence. The checks included correcting a fact, pausing memory, reopening a profile and forgetting a fact.
-- **Similar names and invoice numbers.** In eight fictional examples, the assistant chose only the intended notes three times and four replies followed the requested format. Just one met all checks together. The assistant supplied two neighboring invoices to the model when asked about a missing invoice. The model answered “UNKNOWN” both times. One Serbian reply included a second person’s account number alongside the one requested.
-
-The extra number came from another note in the same fictional project. We saw no evidence of a transfer between users in this exercise. We’re keeping the pilot on hold until the assistant can separate those records reliably.
+In a separate retrieval test in English and both Serbian alphabets, a request for accounts 88 and 89 that explicitly excluded 90 still supplied the note for 90. That test checked which notes reached the model. It did not generate a reply. **Fixing exclusions and checking the broader questions again come next.**
 
 <details>
-<summary>Test coverage and limitations</summary>
+<summary>Build, signing and test coverage</summary>
 
-- All 3,269 Python tests passed. Both PowerShell checks and all 12 source walkthroughs passed.
-- Node passed 124 named checks and 67 whole-file checks. Desk Lab passed 1,221 checks, covering all 296 Node skips. The two environments overlap.
-- Seven passing results shared names across six files. Running those files individually verified all seven. The totals above exclude those reruns.
+Two fresh unsigned Windows builds matched byte for byte. **App status → Verify** in a temporary copy identified the running package and checked all 370 files. The text-only dependency inventory reproduced all 871 entries and rejected an incorrect fingerprint. It still needs independent approval. Optional speech components were outside that inventory.
 
-The final revision passed 21 additional Edge interaction checks. A separate Edge test used the packaged interface with simulated services. It covered closing and reopening appointments, recovering after a failed load, confirming once, and using or discarding layouts on compact and wide screens.
+- All 3,392 Python tests, two PowerShell checks and 12 browser walkthroughs passed.
+- Node passed 129 named checks and 69 file checks. Desk Lab passed 1,229 checks, including all 296 skipped by Node. The environments overlap. Seven results with ambiguous names were confirmed by running the relevant files individually.
+- Edge passed 35 keyboard and interaction checks. Separate packaged interface checks used simulated services.
 
-We used fictional data. The sharing tests ran on one machine with simulated desks. Mail and calendar tests used simulated accounts. Clean installation, a real Windows sign-in and recovery using a signed kit are still pending.
+We found no eligible signing certificate on the test PC. No signed installation, physical two-PC delivery or live mail and calendar trial took place.
 
 </details>
 
@@ -69,11 +60,10 @@ All 39 earlier recovery checks passed in two temporary installation folders. The
 
 ## Next five priorities
 
-1. **Trusted publisher.** Approve the dependency inventory independently. Sign and timestamp all four scripts, then verify the publisher and exact returned files on a recipient PC.
-2. **Personal memory.** Match exact invoice IDs, distinguish people with similar names and withhold unrelated account details. Test startup on a cold machine and repeat the memory and attachment checks with separate Windows users.
-3. **Clean Windows setup.** Install the signed kit on a fresh PC. Test sign-in, interrupt an upgrade, repair the installation and roll back with the draft intact.
-4. **Mail and calendar.** Use dedicated test accounts to switch and revoke access while a response is pending. Keep keyboard focus reachable if a reminder update removes the invitation that opened a file review.
-5. **Two physical desks.** Disconnect, reconnect and pair again. Reject stale approvals. Deliver one selected note once and verify that adjacent private material stays private.
+1. **Trusted publisher.** Approve dependencies independently. Sign and timestamp all four scripts. Verify the publisher and returned files on a recipient PC.
+2. **Personal memory.** Honor explicit exclusions, separate mentions from approvals and handle name endings and invoice lists. Check concise answers and first-use speed.
+3. **Clean Windows setup.** Install the signed kit on a fresh PC. Test sign-in, interrupted upgrades, repair and rollback with separate users’ drafts intact.
+4. **Mail and calendar.** Use dedicated test accounts. Switch accounts and revoke access during pending operations. Check what happens to a draft if the original message disappears.
+5. **Two physical desks.** Disconnect, reconnect and pair again. Recheck who may receive a note and confirm that only the selected text arrives once.
 
-There is no public installer. The next milestone is a supervised trial on the signed build.
-
+There is no public installer. The next milestone is a supervised trial on a signed build.
