@@ -1,12 +1,18 @@
 # Office setup and privacy
 
-[Overview](README.md) · [Capability guide](CAPABILITIES.md)
+[Overview](README.md) · [Capability guide](CAPABILITIES.md) · [Pilot progress](PILOT.md)
 
 This page describes the development design. The software is still in private development. No public package or hosted service is offered here.
 
 ## Start on one desk
 
 Each Windows user has a local profile. The desktop needs an installed local language model and the approved runtime components. The office installation scripts are designed for an administrator to prepare an offline kit and independently supply approved dependencies. An installation does not transfer another person’s accounts, conversations, pairings or documents.
+
+### What the office kit needs
+
+An application archive alone leaves out the runtime and approved dependencies. For the current Office setup, plan for Windows x64, PowerShell 7.2 or later, and a 64-bit system installation of CPython 3.12 with `venv` and `ensurepip`. A newer Python minor version does not satisfy this installer’s version check. The desktop also uses Microsoft Edge and Windows .NET Framework components for its window and selection helpers.
+
+The **Verify files** action checks the running application's files against its local manifest. Publisher verification is a separate step. The [pilot report](PILOT.md) explains which checks still need a clean PC.
 
 ### Check a private installation
 

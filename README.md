@@ -2,9 +2,11 @@
 
 **A Windows assistant for personal work and the front desk.** Ask a question in a small desktop widget, pick up the thread in Assistant Manager and bring in a colleague when a task needs another pair of hands.
 
-[Explore the project page](https://claudedclaude2-byte.github.io/desk-companion/) · [Capability guide](CAPABILITIES.md) · [Office setup and privacy](OFFICE.md)
+[Explore the project page](https://claudedclaude2-byte.github.io/desk-companion/) · [Capability guide](CAPABILITIES.md) · [Office setup and privacy](OFFICE.md) · [Pilot progress](PILOT.md)
 
 > **Development preview** · This repository is the public product guide. The application and Windows builds are private. There is no public installer yet.
+
+**16 December 2026** · The latest Windows preview passed 12 desktop walkthroughs. Two builds produced the same 370 application files. Trusted signing and trials on separate office PCs are still ahead. [See the results and the next five priorities](PILOT.md).
 
 ## Catch up before a client call
 
