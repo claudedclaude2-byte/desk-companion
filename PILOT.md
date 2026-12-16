@@ -4,47 +4,43 @@
 
 **16 December 2026 · Private Windows preview**
 
-The packaged app verified all 370 files in a fresh copy. The next step is trusted signing. The four installation and startup scripts are unsigned, so there is no public installer yet.
+You can keep a personal note without setting up Team. If you decide to share one, the preview shows the recipient and the text they will receive. The installer still needs a verified publisher.
 
-## What changed
+## What we tried
 
-| When you… | What to expect |
+| Task | What happened in the test |
 | --- | --- |
-| Look for a personal file | A request such as “Pronađi najnoviji PDF u fascikli Documents” searches the named folder. In a browser test with simulated folders, six requests chose the intended folder and a conflicting request searched none. |
-| Switch calendars in a second window | The draft keeps your typed details. Review the changed selection before using it. |
-| Cancel a meeting after recording a sent invitation | The earlier send stays visible. Cancelling the local appointment does not notify guests. |
-| Send mail | If the local server explicitly refuses the send, the draft stays available for a fresh review. An interrupted response can leave delivery uncertain. |
-| Hand work to a colleague | A shared file gets its final name after the write finishes. A copy in a shared folder and a receipt from the other desk are separate steps. |
-| Repair an interrupted update | Setup manages leftover staging files and coordinates Start menu and sign-in shortcut changes across installations. |
+| Pick up where you left off | We closed and relaunched the app twice using one temporary profile. The saved note and reminder survived. A cancelled draft stayed gone. We checked a correction and a forgotten fact. |
+| Share one note | After confirmation, one simulated recipient got the selected title and text exactly once. The other received nothing. Private labels, adjacent notes and attachments stayed out. |
+| Change your mind | Cancelling sent nothing. A keyboard user could return to Review and open it again. Changing the recipient or project required fresh approval. |
+| Recover from an interrupted update | A damaged copy was refused. We tried switching versions, rolling back, repairing and retrying while another operation was busy. User data in both temporary installations survived. |
 
 ## What we verified
 
-We used fictional data. The table counts the latest completed build once.
+We used fictional data on one Windows machine. These counts cover the latest completed build once.
 
 | Check | Result |
 | --- | --- |
-| Desktop | 12 of 12 walkthroughs passed from source. A separate run opened the packaged app and verified its build identifier and 370 files. |
-| Python | 3,038 tests passed |
-| JavaScript | 1,080 distinct named tests passed. The second environment covered all 290 skips in the first. |
-| Side chat | The same 116 conversation histories passed in both the interface and server tests. |
-| Team | Two profiles on one PC exchanged tasks in both directions. All six recorded events matched. |
-| Installation | All four scripts matched their source. All 17 files in a draft app dependency list matched. The check rejected an altered inventory identifier. |
+| Desktop | All 12 walkthroughs passed from source. A separate run opened a copy from the new archive and verified the exact build and all 370 files. |
+| Python | 3,057 tests passed |
+| JavaScript | 1,098 distinct named tests passed. The second environment covered all 292 skips in the first. |
+| Rebuild | Two fresh unsigned archives matched byte for byte. |
+| Recovery | All 39 checks passed across two temporary installation folders. The real Start menu and sign-in shortcuts were left alone. |
+| Publisher | All four scripts are unsigned. The 17 files in a draft app dependency list matched. That list still needs approval. |
 
 <details>
-<summary>How we counted the tests and checked the build</summary>
+<summary>How we counted the tests</summary>
 
-The JavaScript count includes 122 named tests in the first environment and 983 in the second, with 25 in common. It excludes 39 whole-file results. In the previous report, we corrected the count from 1,047 to 1,013 by separating named tests from whole-file results.
-
-The first package check stopped because the setup instructions had changed. We checked the document against the exact source revision, confirmed the old and new checks each rejected the other version, and then rebuilt twice. The resulting archives matched byte for byte.
+We counted named JavaScript tests with their enclosing test names. There were 124 in the first environment and 1,001 in the second, with 27 in common. We excluded 39 whole-file results. Earlier attempts and separate follow-up checks are outside these totals.
 
 </details>
 
 ## What comes next
 
-1. **Establish publisher trust.** Approve the dependency inventory, sign and timestamp all four scripts and verify the publisher on Windows. Rebuild and check the signed package separately.
-2. **Rehearse recovery.** Interrupt an update, try repair and rollback, and confirm which copy opens at sign-in. Repeat on a clean Windows PC with the signed kit.
-3. **Spend a day with the personal assistant.** Try reminders, attachments and a corrected fact without setting up Team. Reopen the app and check what each project and account can see.
-4. **Check exactly what gets shared.** Compare the selected note, preview and received message. Test a changed recipient and a cancelled approval. Repeat on two physical PCs after a disconnect.
-5. **Verify mail and calendar changes.** Switch dedicated test accounts and withdraw access during a request. Check which drafts survive and what happens to work already in progress.
+1. **Sign and verify.** Approve the complete dependency list, sign and timestamp all four scripts, then check the publisher and rebuild from the signed copies.
+2. **Test a clean Windows PC.** Try installation, an interrupted upgrade, repair and rollback. Check which copy opens at sign-in.
+3. **Improve personal recall.** Ask about a dentist when the only saved visit is for a pet. Check whether the assistant asks for the missing information. Review new facts before saving them.
+4. **Reconnect two desks.** Remove a pairing, reconnect the same two computers and check that an old approval cannot send anything.
+5. **Switch accounts.** Test mail and calendar access with dedicated accounts. Check drafts, attachments and pending replies during a change of account or access.
 
-Live accounts, real speech, a clean signed installation and delivery between two physical computers remain unverified. The [capability guide](CAPABILITIES.md) describes the preview.
+The restart exercise used one profile. A change of person, live accounts, physical speech input, installation from a signed kit and delivery between two physical computers remain unverified. The [capability guide](CAPABILITIES.md) describes the preview.
