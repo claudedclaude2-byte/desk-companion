@@ -31,7 +31,13 @@
       <div class="illustration">
         <img class="orbit" src="orbit.svg" alt="" width="680" height="580">
         <div class="window">
-          <div class="title"><img src="mark.svg" alt="" width="27" height="27"> Desk Companion <span>Example</span></div>
+          <div class="title"><img src="mark.svg" alt="" width="27" height="27"> Desk Companion
+            <select aria-label="Example language" hidden>
+              <option value="en" lang="en">English</option>
+              <option value="sr-Latn" lang="sr-Latn">Srpski</option>
+              <option value="sr-Cyrl" lang="sr-Cyrl">Српски</option>
+            </select>
+          </div>
           <div class="options" role="group" aria-label="Choose an example" hidden>
             <button type="button" aria-pressed="true">Home</button>
             <button type="button" aria-pressed="false">Files</button>
@@ -49,7 +55,7 @@
           </details>
         </div>
       </div>
-      <figcaption>Fictional examples · Nothing is saved or sent.</figcaption>
+      <figcaption>Illustrated examples · Nothing is saved or sent.</figcaption>
     </figure>
   </section>
   <section id="how" class="journey"><div class="wrap">
@@ -99,8 +105,9 @@
     <div>
       <h3>Tested in the Windows preview</h3>
       <p>The team completed 12 walkthroughs with fictional office data. The pilot report lists the build checks, what passed and what still needs a real office.</p>
-      <h3>What happens if something changes?</h3>
-      <p>We’re testing incomplete installation kits, changes to the clock during a handoff and withdrawn mail approvals. A signed installer and trials on separate office PCs are still ahead.</p>
+      <h3>New in development</h3>
+      <p>Ask for your latest PDF in Downloads in English or Serbian. Both Serbian scripts now work with English folder names in focused tests. The team is also checking how mail and calendar drafts recover after an interruption.</p>
+      <p>The next Windows package still needs verification. Publisher signing and trials on separate office PCs are pending.</p>
     </div>
   </section>
   <section id="guide" class="wrap guide">

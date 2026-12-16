@@ -56,7 +56,7 @@ The language model runs on your PC. You choose which files and folders to use. M
 
 **Private development preview · 16 December 2026**
 
-**In progress** · Testing incomplete installation kits, changes to the clock during a handoff and withdrawn mail approvals. The pilot report separates the latest verified Windows results from the work still ahead.
+**New in development** · [Ask for a file in one folder](EXAMPLES.md#ask-for-a-file-in-one-folder) in English or Serbian, using either Serbian alphabet. The team has checked how these requests select a folder. Verification in the rebuilt Windows app is pending.
 
 **[Read the pilot results and next steps →](PILOT.md)**
 

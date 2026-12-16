@@ -12,6 +12,18 @@ You can start on one Windows PC without pairing a second desk. The preview needs
 
 [Try the fictional examples for home and work](https://claudedclaude2-byte.github.io/desk-companion/#demo)
 
+## Ask for a file in one folder
+
+| Example language | What to type |
+| --- | --- |
+| English | Find my latest PDF in Downloads. |
+| Serbian · Latin | Pronađi najnoviji PDF u Downloads. |
+| Serbian · Cyrillic | Пронађи најновији ПДФ у Downloads. |
+
+All three requests ask for the most recently modified PDF in Downloads. Check the name and date before opening it. Put a filename in quotes if it contains a folder name, as in **Find "Documents checklist.pdf" in Downloads**.
+
+Try **Files** in the [illustrated preview](https://claudedclaude2-byte.github.io/desk-companion/#demo). Change the language at the top of the widget to compare the same example. The website uses fictional results and never reads your computer.
+
 ## Catch up before a client call
 
 Type **Show client history for Field Studio**. If two companies use that name, choose the right profile by its ID and billing details. Check current estimates and past versions before promising a date or price. [Set up a client and link records](CAPABILITIES.md#open-a-client-timeline).
