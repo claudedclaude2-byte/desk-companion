@@ -6,6 +6,12 @@
 
 **The appointment and layout keyboard fixes are in the rebuilt preview.** The installer and three startup scripts are unsigned. One reply included a second fictional account number. Keep testing with fictional data.
 
+## In progress
+
+We’re testing whether a question about one person or invoice can bring in a nearby record. We check both what the assistant reads and what it replies. Work is also underway on publisher checks, interrupted setup, calendar keyboard navigation and sharing a single selected note.
+
+The results below cover the previous preview. The pilot stays on hold.
+
 ## What changed
 
 | When you… | What you should see |
