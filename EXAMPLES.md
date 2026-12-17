@@ -37,11 +37,11 @@ Try this with fictional notes in a private preview.
 1. Save “Ada approved invoice INV-17” and “Bea approved invoice INV-18” as separate notes.
 2. Ask **“Who approved invoice INV-17?”** Check that the answer names Ada.
 3. Ask **“Who approved invoice INV-19?”** The assistant should say it has no matching note. A nearby number is a different invoice.
-4. Ask **“List every approved invoice except INV-18.”** With these two notes, only INV-17 should appear. Check the list against the notes.
+4. Ask **“List every approved invoice except INV-18.”** Only INV-17 should appear. If the list is incomplete or the assistant holds back an answer, ask about one invoice at a time.
 
-Keep any leading zeroes. When switching people, use the full name as written in the note.
+Keep any leading zeroes. When switching people, use the full name as written in the note. Check the name alongside the number, especially if the reply questions who owns the account.
 
-**Check the original wording before relying on an approval.** In this preview, asking for just a name can hide words like “did not” or “may have.” Ask for the full sentence and compare it with the note.
+**Was it approved or just sent for approval?** Ask for the full sentence. The preview may keep a longer answer to show a condition, a withdrawal or a different date. Compare it with the original note.
 
 **Pausing memory or forgetting a note** can leave earlier replies visible in the chat. Check the conversation separately before sharing your screen.
 
@@ -72,6 +72,8 @@ Type **Show my follow-ups** and open an invoice. Check the balance and client ID
 Type **Show my priorities**. Open a deadline, check a tracked reply or prepare a task for a colleague. Snooze a suggestion without moving the real deadline. Press **Ctrl + K** in the project window to search the tools and star favorites.
 
 Choose **Side chat** to explore a question without losing the message you are writing. Bring an answer back as an editable draft, or choose **Pin to day plan** to turn it into a project checklist item. Type **Show tomorrow’s plan** to see what is coming up. [Read the guide](CAPABILITIES.md#start-the-day).
+
+**Before you choose Save task**, copy any title you edited in Side chat. If the plan is full, busy or already contains that task, the editor can close and lose your changes. Check the plan before trying again.
 
 ## Start a conversation
 
