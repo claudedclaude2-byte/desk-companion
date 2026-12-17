@@ -37,11 +37,11 @@ Try this with fictional notes in a private preview.
 1. Save “Ada approved invoice INV-17” and “Bea approved invoice INV-18” as separate notes.
 2. Ask **“Who approved invoice INV-17?”** Check that the answer names Ada.
 3. Ask **“Who approved invoice INV-19?”** The assistant should say it has no matching note. A nearby number is a different invoice.
-4. Ask **“List every approved invoice except INV-18.”** Only INV-17 should appear. If the list is incomplete or the assistant holds back an answer, ask about one invoice at a time.
+4. Ask **“List every approved invoice except INV-18.”** Only INV-17 should appear. The preview sometimes repeats the excluded number or asks for a file. If that happens, try **“What does my saved note say about INV-17?”**
 
 Keep any leading zeroes. When switching people, use the full name as written in the note. Check the name alongside the number, especially if the reply questions who owns the account.
 
-**Was it approved or just sent for approval?** Ask for the full sentence. The preview may keep a longer answer to show a condition, a withdrawal or a different date. Compare it with the original note.
+**Was it approved or just sent for approval?** Check the original note before acting. Even with the right note selected, the preview can miss an approval or leave out a condition. For similar names, check any sentence about whether their records were combined.
 
 **Try a follow-up.** Ask who approved INV-17, then type **“Repeat just the name.”** Forget the INV-17 note and ask about INV-18. The answer should name Bea.
 
