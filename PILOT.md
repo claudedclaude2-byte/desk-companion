@@ -4,9 +4,11 @@
 
 **17 December 2026 · Private Windows preview · Pilot on hold**
 
-**Use fictional data only.** The latest build selected the right notes for all 39 memory questions. All 26 follow-up answers matched the requested text. It still sometimes gives an incomplete invoice answer or drops a condition. Windows signing and a clean installation remain open. There is no public installer.
+**Use fictional data only.** The next build is in development. The team has integrated changes to how the assistant checks approval evidence, finds a specific item and handles a save when the connection drops. The full rebuild and repeat tests are pending. Windows still reports all four setup and startup scripts as unsigned.
 
-## What changed
+**Last completed evaluation.** The previous build selected the right notes for all 39 memory questions. All 26 follow-up answers matched the requested text. It still sometimes gives an incomplete invoice answer or drops a condition. Windows signing and a clean installation remain open. There is no public installer.
+
+## What changed in the previous build
 
 - **Memory** tracks which notes contributed to a repeated name or number. When an answer depends on too many notes to verify them all, it stays visible but cannot be reused automatically or quoted in Side chat.
 - **Today and Side chat** keep your edited title after a duplicate, full plan or busy response. If midnight passes, the task keeps its original date or asks you to choose again. A lost or unreadable response can still leave the outcome unclear. Check the plan before trying again.
