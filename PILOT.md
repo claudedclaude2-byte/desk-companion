@@ -4,75 +4,59 @@
 
 **17 December 2026 · Private Windows preview · Pilot on hold**
 
-**Use fictional data only.** The next build is in development. The team has integrated changes to how the assistant checks approval evidence, finds a specific item and handles a save when the connection drops. The full rebuild and repeat tests are pending. Windows still reports all four setup and startup scripts as unsigned.
+**Use fictional data only.** The rebuilt app passed all 12 desktop walkthroughs. Windows still reports all four setup and startup scripts as unsigned. We also found cases where the assistant could accept an unsupported approval or miss a correction. There is no public installer.
 
-**Last completed evaluation.** The previous build selected the right notes for all 39 memory questions. All 26 follow-up answers matched the requested text. It still sometimes gives an incomplete invoice answer or drops a condition. Windows signing and a clean installation remain open. There is no public installer.
+## What changed
 
-## What changed in the previous build
-
-- **Memory** tracks which notes contributed to a repeated name or number. When an answer depends on too many notes to verify them all, it stays visible but cannot be reused automatically or quoted in Side chat.
-- **Today and Side chat** keep your edited title after a duplicate, full plan or busy response. If midnight passes, the task keeps its original date or asks you to choose again. A lost or unreadable response can still leave the outcome unclear. Check the plan before trying again.
-- **Windows setup** checks whether the dependency list belongs to the selected build and explains when a previous version is missing during rollback.
+- **Memory** checks combinations of details in the same note. In English and both Serbian scripts, asking for a missing red garage key returned “UNKNOWN” instead of the location of a red studio key. The assistant also checks the difference between requesting, reviewing and approving a record.
+- **Plans** keep an edited task when the save result is unclear. Check the plan before saving again. If the date has passed, choose a new date.
+- **Windows setup** can identify which script failed a signing step. It distinguishes a script problem from a folder or certificate problem. We tested this with simulated signing.
 
 ## What the local model answered
 
-We repeated the same 39 fictional questions on one Windows PC. Selecting a note and answering from it are separate steps.
+We ran these checks on one Windows PC using fictional records. Each row measures a different part of the answer.
 
-| Check | Previous build | Latest build |
+| Check | [Previous preview](https://github.com/claudedclaude2-byte/desk-companion/blob/72de00bdaaaca9b0757cf465e86613097d76e088/PILOT.md) | This preview |
 | --- | ---: | ---: |
-| Selected the intended set of notes | 39/39 | 39/39 |
-| Displayed exactly the requested answer | 30/39 | 29/39 |
-| Passed every strict check, including the raw model text | 10/39 | 10/39 |
+| Selected the intended notes | 39/39 | 39/39 |
+| Displayed the exact requested text | 29/39 | 27/39 |
+| Passed every strict check, including the raw answer | 10/39 | 11/39 |
+| Displayed the requested answer on follow-up | 26/26 | 26/26 |
+| Passed all checks when narrowing invoice lists | 16/20 | 16/20 |
+| Time to first reply | 139 s | 136 s |
 
-The two earlier Serbian replies that questioned whose account it was did not recur in this run. We still need to check consistency across repeated runs. The first reply took about **139 seconds**. The median for the other 38 was **1.8 seconds**.
+After the first reply, the median for the other 38 was 1.75 seconds. An exact text mismatch can mean extra wording. One clear error occurred when the model found the right approver in a corrected note and the app replaced the answer with “UNKNOWN.”
 
-### Follow-up conversations
+Four follow-ups used conversation history where the test expected a fresh lookup. All four retained the expected source reference. In the invoice test, one answer echoed the exclusion, another incorrectly said an excluded record did not exist, and two missed details on repeat requests.
 
-- **26 turns across ten conversations.** All 26 displayed answers matched. Four follow-ups used conversation history where the test expected a fresh lookup. All four saved the source reference. Eight turns met every strict check, including the raw reply and the source checks.
-- **20 turns narrowing invoice lists.** Sixteen passed every strict check, up from 12. Two mentioned the invoice the user excluded. One repeated the exclusion, while the other claimed there was no record of a decision. Two other replies failed to use available details.
-- **22 personal questions.** The intended notes were selected in 21 cases, including an account stored without tags. Fourteen replies matched the requested text exactly. For a missing key, the assistant answered “UNKNOWN” but had received notes about two other keys.
+On a separate set of 30 new questions the app selected the expected notes in 23 cases. It struggled with some similar Serbian names and requests for a complete list. We repeated that set after one response lacked generation measurements. Both runs selected the expected notes in 23 cases.
 
-**Practical advice.** Ask about one invoice at a time. Check the original sentence for the name, date, approval and any later change. A name alone cannot tell you whether someone approved the invoice or just submitted it.
+A 40-question test covering personal and office requests selected the intended notes in all 40 cases. Eighteen replies matched the requested text. The app handled missing items better than questions where the user included the location in the question.
+
+In a separate test of 12 polite approval questions, all 12 retrieved the intended evidence. The app gave full sentences instead of the requested name or “UNKNOWN” every time. We repeated this test after the first test setup omitted three required checks for a message from an earlier project. The repeat included all three.
+
+**Check the complete source sentence before relying on an answer.** A person who sent an invoice for approval may have no authority to approve it. Check the date, the project and any later change.
 
 <details>
-<summary>Windows build and test results</summary>
+<summary>Build and verification details</summary>
 
-Two unsigned packages matched byte for byte. In a temporary copy, **App status → Verify** identified the running package and checked all 371 files. The text-only dependency inventory reproduced 871 entries and rejected an incorrect fingerprint. Independent approval is pending. Optional speech components were outside that inventory.
+Two unsigned builds matched byte for byte. In a temporary copy, App status → Verify identified the running build and checked all 374 files. Privacy and Plans also passed separately on the packaged copy.
 
-- **The full run failed.** Eight of twelve browser walkthroughs passed initially. Memory and Advance passed on a separate source retry. Privacy and Plans timed out again on source, then passed separately on the packaged copy. We still need one clean run.
-- Python passed 3,650 tests. Windows privileges prevented one symbolic link check. A separate junction test passed. Both PowerShell probes passed.
-- Node passed 129 named checks, excluding 72 whole-file results. Desk Lab passed 1,267, including all 296 skipped by Node. The two environments shared 27 passing checks. Separate runs confirmed seven results that had ambiguous names. The separate test mapping check passed.
-- Scripted tests passed 60 memory scenarios over 165 turns. A separate challenge showed the app could still accept an unsupported name when a simulated model supplied only a name. These checks do not measure how often the local model makes that mistake.
-- In 44 simulated plan interactions, 42 passed. An unreadable refusal in Today lost the editor at both tested widths. Neither case wrote a task.
-
-Windows reported the installer and three startup scripts unsigned. No eligible signing certificate was available. No trusted installation, live account trial or two-PC delivery took place.
-
-</details>
-
-<details>
-<summary>Earlier personal and office checks</summary>
-
-In an earlier preview, we compared the same 50 fictional examples before and after changes to memory selection.
-
-| Memory check | Before | After |
-| --- | ---: | ---: |
-| Selected the expected notes and excluded unrelated ones | 5/20 | 20/20 |
-| Proposed the expected draft or withheld it without automatic action | 22/30 | 30/30 |
-
-Those prompts covered English and Serbian in both alphabets. A simulated model recorded which notes reached it. The local model checks above are separate.
-
-Across three restarts the assistant kept the right list preference and left forgotten facts out. A different simulated mailbox could not recover the first mailbox’s draft. In a sharing exercise, one simulated recipient got only the selected title and text, exactly once. The other got nothing.
-
-All 39 earlier recovery checks passed in two temporary installation folders. They covered damage detection, repair and rollback on one PC. The real Start menu and sign-in shortcuts stayed untouched.
+- Python passed 3,950 tests. Windows policy blocked one legacy PowerShell 5.1 check and this account lacked permission for one symbolic link check.
+- We verified 1,468 distinct JavaScript passes. Node recorded 129 named passes and Desk Lab recorded 1,366, with 27 shared. All 389 Node skips passed in Desk Lab. The total excludes 73 whole-file results. Running six files separately resolved seven ambiguous test names without adding extra cases.
+- The main test run passed. A separate cleanup check remains open. A temporary setting was empty instead of absent. A proposed fix passed 12 isolated checks and still needs a full run.
+- The dependency inventory matched 871 files and rejected a wrong fingerprint. Independent approval is pending. The inventory excludes optional speech components.
+- Simulated tests covered 25 recovery steps, 64 plan interactions, six account changes and ten Team handoffs. These checks used test data. A clean Windows installation, dedicated account tests and a two-PC trial are still pending.
+- In 170 checks with scripted answers, 127 passed and 43 were flagged for review. Seven unsupported or incorrect claims reached saved chat, including cases with the right number assigned to the wrong person. These tests measure whether the app catches deliberately supplied mistakes. They cannot tell us how often the model generates them.
 
 </details>
 
 ## Next five priorities
 
-1. **Trusted signing.** Get independent approval for the dependency list and script fingerprints. Sign and timestamp the installer, loader, starter and launcher. Verify the returned files and publisher on a recipient PC.
-2. **Memory people can check.** Keep conditions and changes to records visible, require direct evidence for approval, and ask for clarification when a specific item is missing. Repeat English and Serbian trials and reduce the delay on first use.
-3. **Windows recovery.** Resolve the browser timeouts. On a clean PC, test sign-in under separate users, interrupt an update, repair it and roll back. Check the selected version and each user’s drafts.
-4. **Plans and account changes.** Keep the draft when a save result is unclear. Check the plan before offering a manual retry. Test mail and calendar access with dedicated accounts, including a switch or revocation during a request.
-5. **Two physical desks.** Disconnect during a handoff, reconnect and pair again. Check that earlier approvals stay invalid, only the chosen text arrives and it arrives once.
+1. **Trusted signing.** Independently approve the dependency inventory and script fingerprints. Sign and timestamp the installer, loader, starter and launcher. Verify the returned files and publisher on a recipient PC.
+2. **Reliable memory.** Keep corrections, amounts and approval conditions intact. Check who did what, preserve exclusions on follow-up, and repeat the multilingual tests. Reduce the delay before the first reply.
+3. **Windows recovery.** Verify cleanup in a complete run. On a clean PC, test separate sign-ins, an interrupted update, repair and rollback. Check the selected version and each user's drafts.
+4. **Plans and accounts.** Use dedicated mail and calendar accounts. Switch or revoke access during a request, reconnect, and confirm an uncertain save is never repeated automatically.
+5. **Two physical desks.** Disconnect during a handoff, reconnect and pair again. Check that earlier approvals stay invalid, only the chosen content arrives and it arrives once.
 
-**Recommendation.** Keep the preview private. Start with one supervised user and fictional records after the signing, memory and clean Windows checks pass. Verify connected accounts and sharing separately before using them for real work.
+**Recommendation.** Keep the preview private. Start with one supervised user and fictional records after publisher trust, memory and clean installation pass. Introduce live accounts and sharing only after separate checks.
