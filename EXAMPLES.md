@@ -37,8 +37,11 @@ Try this with fictional notes in a private preview.
 1. Save “Ada approved invoice INV-17” and “Bea approved invoice INV-18” as separate notes.
 2. Ask **“Who approved invoice INV-17?”** Check that the answer names Ada.
 3. Ask **“Who approved invoice INV-19?”** The assistant should say it has no matching note. A nearby number is a different invoice.
+4. Ask **“List every approved invoice except INV-18.”** With these two notes, only INV-17 should appear. Check the list against the notes.
 
-Ask for one reference at a time and keep any leading zeroes. If you ask for a list with one invoice excluded, this preview may still use the excluded note. When switching people, use the full name as written in the note.
+Keep any leading zeroes. When switching people, use the full name as written in the note.
+
+**Check the original wording before relying on an approval.** In this preview, asking for just a name can hide words like “did not” or “may have.” Ask for the full sentence and compare it with the note.
 
 **Pausing memory or forgetting a note** can leave earlier replies visible in the chat. Check the conversation separately before sharing your screen.
 
