@@ -30,6 +30,8 @@ A saved fact can inform a later answer. To get an alert, ask for a reminder with
 
 **Working with a file open?** You can review a new note while keeping the file selected. If you meant to ask about the file, close the review and replace your message with a question about the document.
 
+**Try a missing item.** Save three fictional notes, “The green studio key is in locker 5171”, “The green garage key is in locker 6282” and “The red studio key is in locker 7393.” Ask **“Where is the red garage key? Give only the number or UNKNOWN.”** The expected answer is **UNKNOWN**. None of those notes gives a location for that key.
+
 ### Look up one person or invoice
 
 Try this with fictional notes in a private preview.
@@ -41,7 +43,9 @@ Try this with fictional notes in a private preview.
 
 Keep any leading zeroes. When switching people, use the full name as written in the note. Check the name alongside the number, especially if the reply questions who owns the account.
 
-**Was it approved or just sent for approval?** Check the original note before acting. Even with the right note selected, the preview can miss an approval or leave out a condition. For similar names, check any sentence about whether their records were combined.
+**Check the person’s role.** Try a fictional note, “Approval AP-7741 was requested by Ilaria Voss and reviewed by Dario Kell.” Ask **“Who requested approval AP-7741?”** and then **“Who reviewed approval AP-7741?”** The first answer should name Ilaria and the second Dario.
+
+**Was it approved?** Check the original note for conditions or a later withdrawal. Sending, requesting or reviewing an invoice doesn’t establish approval.
 
 **Try a follow-up.** Ask who approved INV-17, then type **“Repeat just the name.”** Forget the INV-17 note and ask about INV-18. The answer should name Bea.
 
@@ -79,7 +83,8 @@ Choose **Side chat** to explore a question without losing the message you are wr
 
 - If the planner is busy, choose **Try again** when the other action finishes.
 - If the plan has changed, choose **Reload plan**. The date you picked stays selected after midnight if it’s still available. If its date has passed, choose a new day.
-- If the save was unconfirmed, check **Today → Day plan** before saving again. The task may already be there.
+- If the save was **unconfirmed**, choose **Reload plan** before trying again. If a matching task appears, check it in **Today → Day plan**. If there’s no match, check the title and date, then save once.
+- If your access changed, reopen **Today**. A request you already sent may have gone through. Check its status and the plan before repeating it.
 
 ## Start a conversation
 
