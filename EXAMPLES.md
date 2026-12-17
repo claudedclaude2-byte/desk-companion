@@ -43,7 +43,9 @@ Keep any leading zeroes. When switching people, use the full name as written in 
 
 **Was it approved or just sent for approval?** Ask for the full sentence. The preview may keep a longer answer to show a condition, a withdrawal or a different date. Compare it with the original note.
 
-**Pausing memory or forgetting a note** can leave earlier replies visible in the chat. Check the conversation separately before sharing your screen.
+**Try a follow-up.** Ask who approved INV-17, then type **“Repeat just the name.”** Forget the INV-17 note and ask about INV-18. The answer should name Bea.
+
+Earlier replies can stay visible after you pause memory or forget a note. Check your chat before sharing your screen. If Side chat can’t reuse a long answer, ask about a smaller set of records.
 
 [How we checked memory and restarts](PILOT.md)
 
@@ -73,7 +75,11 @@ Type **Show my priorities**. Open a deadline, check a tracked reply or prepare a
 
 Choose **Side chat** to explore a question without losing the message you are writing. Bring an answer back as an editable draft, or choose **Pin to day plan** to turn it into a project checklist item. Type **Show tomorrow’s plan** to see what is coming up. [Read the guide](CAPABILITIES.md#start-the-day).
 
-**Before you choose Save task**, copy any title you edited in Side chat. If the plan is full, busy or already contains that task, the editor can close and lose your changes. Check the plan before trying again.
+**If a task won’t save**, check the message under the title. For a duplicate task or a full plan, your title stays in the open editor.
+
+- If the planner is busy, choose **Try again** when the other action finishes.
+- If the plan has changed, choose **Reload plan**. The date you picked stays selected after midnight if it’s still available. If its date has passed, choose a new day.
+- If the save was unconfirmed, check **Today → Day plan** before saving again. The task may already be there.
 
 ## Start a conversation
 
