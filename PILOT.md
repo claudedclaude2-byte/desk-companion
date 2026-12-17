@@ -4,45 +4,46 @@
 
 **17 December 2026 · Private Windows preview · Pilot on hold**
 
-The assistant selected the right notes in all 39 questions in our local trial. **Two Serbian replies still cast doubt on whose account it was.** Keep using fictional data. A trusted installation and reliable account answers are still pending. There is no public installer.
+**Use fictional data only.** The latest build selected the right notes for all 39 memory questions. All 26 follow-up answers matched the requested text. It still sometimes gives an incomplete invoice answer or drops a condition. Windows signing and a clean installation remain open. There is no public installer.
 
 ## What changed
 
-- **Memory.** A narrower question can leave out a person, invoice or amount from an earlier list, even when several records share a note. The assistant also filters previous answers after a subject change, including repeated account numbers.
-- **Short answers.** “Sent for approval” and “approved” have different meanings. The formatter now keeps qualifications visible in more cases, including a withdrawn approval and a different day or project.
-- **Windows setup.** Checks identify missing or mismatched publisher records. Recovery tests cover the selected startup behavior and separate users’ drafts.
-- **Calendar and Team.** Closing a calendar reply returns keyboard focus to its button or to **Refresh** if the row disappeared. A busy Team inbox explains when to wait and retry. A receipt is checked against access for the project.
+- **Memory** tracks which notes contributed to a repeated name or number. When an answer depends on too many notes to verify them all, it stays visible but cannot be reused automatically or quoted in Side chat.
+- **Today and Side chat** keep your edited title after a duplicate, full plan or busy response. If midnight passes, the task keeps its original date or asks you to choose again. A lost or unreadable response can still leave the outcome unclear. Check the plan before trying again.
+- **Windows setup** checks whether the dependency list belongs to the selected build and explains when a previous version is missing during rollback.
 
 ## What the local model answered
 
-We used the same 39 fictional questions as the earlier run. These results describe this test set on one Windows PC.
+We repeated the same 39 fictional questions on one Windows PC. Selecting a note and answering from it are separate steps.
 
-| Check | Previous run | This build |
+| Check | Previous build | Latest build |
 | --- | ---: | ---: |
-| Selected the intended set of notes | 31/39 | 39/39 |
-| Displayed the exact answer requested | 12/39 | 30/39 |
-| Passed every strict check, including the raw model text | 9/39 | 10/39 |
+| Selected the intended set of notes | 39/39 | 39/39 |
+| Displayed exactly the requested answer | 30/39 | 29/39 |
+| Passed every strict check, including the raw model text | 10/39 | 10/39 |
 
-The original eight questions are included in the 39. All eight displayed the exact requested answer. Both list questions returned the two requested invoices in full sentences. Two replies gave the expected number but questioned whether it belonged to the person. We counted those as errors. The first response took about 134 seconds.
+The two earlier Serbian replies that questioned whose account it was did not recur in this run. We still need to check consistency across repeated runs. The first reply took about **139 seconds**. The median for the other 38 was **1.8 seconds**.
 
 ### Follow-up conversations
 
-- **26 turns across ten conversations.** All 26 displayed answers matched the exact request, up from 12. The neighboring test account stayed out of the prompts and replies. Four history checks flagged missing references on repeated answers. Twelve turns passed every strict check. The trial reopened saved data eight times within one process.
-- **20 turns about narrowing invoice lists.** Fourteen replies contained the requested details. Twelve passed every strict check. Three replies shortened a surname. Two exclusion requests missed records that should have stayed in the answer. A sixth reply was withheld because the model repeated the excluded invoice number from the question.
-- **Practical advice.** Ask about one invoice at a time. Check the original sentence for the person, date and any conditions before relying on an answer. An ordinary account note without tags was missed in a separate test.
+- **26 turns across ten conversations.** All 26 displayed answers matched. Four follow-ups used conversation history where the test expected a fresh lookup. All four saved the source reference. Eight turns met every strict check, including the raw reply and the source checks.
+- **20 turns narrowing invoice lists.** Sixteen passed every strict check, up from 12. Two mentioned the invoice the user excluded. One repeated the exclusion, while the other claimed there was no record of a decision. Two other replies failed to use available details.
+- **22 personal questions.** The intended notes were selected in 21 cases, including an account stored without tags. Fourteen replies matched the requested text exactly. For a missing key, the assistant answered “UNKNOWN” but had received notes about two other keys.
+
+**Practical advice.** Ask about one invoice at a time. Check the original sentence for the name, date, approval and any later change. A name alone cannot tell you whether someone approved the invoice or just submitted it.
 
 <details>
 <summary>Windows build and test results</summary>
 
-Two unsigned builds matched byte for byte. In a temporary copy, **App status → Verify** identified the running package and checked all 371 files. The text-only dependency inventory reproduced 871 entries and rejected an incorrect fingerprint. Independent approval is pending. Optional speech components were outside this inventory.
+Two unsigned packages matched byte for byte. In a temporary copy, **App status → Verify** identified the running package and checked all 371 files. The text-only dependency inventory reproduced 871 entries and rejected an incorrect fingerprint. Independent approval is pending. Optional speech components were outside that inventory.
 
-- Python passed 3,482 tests. Local policy prevented one Windows PowerShell 5.1 compatibility test. Both PowerShell checks and all 12 browser walkthroughs passed.
-- Node passed 129 named checks and 69 whole-file checks. Desk Lab passed 1,229 checks, including the 296 skipped by Node. The counts overlap. Seven results shared names across files. Separate runs confirmed all seven.
-- Edge passed 35 keyboard and interaction checks.
-- In 84 separate checks, the notebook selected and explained the intended records and returned the expected context. These checks ended before model generation.
-- Scripted answers tested how the app shortens text and saves it. All 17 replies with a qualification, a different role, a denial or a conflicting detail kept that distinction. One positive account reply remained a full sentence when only a number was requested. A scripted reply alone cannot prove the assistant retrieved the fact.
+- **The full run failed.** Eight of twelve browser walkthroughs passed initially. Memory and Advance passed on a separate source retry. Privacy and Plans timed out again on source, then passed separately on the packaged copy. We still need one clean run.
+- Python passed 3,650 tests. Windows privileges prevented one symbolic link check. A separate junction test passed. Both PowerShell probes passed.
+- Node passed 129 named checks, excluding 72 whole-file results. Desk Lab passed 1,267, including all 296 skipped by Node. The two environments shared 27 passing checks. Separate runs confirmed seven results that had ambiguous names. The separate test mapping check passed.
+- Scripted tests passed 60 memory scenarios over 165 turns. A separate challenge showed the app could still accept an unsupported name when a simulated model supplied only a name. These checks do not measure how often the local model makes that mistake.
+- In 44 simulated plan interactions, 42 passed. An unreadable refusal in Today lost the editor at both tested widths. Neither case wrote a task.
 
-No eligible signing certificate was available. The installer and three startup scripts are unsigned. No trusted installation, live account trial or two-PC delivery took place.
+Windows reported the installer and three startup scripts unsigned. No eligible signing certificate was available. No trusted installation, live account trial or two-PC delivery took place.
 
 </details>
 
@@ -66,10 +67,10 @@ All 39 earlier recovery checks passed in two temporary installation folders. The
 
 ## Next five priorities
 
-1. **Trusted signing.** Independently approve the dependency inventory and source fingerprints. Sign and timestamp the installer, loader, starter and launcher. Verify the returned files and publisher on a recipient PC.
-2. **Reliable memory.** Resolve contradictory account assignments in both Serbian alphabets. Check plain notes without tags, missing sources on repeated answers and the delay on first use. Show the supporting sentence or ask for clarification when the evidence is unclear.
-3. **Clean Windows installation.** Test sign-in under separate users on a fresh machine. Interrupt an upgrade, repair it and roll back. Check the selected startup version and each user’s drafts after every step.
-4. **Drafts and account changes.** Keep the typed title and Pin controls when a plan is full, busy or has a duplicate task. Distinguish those cases from revoked access. Use dedicated mail and calendar accounts to test switching identities during a request.
-5. **Two physical desks.** Disconnect and reconnect during a handoff. Pair again and check that old approvals stay invalid, only the chosen text is shared and it arrives once.
+1. **Trusted signing.** Get independent approval for the dependency list and script fingerprints. Sign and timestamp the installer, loader, starter and launcher. Verify the returned files and publisher on a recipient PC.
+2. **Memory people can check.** Keep conditions and changes to records visible, require direct evidence for approval, and ask for clarification when a specific item is missing. Repeat English and Serbian trials and reduce the delay on first use.
+3. **Windows recovery.** Resolve the browser timeouts. On a clean PC, test sign-in under separate users, interrupt an update, repair it and roll back. Check the selected version and each user’s drafts.
+4. **Plans and account changes.** Keep the draft when a save result is unclear. Check the plan before offering a manual retry. Test mail and calendar access with dedicated accounts, including a switch or revocation during a request.
+5. **Two physical desks.** Disconnect during a handoff, reconnect and pair again. Check that earlier approvals stay invalid, only the chosen text arrives and it arrives once.
 
-**Recommendation.** Keep the preview private. Start a supervised trial with fictional data after the signing, installation and memory checks above pass. Test live accounts and sharing separately before using either with real work.
+**Recommendation.** Keep the preview private. Start with one supervised user and fictional records after the signing, memory and clean Windows checks pass. Verify connected accounts and sharing separately before using them for real work.
