@@ -41,9 +41,13 @@ Try this with fictional notes in a private preview.
 3. Ask **“Who approved invoice INV-19?”** The assistant should say it has no matching note. A nearby number is a different invoice.
 4. Ask **“List every approved invoice except INV-18.”** Only INV-17 should appear. The preview sometimes repeats the excluded number or asks for a file. If that happens, try **“What does my saved note say about INV-17?”**
 
-**If a list comes back empty**, try **“List all approved invoices.”** Asking for invoice IDs or a comma-separated list caused the preview to miss saved notes in our tests. Check each invoice before relying on the list.
+**Check the sources before relying on an answer.** In **Memory → Recall & privacy**, enter the same question and choose **Check sources**. Compare **Selected** with **Left out**. This checks local notes without adding a message to chat.
 
-**For similar names**, use the full name exactly as saved. For a fictional note about Ana Ilić, try **“Koji račun koristi Ana Ilić?”** Check the name and any leading zeroes against the note.
+| If you see… | What to try |
+| --- | --- |
+| A long list or a total | One answer can draw on up to five saved notes. Long notes can fill that space sooner. Check the original invoices before relying on a count. |
+| An empty list | Try **“List all approved invoices.”** Ask for one invoice number at a time if a formatted list misses entries. |
+| Two similar names | Try **“Koji račun koristi Ana Ilić?”** Compare the full name and any leading zeroes in the account number with the original note. |
 
 **Check the person’s role.** Try a fictional note, “Approval AP-7741 was requested by Ilaria Voss and reviewed by Dario Kell.” Ask **“Who requested approval AP-7741?”** and then **“Who reviewed approval AP-7741?”** The first answer should name Ilaria and the second Dario.
 
