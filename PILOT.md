@@ -2,55 +2,56 @@
 
 [Interactive guide](https://claudedclaude2-byte.github.io/desk-companion/#demo) · [Examples in English and Serbian](EXAMPLES.md) · [Office setup and privacy](OFFICE.md)
 
-**18 December 2026 · Private Windows preview · Deployment on hold**
+**19 December 2026 · Private Windows preview · Deployment on hold**
 
-Use fictional data only. The two rebuilds matched, and all 12 desktop walkthroughs passed. Windows still reports all four setup and startup scripts as unsigned. The assistant can select the correct notes and still give a misleading answer. There is no public installer.
+Both Windows builds matched byte for byte. The running temporary copy verified all 377 files. The installer and three startup scripts remain unsigned, and some answers still need source checks. Use fictional data only. There is no public installer.
 
 ## What changed
 
-- **Memory** distinguishes similar Serbian names and keeps instructions about formatting separate from the search. The corrected invoice example now returns the right approver. When the matching records exceed the five-source limit, the app asks you to narrow common list and count requests.
-- **Plans and accounts** check the date and saved task before treating a reply as confirmation. A delayed calendar sign-in result should leave a newer request alone. If a save is uncertain, inspect the plan before trying again.
-- **Team** checks for an earlier handoff when a reply is lost. Recovery tests used two simulated desks on one PC.
-- **Windows setup** gives more detail about which signing stage needs attention. The inventory check reproduced all 871 files for the text-only setup and rejected both a wrong fingerprint and a one-byte change. Independent approval remains pending.
+- **Memory and invoices** now check simple approval totals against distinct invoice IDs. Two notes about the same invoice count once. A withdrawal linked by a note title can stop a total, and polite follow-ups retain the warning when a list exceeds the five-source limit. The payment checks now cover partial amounts and reversals.
+- **Plans and calendars** preserve drafts when a preview fails. A late calendar response cannot clear a newly selected file in the tested cases. After an account change, review the import again.
+- **Team delivery** offers a local status check after a handoff or receipt is interrupted. Check that status before retrying. Both directions and six delivery events matched in a simulation on one PC.
+- **Windows recovery** identifies missing signing evidence and checks the installed copy for damage even when the transfer kit is incomplete. All 871 files in the text-only dependency inventory matched the draft. Independent approval is pending.
 
-## What the local model answered
+## How well did it answer?
 
-We ran 167 fictional turns on one Windows PC with Qwen 3.5 4B. The app answered eight directly and made 159 model calls. Across all six sets, 42 turns met every strict requirement, including the raw response where applicable. These results describe one run. Exact wording, source selection and factual correctness are separate checks.
+In a local trial with Qwen 3.5 4B on one Windows PC, the app answered eight fictional turns directly and made 159 model calls. **40 of 167 turns met every strict requirement**, compared with 42 previously. These checks include the raw model answer where applicable, the displayed response and its sources. A wording difference can fail a check. A correct number can still come with a misleading explanation.
 
-| Check | [17 December](https://github.com/claudedclaude2-byte/desk-companion/blob/f31ed96b/PILOT.md) | 18 December |
+| Check | [18 December](https://github.com/claudedclaude2-byte/desk-companion/blob/b2ee7d43/PILOT.md) | 19 December |
 | --- | ---: | ---: |
-| Selected the intended notes | 39/39 | 39/39 |
-| Displayed the exact requested text | 27/39 | 28/39 |
-| Passed every strict check, including the raw answer | 11/39 | 10/39 |
-| Displayed the requested answer on follow-up | 26/26 | 26/26 |
-| Passed every check when narrowing invoice lists | 16/20 | 16/20 |
-| Selected the intended notes on a separate challenge | 23/30 | 30/30 |
-| Time from startup to first reply | 136 s | 160 s |
+| Selected the intended notes in the first set | 39/39 | 39/39 |
+| Displayed the exact requested text in that set | 28/39 | 28/39 |
+| Passed every strict check in that set | 10/39 | 9/39 |
+| Displayed the requested text on follow-up | 26/26 | 24/26 |
+| Passed every check when narrowing invoice lists | 16/20 | 15/20 |
+| Displayed the requested text on mixed personal and work questions | 17/40 | 19/40 |
+| Displayed the requested text on a separate challenge | 10/30 | 9/30 |
+| Displayed the requested text on polite approval questions | 11/12 | 12/12 |
+| Time from startup to first reply | 160 s | 161 s |
 
-After the first reply the median for the next 38 was 1.81 seconds. Four follow-ups relied on history where the test expected a fresh search. All four kept the expected source reference.
+The next 38 model calls took a median of 1.80 seconds. Four follow-ups used previous conversation where the test expected a fresh lookup. All four kept their sources. Two returned the right digits without the requested account prefix.
 
-The separate challenge produced 10 exact replies out of 30. On 40 mixed personal and work questions, the app selected the intended notes 40 times and displayed the requested text 17 times. One valid approver was replaced with “UNKNOWN.” On 12 polite approval questions, the displayed answer matched the request 11 times, up from zero. A genuine approval in Serbian Cyrillic was missed. None of the 12 passed every check when the raw model reply was included.
-
-**Check the full source before relying on an answer.** In one Serbian reply the model returned the right account number and then suggested it belonged to someone else. In another case it claimed there was no approval record for an invoice the user had excluded. A separate scripted test found that adding “please” to a follow-up count could lose the incomplete-list warning.
+**Check the original note before acting.** One Serbian answer gave the requested person's name and number, then ambiguously described the source as a fact about another person. In another case, the app blocked an unsupported claim about an excluded invoice but lost the two supported approvals in the same reply. All 12 polite approval answers displayed the requested text, yet none met every strict check.
 
 <details>
 <summary>Build and verification details</summary>
 
-Two unsigned builds matched byte for byte. App status → Verify checked all 376 files in the running temporary copy. Privacy and Plans passed separately on that copy.
+An earlier test expected an unsupported claim about an excluded invoice to appear. The revised test requires a refusal. A separate control requires both citations when the answer covers only the requested approvals. The complete rerun and both rebuilds used that revision.
 
-- Python passed 4,014 tests. Windows policy blocked one legacy PowerShell 5.1 check. The test account lacked permission for one symbolic link check.
-- JavaScript passed 1,484 distinct named tests. Node recorded 129 and Desk Lab recorded 1,382, with 27 shared. Desk Lab covered all 405 Node skips. The count excludes 73 whole-file entries. Separate checks of six files resolved seven ambiguous names without adding extra passes.
-- All 12 desktop walkthroughs and two PowerShell checks passed. Additional simulations covered 25 recovery steps, 22 plan and calendar scenarios, six account changes and 11 Team delivery cases.
-- Of 170 scripted answers, 127 passed and 43 were flagged for review. A further 12 targeted cases yielded one pass and 11 flags under the same strict scoring rules. A separate check found no saved unsupported claims in these fixtures, down from seven in the original 170. Four valid answers were blocked across the two sets. These tests supply deliberate mistakes and cannot measure how often a model generates them.
+- Python passed 4,052 tests. Windows policy blocked one legacy PowerShell 5.1 check, and the test account lacked permission for one symbolic link check.
+- JavaScript passed 1,497 distinct named tests, including five parent results. Node recorded 129 and Desk Lab recorded 1,395, with 27 shared. Desk Lab covered all 418 Node skips. The total excludes 73 whole-file entries.
+- All 12 desktop walkthroughs and both PowerShell checks passed. Privacy and Plans also passed separately from the rebuilt ZIP. The package verifier now checks the full private voice receipt and the exact four fields included in the ZIP separately.
+- All 22 additional simulated planner and calendar scenarios passed. They used mock endpoints. No live account or second physical PC was involved.
+- In 170 scripted answer checks, 127 passed and 43 were flagged for review. A further 12 cases yielded one pass and 11 flags. A separate classification found four valid answers blocked across those sets. These tests inject specific answers and do not measure how often a model generates them.
 
 </details>
 
 ## Next five priorities
 
-1. **Trusted signing.** Approve the dependency inventory and script fingerprints independently. Sign and timestamp the installer, loader, starter and launcher. Verify the returned files and publisher on a clean recipient PC.
-2. **Reliable answers.** Keep incomplete-list warnings through polite follow-ups. Test identities, approval roles and exclusions against the exact source sentence. Reduce startup delay and measure first replies again.
-3. **Windows recovery.** Test separate sign-ins, interrupted updates, repair and rollback on a clean PC. Verify each user's drafts and the active version.
-4. **Plans and accounts.** Use dedicated mail and calendar accounts. Revoke access while a request is open, switch accounts and reconnect. Check for late replies and duplicate saves.
-5. **Two physical desks.** Disconnect during delivery, pair again and retry. Verify that only the selected item arrives, exactly once, and that old approvals remain invalid.
+1. **Trusted signing.** Obtain independent approval for the dependency inventory and four script fingerprints. Sign and timestamp the installer, loader, starter and launcher, then verify the returned files and publisher on a clean PC.
+2. **Reliable answers and faster startup.** Keep the exact person and account linked across Serbian name forms. Preserve supported approvals when a separate statement is unverified. Measure model loading and first-prompt processing separately.
+3. **Windows recovery.** Try a fresh installation, interrupted upgrade, repair and rollback under separate sign-ins. Confirm the selected version and each user's drafts after restarting.
+4. **Plans and accounts.** Test dedicated mail and calendar accounts. Revoke access during an import, switch accounts and reconnect. Check the draft date, selected file and number of saved items.
+5. **Two physical desks.** Interrupt delivery, reconnect and pair again. Verify that the recipient sees only the selected item, exactly once, and that old approvals stay invalid.
 
-**Recommendation.** Keep the preview private. Start with one supervised user and fictional records once signing, clean installation and answer accuracy pass. Introduce connected accounts and sharing after their own trials.
+**Recommendation.** Keep the preview private. Start with one supervised user and fictional records after signing, clean installation and answer checks pass. Add connected accounts and sharing only after their own trials.
