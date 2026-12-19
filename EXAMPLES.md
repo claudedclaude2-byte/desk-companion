@@ -39,7 +39,17 @@ Try this with fictional notes in a private preview.
 1. Save “Ada approved invoice INV-17” and “Bea approved invoice INV-18” as separate notes.
 2. Ask **“Who approved invoice INV-17?”** Check that the answer names Ada.
 3. Ask **“Who approved invoice INV-19?”** The assistant should say it has no matching note. A nearby number is a different invoice.
-4. Ask **“List every approved invoice except INV-18.”** Only INV-17 should appear. The preview sometimes repeats the excluded number or asks for a file. If that happens, try **“What does my saved note say about INV-17?”**
+4. Ask **“List every approved invoice except INV-18.”** Only INV-17 should appear. Leaving an invoice out tells you nothing about its approval status. If the answer is unclear, try **“What does my saved note say about INV-17?”**
+
+**Try a follow-up** before changing the notes. Ask who approved INV-17, then type **“Repeat just the name.”**
+
+**Try these checks in order.** Keep the first two notes and save each new note separately.
+
+| New note | Ask in chat | What to check |
+| --- | --- | --- |
+| Ada approved invoice INV-17 on Monday. | How many invoices were approved? | Expect **2** because three notes describe two distinct invoices. |
+| Give the note the title **INV-18** and write “Approval was withdrawn.” | How many approved invoices are there? | The assistant should say it can’t verify the total. Check the withdrawal in the original note. |
+| Invoice INV-19 was paid 100 EUR out of 500 EUR. | Has invoice INV-19 been paid in full? | The note shows a partial payment. A claim of full payment should be withheld. |
 
 **Check the sources before relying on an answer.** In **Memory → Recall & privacy**, enter the same question and choose **Check sources**. Compare **Selected** with **Left out**. This checks local notes without adding a message to chat.
 
@@ -53,7 +63,7 @@ Try this with fictional notes in a private preview.
 
 **Was it approved?** Check the original note for conditions or a later withdrawal. Sending, requesting or reviewing an invoice doesn’t establish approval.
 
-**Try a follow-up.** Ask who approved INV-17, then type **“Repeat just the name.”** Forget the INV-17 note and ask about INV-18. The answer should name Bea.
+**Try forgetting a note.** In a fresh project, save only the two original notes. Forget the INV-17 note and ask who approved INV-18. The answer should name Bea.
 
 Earlier replies can stay visible after you pause memory or forget a note. Check your chat before sharing your screen. If Side chat can’t reuse a long answer, ask about a smaller set of records.
 
