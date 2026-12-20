@@ -8,7 +8,7 @@ Two independent builds matched byte for byte. The running package verified all 3
 
 ## Can I trust the answers?
 
-**Check the original note before relying on an answer.** In one Serbian Cyrillic reply, the assistant said nobody had approved an invoice. The only note said one person had declined. That leaves other people's decisions unknown. A separate fix blocked this recorded reply and passed 274 focused checks. The tested ZIP predates that fix.
+**Check the original note before relying on an answer.** In one Serbian Cyrillic reply, the assistant said nobody had approved an invoice. The only note said one person had declined. That leaves other people's decisions unknown. A separate fix blocked this recorded reply. Further tests found other word orders that still failed. The revised fix passed 276 focused checks, including those variants. The tested ZIP predates both fixes.
 
 The source preview matched the expected note IDs and versions on all 167 fictional turns. Four repeat questions used an earlier answer's sources. The other 163 matched through a fresh lookup. Across the 101 turns with specific notes marked off limits, none of those notes appeared in the checked source lists. These checks measure which notes the app picked. They cannot establish that the answer reflects what a note says.
 
