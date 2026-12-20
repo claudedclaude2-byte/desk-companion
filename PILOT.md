@@ -4,63 +4,69 @@
 
 **20 December 2026 · Private Windows preview · Deployment on hold**
 
-Two independent builds produced identical ZIPs. The packaged app verified all 379 files. Windows reported the installer and three startup scripts as unsigned. The 871 files in the text-only dependency inventory matched the draft. Independent approval of that inventory, publisher signatures, timestamps and clean-PC trust checks are still outstanding. There is no public installer.
+Two builds produced byte-identical ZIPs, each with 380 verified application files. Windows reported that all four setup and startup scripts were unsigned. The 871 files in the text-only dependency inventory matched the draft. Independent approval, publisher signatures, timestamps and trust checks on a clean PC are still outstanding. There is no public installer.
 
 ## Can I rely on an answer?
 
-**Use fictional data and check the original note.** The app found the expected sources on all 167 trial turns, including four follow-ups that inherited evidence from an earlier answer. It still made mistakes when interpreting those sources.
+**Use fictional data and check the original note before acting.** The app found the expected sources in all 167 trial turns, including four follow-ups that reused earlier evidence. It still sometimes withheld useful answers or missed the requested format.
 
-For example, a Serbian Cyrillic note said one person declined to approve an invoice. The earlier reply said nobody approved it. This build caught that wording. In a fresh trial, the answer acknowledged that the approver was unknown, then speculated that somebody else probably approved it. The note supports neither conclusion about other people.
+The app correctly answered two questions in English and Serbian that included a location in the question. In another case, it said the note did not identify the approver, without speculating that somebody else had approved the invoice.
 
-Another answer incorrectly said the user had excluded an invoice they had asked to include. In a separate case, the app withheld two supported approvals because the model added an unsupported claim about an excluded invoice.
+Three examples show where the current package still falls short.
 
-### Local answer trial
+- A request for just the account number returned the correct digits with the account prefix attached.
+- A Serbian answer named the correct approver. The model added a phrase about the source, and the app displayed “UNKNOWN”.
+- An invoice question asked about two records and excluded a third. The model gave both correct approvals and added an unsupported claim about the third. The app withheld the entire answer.
 
-The same 167 fictional turns ran on the previous and current builds. The current app answered eight directly and made 159 local calls to Qwen 3.5 4B. **41 of 167 turns passed every strict check.** The checks include the model's original reply where applicable, the selected sources, the displayed answer and the saved record. A correct value with extra words can miss an exact-text check. A wrong attribution is a more serious error.
+A separate change addresses these examples. It passed 212 focused tests, including scripted replays of these answers. The change awaits integration, a new build and a live model trial. The comparison below uses the rebuilt ZIPs.
+
+## Local answer trial
+
+The previous and current builds used the same 167 fictional turns. The current app answered eight directly and made 159 local calls to Qwen 3.5 4B. **43 of 167 turns passed every strict check.** These checks include the original model reply where applicable, the selected sources, the displayed answer and the saved record. A correct value with extra words can miss an exact-text check.
 
 | Measure | Previous build | Current build |
 | --- | ---: | ---: |
 | Fresh lookup alone matched expected sources | 163/167 | 163/167 |
 | Source preview including inherited references matched | 167/167 | 167/167 |
-| Saved references matched | 157/167 | 157/167 |
-| Displayed the exact requested text | 90/147 | 101/147 |
-| Passed every strict check | 39/167 | 41/167 |
+| Saved references matched | 157/167 | 154/167 |
+| Displayed the exact requested text | 101/147 | 106/147 |
+| Passed every strict check | 41/167 | 43/167 |
 | Exact text on follow-ups | 26/26 | 26/26 |
-| Passed every check when narrowing invoice lists | 16/20 | 17/20 |
-| Exact text on mixed personal and work questions | 18/40 | 25/40 |
-| Exact text on the separate challenge set | 6/30 | 10/30 |
-| Exact text on polite approval questions | 12/12 | 12/12 |
-| Startup to first reply | 158 s | 163 s |
+| Passed every check when narrowing invoice lists | 17/20 | 18/20 |
+| Exact text on mixed personal and work questions | 25/40 | 27/40 |
+| Exact text on the separate challenge set | 10/30 | 12/30 |
+| Exact text on polite approval questions | 12/12 | 11/12 |
+| Startup to first reply | 163 s | 162 s |
 
-The 20 invoice-list turns had structured targets and are excluded from the 147 exact-text comparisons. Nine of the ten saved-reference misses occurred when the app displayed “UNKNOWN” without citing the consulted note. The tenth was the withheld two-approval answer. On the 101 turns with specific notes marked off limits, none of those notes appeared in the checked reference lists.
+The 20 invoice-list turns used structured targets and are excluded from the 147 exact-text comparisons. All 13 saved-reference misses involved an “UNKNOWN” response or a withheld answer with no citation. Nine of those responses correctly said “UNKNOWN”. Across 101 turns with specific notes marked off limits, none of those notes appeared in the checked reference lists.
 
-The first model call took 133 seconds. The next 38 calls took a median of 1.77 seconds. This was a single run on one PC.
+On this PC, the first model call took 134 seconds. The next 38 calls took a median of 1.78 seconds. These times come from one run.
 
 ## What changed
 
-- **Signing.** The handoff checks which signing request is current. In simulated interruptions, an older successful return could not stand in for an unfinished request, even with the same files.
-- **Personal memory.** Polite requests to repeat an account identifier use the earlier answer's current source. Tests covered leading zeros, changed prefixes, new subjects and forgotten or paused notes. A request for digits alone can still get the full label on a first lookup.
-- **Windows recovery.** Setup diagnostics recheck the selected installation and profile before reporting success. Real sign-in, repair and rollback trials are still needed.
-- **Accounts and planning.** Tests covered late replies after switching accounts or projects. If a save was interrupted, reload the plan and check the intended date and existing entries before trying again.
-- **Team.** After uncertain delivery, check Sent before preparing a new copy. A matching Sent entry alone cannot establish that the recipient received it. The trials used simulated connections.
+- **Signing.** If the signing request or return changes during verification, the earlier result no longer establishes readiness. Interrupted checks require a fresh comparison.
+- **Personal memory.** Tests covered exact invoice and account associations, names in both Serbian scripts, leading zeros, and restoring a full identifier on a follow-up. A denial by one person alone cannot establish what others did.
+- **Windows recovery.** Setup checks the chosen installation and profile again before offering recovery instructions. A change during inspection can make the earlier advice unsafe to use.
+- **Accounts and planning.** Calendar recovery clears addresses supplied by a disconnected account while preserving manual edits. A change of time zone during an import requires a fresh review.
+- **Team.** After an interrupted send, the app checks beyond the first page of Sent before a retry. Check the result before preparing another copy. A Sent entry alone cannot establish receipt on the second PC.
 
 <details>
 <summary>Build and verification details</summary>
 
-- Python passed 4,241 tests. Windows policy blocked one PowerShell 5.1 check and the test account lacked permission to create a symbolic link for another.
-- JavaScript passed 1,573 distinct named checks, including five parent results. Node recorded 129 and Desk Lab recorded 1,471, with 27 shared. Desk Lab covered all 494 Node skips. The count excludes 73 whole-file entries.
-- All 12 desktop walkthroughs and both PowerShell probes passed. Privacy and Plans passed separately from the rebuilt ZIP.
-- A separate scripted set improved from 27/48 to 48/48 on approval and follow-up cases. Nine initial answers retained an identifier prefix despite a digits-only request. The original scoring rule expected the full identifier, so those formatting issues are reported separately.
-- A further 96 scripted checks on the ZIP kept 24 correct identifiers and blocked 72 substitutions. Scripted checks and live model results are reported separately.
+- Python passed 4,325 tests. Windows policy blocked one PowerShell 5.1 check. The test account lacked permission to create a symbolic link for another.
+- JavaScript passed 1,597 distinct named checks, including five parent results. Node recorded 129 and Desk Lab recorded 1,495, with 27 shared. Desk Lab covered all 518 Node skips. The total excludes 73 whole-file entries.
+- All 12 source desktop walkthroughs and two PowerShell probes passed. Privacy and Plans passed separately from the rebuilt ZIPs.
+- In a separate scripted test, 24 correct account values were kept and 72 substitutions were blocked. All nine explicit digits-only cases restored the full identifier on request. Eight additional ways of asking for just the number still retained a prefix.
+- On 48 scripted approval and follow-up cases, one citation-order check flagged the same two current sources in reverse order. Both references were present. Scripted checks are separate from the local model trial.
 
 </details>
 
 ## Next five priorities
 
-1. **Trusted signing.** Independently approve the dependency inventory. Sign and timestamp the four scripts on an authorized station. Verify the returned files against the current request and publisher trust on a clean Windows PC.
-2. **Personal answers.** Check each claim against its source. Keep supported approvals when an unrelated clause fails, respect exclusions and ask for clarification when evidence is missing. Retest both Serbian scripts, digits-only requests and first-reply time.
-3. **Windows recovery.** Interrupt an upgrade, repair it and roll back on a clean PC. Confirm which version starts for two Windows profiles and check that private drafts survive.
+1. **Trusted signing.** Independently approve the dependency inventory. Sign and timestamp the four scripts on an authorized station. Match the returned files to the current request and verify publisher trust on a clean PC.
+2. **Personal answers.** Integrate the three focused fixes and rerun the full checks. Keep valid source links when an answer needs clarification. Test household location questions involving more than one person, and measure first-reply time separately from later replies.
+3. **Windows recovery.** Interrupt an upgrade, repair it and roll back on a clean PC. Check which version starts for two Windows profiles and verify private drafts survive.
 4. **Accounts and planning.** Revoke consent during pending mail and calendar actions on dedicated test accounts. Switch accounts, reconnect and check recipients, attachments, dates and duplicate prevention.
-5. **Two physical desks.** Disconnect during delivery, reconnect and pair again. Verify one reviewed copy reaches the intended desk, old approval cannot be reused and adjacent private material stays local.
+5. **Two physical desks.** Disconnect during delivery, reconnect and pair again. Verify one reviewed copy reaches the intended desk, an old approval cannot be reused and adjacent private material stays local.
 
 **Recommendation.** Keep the pilot private. Start with one supervised personal profile after signing, recovery and answer checks pass. Add connected accounts and sharing only after their own trials.
