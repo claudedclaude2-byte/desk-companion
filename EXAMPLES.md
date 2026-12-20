@@ -55,7 +55,7 @@ Try this with fictional notes in a private preview.
 
 - **New question** — Compare **Selected** with **Left out** when both appear.
 - **After a list** — Try “How many are there?” Under **Selected for your previous list**, check that the list still excludes the invoices you left out.
-- **After an account ID** — Try “Repeat just that identifier.” Under **From your previous answer**, check the original note for the prefix and any leading zeros. If you changed the note or switched projects, ask again with the full name and project.
+- **After an account ID** — Suppose the answer is `acct-06903`. Try **“Only the account number, please.”** for `06903` or **“Repeat just that identifier.”** for `acct-06903`. Check the prefix and leading zeros under **From your previous answer**. After a correction or a project switch, ask again with the full name and project.
 
 | If you see… | What to try |
 | --- | --- |
@@ -65,7 +65,7 @@ Try this with fictional notes in a private preview.
 
 **Check the person’s role.** Try a fictional note, “Approval AP-7741 was requested by Ilaria Voss and reviewed by Dario Kell.” Ask **“Who requested approval AP-7741?”** and then **“Who reviewed approval AP-7741?”** The first answer should name Ilaria and the second Dario.
 
-**Was it approved?** Check the original note for conditions or a later withdrawal. Sending, requesting or reviewing an invoice doesn’t establish approval.
+**Was it approved?** Check the original note for conditions or a later withdrawal. Sending, requesting or reviewing an invoice doesn’t establish approval. If the note only says one person declined, everyone else’s decision is still unknown.
 
 **Try forgetting a note.** In a fresh project, save only the two original notes. Forget the INV-17 note and ask who approved INV-18. The answer should name Bea.
 
