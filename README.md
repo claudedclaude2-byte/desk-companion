@@ -1,71 +1,96 @@
-[![Desk Companion — Your files, calendar and team in one conversation. Windows private preview.](docs/desk-companion.png)](https://claudedclaude2-byte.github.io/desk-companion/)
+<div align="center">
+  <h1><sub><img src="docs/mark.svg" width="40" height="40" alt=""></sub> Desk Companion</h1>
+  <h2>One assistant for home and work.</h2>
+  <p>Find a file, plan your day, draft a reply or share a task with a colleague.<br>
+  <strong>Chat in any language.</strong> The AI runs on your Windows PC.</p>
+  <p>
+    <a href="https://claudedclaude2-byte.github.io/desk-companion/">Website</a> ·
+    <a href="https://claudedclaude2-byte.github.io/desk-companion/#demo">Try the demo</a> ·
+    <a href="#what-you-can-do">Features</a> ·
+    <a href="#get-started">Get started</a> ·
+    <a href="#guides">Guides</a> ·
+    <a href="PILOT.md">Pilot results</a>
+  </p>
+  <p><a href="PILOT.md"><img src="docs/preview-status.svg" alt="Windows · Local AI · Private preview" width="346"></a></p>
+</div>
 
 <p align="center">
-  <a href="https://claudedclaude2-byte.github.io/desk-companion/#demo"><img src="docs/try.svg" alt="Try four tasks" width="202"></a> &nbsp;
-  <a href="PILOT.md"><img src="docs/results.svg" alt="Pilot progress" width="202"></a>
+  <a href="https://claudedclaude2-byte.github.io/desk-companion/#demo"><img src="docs/chat-tour.svg" width="100%" alt="Four illustrated chats show a reminder, a PDF search, a delivery agreement and a file shared with another desk."></a><br>
+  <sub>Illustrated tour with sample data · <a href="https://claudedclaude2-byte.github.io/desk-companion/#demo">Explore each example at your own pace</a></sub>
 </p>
 
-**Desk Companion is one Windows assistant for home and work.** Use it on your own to plan tomorrow, find a receipt or remember an errand. Connect a mailbox or pair a colleague’s desk when you need to work together.
+<p align="center">
+  <a href="https://claudedclaude2-byte.github.io/desk-companion/#demo"><img src="docs/try.svg" alt="Try four tasks" width="185"></a> &nbsp;
+  <a href="PILOT.md"><img src="docs/results.svg" alt="Pilot progress" width="185"></a>
+</p>
 
-**[At home](https://claudedclaude2-byte.github.io/desk-companion/#demo)** · “Remind me on Monday at 10:30 to return the library books.”
+## What you can do
 
-**[At work](https://claudedclaude2-byte.github.io/desk-companion/#commitments)** · “Did the supplier change the delivery date?”
+> “Can we move the delivery to Thursday? Find the agreement and help me reply.”
 
-[![A note proposes 15 June. The saved 4 May deadline stays in place until you decide.](docs/deadline-demo.svg)](https://claudedclaude2-byte.github.io/desk-companion/#commitments)
+Desk Companion finds the clause in a file you select, shows where it came from and prepares a draft. You can check the wording, edit the reply and decide whether to send it. The saved deadline stays in place until you approve a change.
 
-[Capabilities](CAPABILITIES.md) · [Office setup](OFFICE.md) · [Example requests](EXAMPLES.md)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/deadline-change.png"><img src="docs/deadline-change.png" alt="A supplier note proposes 15 June while the saved job still shows 4 May." width="100%"></a><br>
+      <strong><a href="https://claudedclaude2-byte.github.io/desk-companion/#commitments">Check a deadline</a></strong><br>
+      Compare a proposed date with the promise already on file. Open the original page before updating the job.
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/revisions.png"><img src="docs/revisions.png" alt="An estimate changes from eight chairs to twelve, with the earlier approval still visible." width="100%"></a><br>
+      <strong><a href="CAPABILITIES.md#compare-estimates-and-prepare-an-invoice-draft">Compare estimates</a></strong><br>
+      See what changed between two quotes and which version the client approved.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/plan-studio.png"><img src="docs/plan-studio.png" alt="Plan Studio showing eight desks, reception and a meeting room." width="100%"></a><br>
+      <strong><a href="CAPABILITIES.md#design-a-space">Sketch a room</a></strong><br>
+      Describe a layout in chat, start with a blank sheet or trace a floor plan from a PDF.
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/room-preview.png"><img src="docs/room-preview.png" alt="A 3D view of the office layout with desks and chairs." width="100%"></a><br>
+      <strong><a href="https://claudedclaude2-byte.github.io/desk-companion/#studio">Preview a layout in 3D</a></strong><br>
+      Rotate the room and compare furniture arrangements. Check measurements on site before ordering.
+    </td>
+  </tr>
+</table>
 
-## From an agreement to a draft reply
+## Get started
 
-> Can we move Thursday’s delivery? Find the agreement and help me reply.
+**Try it in your browser.** Open the [interactive demo](https://claudedclaude2-byte.github.io/desk-companion/#demo) and choose Home, Files, Work or Team. The examples use fictional information. They don’t open your files or send anything.
 
-1. **Find the condition.** Search an approved folder and open the relevant passage in the agreement.
-2. **Check the change.** Compare the proposed date with the job on file. Review the source before changing the deadline.
-3. **Prepare the reply.** Edit the draft, confirm the recipient and decide whether to send. If a colleague needs to act, share the selected task and track its receipt.
+**Already in the Windows pilot?** Open Desk Companion from Start. Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>D</kbd> to bring the widget back. Press <kbd>Enter</kbd> once to accept a grey suggestion and again to send it.
 
-[Follow the example](https://claudedclaude2-byte.github.io/desk-companion/#how) · [How sharing works](OFFICE.md#pair-two-desks)
+**Chat in your language.** Start typing in any language or switch mid-conversation. In Auto mode the assistant follows the language and script of your latest question. Use the globe to choose a reply language or ask for a translation. Quality varies by model and language, and some actions understand fewer languages than chat.
 
-## What can I ask?
-
-| At your desk | What opens |
+| Try asking | What to look for |
 | --- | --- |
-| “Find my latest PDF.” | [Search names and dates before opening a file](EXAMPLES.md#use-it-on-your-own) |
-| “Show my priorities.” | [Today’s deadlines, reminders and follow-ups](CAPABILITIES.md#start-the-day) |
-| “Show client history for Field Studio.” | [A client timeline with linked work and estimates](CAPABILITIES.md#open-a-client-timeline) |
-| “Which clause mentions delivery?” | [Selected passages and a way back to the original](CAPABILITIES.md#check-the-original-wording) |
-| “Help me plan the reception area.” | [A guide to layouts, room previews and estimates](CAPABILITIES.md#design-a-space) |
+| “Show tomorrow’s plan.” | [Your day plan](CAPABILITIES.md#start-the-day) with reminders and follow-ups. |
+| “Find my latest PDF in Downloads.” | [The file name and last edit time](EXAMPLES.md#ask-for-a-file-in-one-folder) before opening it. |
+| “Remember that my pottery class is on Wednesdays.” | [A proposed note](EXAMPLES.md#remember-a-fact) you can check, correct or forget. |
+| “Schedule a 45-minute meeting with Alex on Monday at 10:30.” | [A time to confirm](CAPABILITIES.md#run-reception) after checking office hours and conflicts. |
+| “Has the other desk received my file?” | [The delivery receipt](OFFICE.md#check-a-delayed-delivery) for the item you shared. |
 
 <details>
-<summary><strong>See Plan Studio and a proposed deadline change</strong></summary>
+<summary><strong>What stays on my PC?</strong></summary>
 
-[![Plan Studio with a reception area, workstations and meeting room](docs/plan-studio.png)](docs/plan-studio.png)
+The language model runs locally. You choose the files, folders and project notes it can use. Open a temporary side chat to explore a question while keeping the main draft.
 
-[![A proposed new date alongside the existing client deadline](docs/deadline-change.png)](docs/deadline-change.png)
-
-[Room preview](docs/room-preview.png) · [Estimate revisions](docs/revisions.png)
+Email, online research, telephone services and sharing with another desk require separate connections. Review the recipient and contents before sending. [See who can access a record](https://claudedclaude2-byte.github.io/desk-companion/memory.html).
 
 </details>
 
-## What stays under your control
+## Guides
 
-The language model runs on your PC. You choose which files and folders to use. Mail, online research, telephone services and sharing with another desk each need their own connection. Side chat is temporary, so you can explore a question without replacing your main draft.
+| Guide | Start here |
+| --- | --- |
+| [Example requests](EXAMPLES.md) | Try a reminder, find an agreement or catch up before a call. |
+| [Feature guide](CAPABILITIES.md) | Explore personal memory, client work, planning and reception. |
+| [Office setup and privacy](OFFICE.md) | Connect a mailbox, pair two desks and decide what to share. |
+| [Windows pilot results](PILOT.md) | Check the latest build, test results and remaining release blockers. |
 
-**Remember a fact.** “Remember that my pottery class is on Wednesdays.” Check the proposed note and choose where to save it. [Try it in English or Serbian](EXAMPLES.md#remember-a-fact).
+Desk Companion is in private Windows testing. This public repository contains the guide and pilot results. The app source and builds are private. There’s no public installer yet.
 
-**Share one note.** The receiving desk sees the title and text you approve. The source label stays on your PC. [Preview a delivery note](https://claudedclaude2-byte.github.io/desk-companion/#share-note) · [Follow the steps](OFFICE.md#share-one-note)
-
-[Privacy and office setup](OFFICE.md) · [Who can see a record?](https://claudedclaude2-byte.github.io/desk-companion/memory.html) · [More examples and keyboard shortcuts](EXAMPLES.md)
-
-## Windows pilot
-
-**Private development preview · 16 December 2026**
-
-Two independent Windows builds produced identical ZIPs. The packaged app verified all **370 files**. Publisher signing and a clean Windows installation are still ahead.
-
-[Ask for a file in one folder](EXAMPLES.md#ask-for-a-file-in-one-folder) in English or Serbian. An offline check of the packaged widget confirmed the folder selection using simulated results.
-
-In a restart test, a saved personal note came back and a cancelled draft stayed gone. In a separate test on one PC, only the selected desk received the approved note. Both checks used fictional data.
-
-**[Read the pilot results and next steps →](PILOT.md)**
-
-This repository contains the public product guide. The application source and Windows builds remain private. There is no public installer yet.
+<p align="center"><a href="https://claudedclaude2-byte.github.io/desk-companion/#demo">Try Desk Companion with sample data →</a></p>

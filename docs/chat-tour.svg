@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 544" width="1120" height="544" role="img" aria-labelledby="title desc">
+<title id="title">Desk Companion • Four examples</title>
+<desc id="desc">Set a reminder, find a warranty, check a delivery clause and track receipt of a shared file. An animated illustration with fictional data.</desc>
+<defs>
+    <linearGradient id="dc-azure" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#122dbf"/><stop offset=".48" stop-color="#3963fa"/><stop offset="1" stop-color="#98ccff"/>
+    </linearGradient>
+    <linearGradient id="dc-iris" x1="0" y1=".9" x2=".9" y2="0">
+      <stop stop-color="#7ae2fb"/><stop offset=".4" stop-color="#5461eb"/><stop offset=".8" stop-color="#8f87ff"/><stop offset="1" stop-color="#d1bfff"/>
+    </linearGradient>
+  
+  <g id="brand">
+    <path d="M43 7C17 7 4 34 15 56c3 7 12 14 21 18C25 64 24 51 30 41c6-12 18-16 29-13 6 1 14 6 20 17C80 24 65 7 43 7Z" fill="url(#dc-azure)"/>
+    <path d="M45 81c26 0 39-27 28-49-4-7-11-14-21-18 11 10 12 23 6 33-6 12-18 16-29 13-6-1-14-6-20-17-1 21 14 38 36 38Z" fill="url(#dc-iris)"/>
+    <circle cx="44" cy="44" r="7.5" fill="url(#dc-azure)"/>
+  </g>
+  <radialGradient id="bg" cx=".8" cy=".08" r="1.1"><stop stop-color="#2f508e"/><stop offset=".55" stop-color="#16274d"/><stop offset="1" stop-color="#080e20"/></radialGradient>
+  <linearGradient id="msg" x2="1" y2=".5"><stop stop-color="#304caa"/><stop offset="1" stop-color="#4658bd"/></linearGradient>
+  <linearGradient id="pane" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#182647"/><stop offset="1" stop-color="#0f192d"/></linearGradient>
+  <linearGradient id="border" x2=".9" y2="1"><stop stop-color="#91c6ff"/><stop offset=".4" stop-color="#324264"/><stop offset="1" stop-color="#748ad0"/></linearGradient>
+  <style>
+    text{font-family:"Segoe UI",Arial,sans-serif}
+    .slide{opacity:0}
+    .s0{opacity:1}
+    @media (prefers-reduced-motion:no-preference){
+      .slide{animation:tour 24s ease-in-out infinite both}
+      .s0{animation-delay:-.5s}.s1{animation-delay:-18.5s}.s2{animation-delay:-12.5s}.s3{animation-delay:-6.5s}
+      @keyframes tour{0%,23%{opacity:1}25%,98%{opacity:0}100%{opacity:1}}
+    }
+  </style>
+</defs>
+<rect width="1120" height="544" rx="28" fill="url(#bg)"/>
+<g fill="none" stroke-width="1.3" stroke-opacity=".35">
+  <path stroke="#5cbbfb" d="M0 200C210 598 658 704 1120 70"/>
+  <path stroke="#839bff" d="M0 213C210 591 658 687 1120 79"/>
+  <path stroke="#5cbbfb" d="M0 226C210 584 658 670 1120 88"/>
+  <path stroke="#839bff" d="M0 239C210 577 658 653 1120 97"/>
+  <path stroke="#5cbbfb" d="M0 252C210 570 658 636 1120 106"/>
+  <path stroke="#839bff" d="M0 265C210 563 658 619 1120 115"/>
+  <path stroke="#5cbbfb" d="M0 278C210 556 658 602 1120 124"/>
+  <path stroke="#839bff" d="M0 291C210 549 658 585 1120 133"/>
+  <path stroke="#5cbbfb" d="M0 304C210 542 658 568 1120 142"/>
+  <path stroke="#839bff" d="M0 317C210 535 658 551 1120 151"/>
+  <path stroke="#5cbbfb" d="M0 330C210 528 658 534 1120 160"/>
+  <path stroke="#839bff" d="M0 343C210 521 658 517 1120 169"/>
+  <path stroke="#5cbbfb" d="M0 356C210 514 658 500 1120 178"/>
+  <path stroke="#839bff" d="M0 369C210 507 658 483 1120 187"/>
+  <path stroke="#5cbbfb" d="M0 382C210 500 658 466 1120 196"/>
+  <path stroke="#839bff" d="M0 395C210 493 658 449 1120 205"/>
+</g>
+<rect x="66" y="47" width="994" height="472" rx="24" fill="#06091b" opacity=".34"/>
+<rect x="64" y="38" width="992" height="468" rx="23" fill="url(#pane)"/>
+<path d="M306 112H1056V483Q1056 506 1033 506H306Z" fill="#0c1426"/>
+<rect x="64" y="38" width="992" height="468" rx="23" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+<path stroke="#2d3b57" d="M64 112H1056M306 112V506"/>
+<g fill="#f4f7ff">
+  <use href="#brand" transform="translate(93 54) scale(.48)"/>
+  <text x="150" y="84" font-size="25" font-weight="650">Desk Companion</text>
+  <circle cx="769" cy="75" r="5" fill="#5ce4bd"/><text x="785" y="81" font-size="17" fill="#c8d5ed">On this PC</text>
+  <path d="M909 76h16m30-7h13v13h-13Zm41-1 14 14m-14 0 14-14" stroke="#aab8d1" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+  <g fill="#405270"><circle cx="152" cy="458" r="4"/><circle cx="175" cy="458" r="4"/><circle cx="198" cy="458" r="4"/><circle cx="221" cy="458" r="4"/></g>
+  <use href="#brand" transform="translate(333 228) scale(.54)"/>
+  <g class="slide s0">
+    <rect x="94" y="154" width="189" height="53" rx="13" fill="#2a3e77" stroke="#4c6abe"/>
+    <rect x="94" y="168" width="4" height="25" rx="2" fill="#91cdff"/>
+    <rect x="386" y="143" width="614" height="58" rx="20" fill="url(#msg)"/>
+    <text x="980" y="180" text-anchor="end" font-size="21" font-weight="500">Remind me on Monday at 10:30 to return the library books.</text>
+    <text x="391" y="263" font-size="30" font-weight="650">Return the library books</text>
+    <text x="391" y="301" font-size="20" fill="#c4cfe5">Keep Desk Companion running for alerts.</text>
+    <rect x="391" y="330" width="587" height="68" rx="14" fill="#18233a" stroke="#31425d"/>
+    <rect x="407" y="344" width="40" height="40" rx="11" fill="#273963"/><path transform="translate(414 351) scale(1.06)" fill="none" stroke="#a7caff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM12 6v6l4 2"/>
+    <text x="461" y="371" font-size="19" font-weight="600">Monday at 10:30</text>
+    <text x="953" y="370" text-anchor="end" font-size="17" fill="#a2b1cc">One reminder on this PC</text>
+    <circle cx="152" cy="458" r="5" fill="#92caff"/>
+  </g>
+  <g class="slide s1">
+    <rect x="94" y="219" width="189" height="53" rx="13" fill="#2a3e77" stroke="#4c6abe"/>
+    <rect x="94" y="233" width="4" height="25" rx="2" fill="#91cdff"/>
+    <rect x="611" y="143" width="389" height="58" rx="20" fill="url(#msg)"/>
+    <text x="980" y="180" text-anchor="end" font-size="21" font-weight="500">Find my latest PDF in Downloads.</text>
+    <text x="391" y="263" font-size="30" font-weight="650">Appliance warranty.pdf</text>
+    <text x="391" y="301" font-size="20" fill="#c4cfe5">Sorted by last edit. No document opened.</text>
+    <rect x="391" y="330" width="587" height="68" rx="14" fill="#18233a" stroke="#31425d"/>
+    <rect x="407" y="344" width="40" height="40" rx="11" fill="#273963"/><path transform="translate(414 351) scale(1.06)" fill="none" stroke="#a7caff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 2h9l5 5v15H5ZM14 2v6h5M9 12h6m-6 4h5"/>
+    <text x="461" y="371" font-size="19" font-weight="600">Downloads</text>
+    <text x="953" y="370" text-anchor="end" font-size="17" fill="#a2b1cc">Modified yesterday at 16:20</text>
+    <circle cx="175" cy="458" r="5" fill="#92caff"/>
+  </g>
+  <g class="slide s2">
+    <rect x="94" y="284" width="189" height="53" rx="13" fill="#2a3e77" stroke="#4c6abe"/>
+    <rect x="94" y="298" width="4" height="25" rx="2" fill="#91cdff"/>
+    <rect x="561" y="143" width="439" height="58" rx="20" fill="url(#msg)"/>
+    <text x="980" y="180" text-anchor="end" font-size="21" font-weight="500">Can we move the delivery to Thursday?</text>
+    <text x="391" y="263" font-size="30" font-weight="650">Get written confirmation first.</text>
+    <text x="391" y="301" font-size="20" fill="#c4cfe5">The agreement requires both parties to confirm in writing.</text>
+    <rect x="391" y="330" width="587" height="68" rx="14" fill="#18233a" stroke="#31425d"/>
+    <rect x="407" y="344" width="40" height="40" rx="11" fill="#273963"/><path transform="translate(414 351) scale(1.06)" fill="none" stroke="#a7caff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 2h9l5 5v15H5ZM14 2v6h5M9 12h6m-6 4h5"/>
+    <text x="461" y="371" font-size="19" font-weight="600">Supplier agreement.pdf</text>
+    <text x="953" y="370" text-anchor="end" font-size="17" fill="#a2b1cc">Page 4</text>
+    <circle cx="198" cy="458" r="5" fill="#92caff"/>
+  </g>
+  <g class="slide s3">
+    <rect x="94" y="349" width="189" height="53" rx="13" fill="#2a3e77" stroke="#4c6abe"/>
+    <rect x="94" y="363" width="4" height="25" rx="2" fill="#91cdff"/>
+    <rect x="637" y="143" width="363" height="58" rx="20" fill="url(#msg)"/>
+    <text x="980" y="180" text-anchor="end" font-size="21" font-weight="500">Did the other desk get my file?</text>
+    <text x="391" y="263" font-size="30" font-weight="650">Still waiting for a receipt.</text>
+    <text x="391" y="301" font-size="20" fill="#c4cfe5">The file is there. The other desk hasn’t confirmed pickup.</text>
+    <rect x="391" y="330" width="587" height="68" rx="14" fill="#18233a" stroke="#31425d"/>
+    <rect x="407" y="344" width="40" height="40" rx="11" fill="#273963"/><path transform="translate(414 351) scale(1.06)" fill="none" stroke="#a7caff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 2h9l5 5v15H5ZM14 2v6h5M9 12h6m-6 4h5"/>
+    <text x="461" y="371" font-size="19" font-weight="600">Reception plan.pdf</text>
+    <text x="953" y="370" text-anchor="end" font-size="17" fill="#a2b1cc">Shared folder</text>
+    <circle cx="221" cy="458" r="5" fill="#92caff"/>
+  </g>
+  <g transform="translate(97 187)"><path transform="translate(11 -19) scale(1.04)" fill="none" stroke="#cfdaff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 10 12 3l9 7v11h-6v-7H9v7H3Z"/><text x="53" font-size="21" font-weight="550">Home</text></g>
+  <g transform="translate(97 252)"><path transform="translate(11 -19) scale(1.04)" fill="none" stroke="#cfdaff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M2 6a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z"/><text x="53" font-size="21" font-weight="550">Files</text></g>
+  <g transform="translate(97 317)"><path transform="translate(11 -19) scale(1.04)" fill="none" stroke="#cfdaff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Zm4 0V4h8v3M2 12q10 4 20 0m-10 1v3"/><text x="53" font-size="21" font-weight="550">Work</text></g>
+  <g transform="translate(97 382)"><path transform="translate(11 -19) scale(1.04)" fill="none" stroke="#cfdaff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M15 20v-1a6 6 0 0 0-12 0v1m10-13a4 4 0 1 1-8 0 4 4 0 1 1 8 0Zm4-3a4 4 0 0 1 0 7m0 3q5 1 5 6"/><text x="53" font-size="21" font-weight="550">Team</text></g>
+  <rect x="345" y="425" width="662" height="57" rx="18" fill="#162139" stroke="#344665"/>
+  <path transform="translate(361 442) scale(1)" fill="none" stroke="#cfdaff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3v18M3 12h18"/>
+  <text x="403" y="461" font-size="20" fill="#aebed7">Ask Desk Companion…</text>
+  <circle cx="975" cy="454" r="19" fill="#8cbcff"/><path transform="translate(963 442) scale(1)" fill="none" stroke="#0c1d42" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 20V4M5 11l7-7 7 7"/>
+</g>
+</svg>

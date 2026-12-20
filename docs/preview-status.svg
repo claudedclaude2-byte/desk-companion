@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 30" width="390" height="30" role="img" aria-label="Windows • Local AI • Private preview">
+<g font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="600">
+  <rect x=".5" y=".5" width="111" height="29" rx="6" fill="#1b325b" stroke="#35588a"/>
+  <path fill="#91c9ff" d="M13 8h6.4v6H13zm8 0h6v6h-6zm-8 8h6.4v6H13zm8 0h6v6h-6z"/>
+  <text x="36" y="20" fill="#e1efff">Windows</text>
+  <rect x="120.5" y=".5" width="106" height="29" rx="6" fill="#113b39" stroke="#22685a"/>
+  <path d="M136 10h11v10h-11zM139 7v3m5-3v3m-5 10v3m5-3v3m-11-10h3m-3 4h3m11-4h3m-3 4h3" fill="none" stroke="#72e5c2" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="158" y="20" fill="#cbffed">Local AI</text>
+  <rect x="235.5" y=".5" width="154" height="29" rx="6" fill="#322857" stroke="#625194"/>
+  <rect x="249" y="13" width="12" height="9" rx="2" fill="none" stroke="#c0b2ff" stroke-width="1.5"/>
+  <path d="M251 13v-2a4 4 0 0 1 8 0v2m-4 3v2" fill="none" stroke="#c0b2ff" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="270" y="20" fill="#eee6ff">Private preview</text>
+</g>
+</svg>
