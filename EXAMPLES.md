@@ -51,9 +51,11 @@ Try this with fictional notes in a private preview.
 | Give the note the title **INV-18** and write “Approval was withdrawn.” | How many approved invoices are there? | The assistant should say it can’t verify the total. Check the withdrawal in the original note. |
 | Invoice INV-19 was paid 100 EUR out of 500 EUR. | Has invoice INV-19 been paid in full? | The note shows a partial payment. A claim of full payment should be withheld. |
 
-**Check the original question.** Open **Memory → Recall & privacy**, enter the full question with the person’s name or invoice ID and choose **Check sources**. Compare **Selected** with **Left out**. This previews a local search without adding a message to chat.
+**Check the sources before you ask.** Open **Memory → Recall & privacy**, enter your question and choose **Check sources**. The preview stays out of chat.
 
-**Repeating an account ID?** Chat can reuse the previous answer’s source. A short request like “Give me that account identifier” can show extra names in the search preview. If you’re unsure, ask again using the full name and compare the prefix and leading zeros against the original note.
+- **New question** — Compare **Selected** with **Left out** when both appear.
+- **After a list** — Try “How many are there?” Under **Selected for your previous list**, check that the list still excludes the invoices you left out.
+- **After an account ID** — Try “Repeat just that identifier.” Under **From your previous answer**, check the original note for the prefix and any leading zeros. If you changed the note or switched projects, ask again with the full name and project.
 
 | If you see… | What to try |
 | --- | --- |
