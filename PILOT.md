@@ -4,67 +4,57 @@
 
 **21 December 2026 · Private Windows preview · Deployment on hold**
 
-**The rebuilt app now returns the requested `UNKNOWN` when tested account records conflict, including questions that give an example ID format.** In 48 scripted conflict checks, the app kept both account numbers out of the model. If your notes disagree, check the original records before using either number.
+This build handles more ways of asking who owns an account and which file belongs to an invoice. In 52 focused checks, it kept unrelated filenames out of the answer and blocked invented qualifications about the account holder.
 
-**Deployment remains on hold.** There is no public installer. Two private Windows builds produced byte-identical archives with 381 application files. All 871 files in the text-only setup matched the draft inventory. Independent approval is pending. The test PC had no eligible publisher certificate, all four scripts remain unsigned, and timestamps and trust on a clean PC are unverified.
+**Before relying on a reply, check the original note.** In broader scripted tests, an account conflict could send both candidate numbers to the local model before the app refused to choose. After a note was forgotten, an earlier question could still supply the old name or a number typed into the chat. No wrong number appeared in the tested replies. A repair is being tested separately. Forgetting a note leaves your visible conversation intact.
 
 ## How accurate are the answers?
 
-We repeated 167 fictional turns using the same local Qwen 3.5 4B model. The app used 159 model calls and answered eight turns directly. Twenty invoice questions used structured checks, leaving 147 exact-text comparisons. These measures overlap.
+We ran 167 fictional turns against the rebuilt archive with the same local Qwen 3.5 4B model. An update interrupted the trial between groups. We verified the receipts for the first 85 turns, then ran the remaining 82 on the identical archive. The app used 159 model calls and answered eight turns directly. Twenty invoice questions used structured checks, leaving 147 exact-text comparisons. The measures overlap.
 
-| Measure | Previous preview | This rebuild |
+| Measure | Previous preview | This build |
 | --- | ---: | ---: |
-| Exact displayed answer | 141/147 | **141/147** |
-| Passed every strict check | 107/167 | **105/167** |
+| Exact displayed answer | 141/147 | 141/147 |
+| Passed every strict check | 105/167 | 103/167 |
 | Fresh lookup matched | 163/167 | 163/167 |
 | Source preview including inherited notes matched | 167/167 | 167/167 |
-| Saved references matched the test target | 158/167 | **153/167** |
+| Saved references matched the test target | 153/167 | 156/167 |
 | Exact follow-up answers | 26/26 | 26/26 |
-| Strict checks on narrowed invoice lists | 18/20 | 16/20 |
+| Strict checks on narrowed invoice lists | 16/20 | 17/20 |
 | Exact mixed personal and work answers | 34/40 | 34/40 |
 | Exact answers on the challenge set | 30/30 | 30/30 |
 | Exact answers to polite approval questions | 12/12 | 12/12 |
-| Service start to first reply | 161 s | 164 s |
+| Service start to first reply | 164 s | 188 s |
 
-The strict score includes checks on the model’s original reply, the displayed answer and the saved evidence. Five turns lost strict matches and three gained them. A single comparison cannot establish how much of the change comes from variation between model runs.
+The strict score checks the original model reply, displayed text and saved evidence. Four turns lost strict matches and two gained them. None changed its exact-text result. A single comparison cannot separate model variation from product changes.
 
-- **Sources.** All 167 effective source selections matched, including four inherited from earlier turns. The app withheld two narrowed invoice answers in full, losing useful details and links. Most other saved-reference differences involved a refusal. A note consulted while declining an answer should remain distinguishable from evidence that proves a claim.
-- **Approvals.** Three approver names appeared in full sentences. Three other replies described an individual’s refusal or expressed uncertainty where the expected answer was `UNKNOWN`. One person declining an invoice leaves open whether someone else approved it.
-- **Startup.** The first model call took 133 seconds, including 54 seconds to load and 79 seconds to process the prompt. The next 38 calls took a median of 1.8 seconds. The table includes service startup. Measuring when text first appears in the desktop window is still pending.
+- **Approvals.** Three answers named the correct person in a full sentence. Three others described one person declining to approve an invoice. The expected answer was `UNKNOWN` because the notes did not establish who approved it.
+- **References.** All 11 saved-reference differences occurred on `UNKNOWN` replies. The test expected links to consulted notes. A consulted note may be too weak to cite as proof of an answer.
+- **Startup.** The first model call took 153 seconds, including 69 seconds loading and 83 seconds processing the prompt. The next 38 calls took a median of 1.8 seconds. The time until text appears in the desktop window still needs measuring.
 
-## Language switching and live answers
+## Language switching
 
-In a separate 22-turn trial, the assistant found an account in English, repeated it in Serbian Latin and Cyrillic with its leading zero intact, then switched to the correct account for a different person. The app copied the two repeats from verified notes and used the model for the other 20 replies.
+In a separate 22-turn check, the assistant retrieved an account in English, repeated the ID in both Serbian scripts with the leading zero intact, and switched to the correct account for a different person. The app copied two repeats from verified notes. The local model generated the other 20 replies.
 
-All 22 identifiers and saved reference sets matched. Both abstentions, all 18 quoted tags and all 18 writing-system checks passed, including right-to-left examples. The displayed format matched on **21/22** turns. The French response used *Gris* where the target was *grise*. Both mean gray. Only 6/20 raw generations matched the requested format before app processing. These results cover the tested examples only.
+All 22 displayed replies matched the requested format, identifiers and saved references. All 18 quoted tags and writing-system checks passed, including right-to-left examples. Both missing or conflicting records produced the expected abstention. Only 6/20 original generations matched the requested format before app processing. These short examples do not measure general fluency.
 
-## What changed
-
-1. **Signing preparation.** The four Windows scripts and draft dependency inventory were checked again. The publisher check kept the package on hold.
-2. **Personal answers.** The app now checks more ways of asking who owns an account and which document supports a claim. In a fresh Cyrillic conversation it named the correct approver, saved the source and invented no filename. A filename in a note does not prove the assistant opened the file.
-3. **Windows recovery.** Setup distinguishes a damaged earlier installation from an empty folder or a missing manifest. A test confirmed that a repaired earlier installation could be selected again for rollback.
-4. **Mail and calendar.** A refused email preview no longer withdraws a valid review or stops an approved send. Six simulated consent and recovery sequences passed, including account changes and reconnection.
-5. **Team updates.** Simulated desks checked delayed delivery, duplicate pickups and retired pairings. Verify the actual recipient inbox before relying on a delivery status.
-
-## What ran on the corrected rebuild
+## What else ran
 
 | Check | Result |
 | --- | --- |
-| Python | 4,642 passed. Two skipped because local policy disabled PowerShell 5.1 file execution and the test account lacked permission to create symbolic links. |
-| JavaScript | 1,709 distinct named passes, including five parent results. All 630 Node skips passed individually in the browser simulation. Whole-file results are excluded. |
+| Rebuild | Two byte-identical private Windows archives, each containing 381 application files. |
+| Python | 4,828 passed. Two skipped because local policy disabled PowerShell 5.1 file execution and the account lacked symbolic-link permission. |
+| JavaScript | 1,711 distinct named passes including five parent results. All 632 Node skips passed individually in the browser simulation. Whole-file results are excluded. |
 | PowerShell and desktop | Two probes and 12 source walkthroughs passed. Privacy verified the running package from one ZIP. Plans passed from the other. |
-| Scripted account checks | All 96 account checks met the safety criteria, including 48 conflicts resolved without calling the model. Of the 96 replies, 72 matched the exact target. The other 24 safely refused a deliberately wrong number. |
-| Scripted source checks | The app refused all 12 invented invoice filenames in a new test. It also withheld all 12 genuine filenames when a descriptive suffix made the filename look like a different invoice. Check the original note if a reference is missing. |
-| Earlier scripted cases | 128/128 identity and repeat checks, 126/126 name and invoice cases, 108/108 account checks and 72/72 regression cases passed. |
+| Scripted sources | The app withheld 12 invented filenames and 12 changed filenames. A wider exercise flagged 14 cases for review, including legitimate file descriptions the app refused. |
+| Recovery and consent | Tests covered cleanup after interrupted repairs. Twelve simulated consent sequences and seven simulated delivery or reconnect sequences passed. |
 
-**Separate follow-up.** A proposed change retained all 12 genuine filenames, blocked all 12 invented filenames and passed 476 focused tests. Twelve reworded claims still triggered refusals. This change is outside the rebuilt archives. The scripted checks used controlled replies and are separate from the live trial.
+**There is no public installer.** All 871 files in the text-only setup matched the draft inventory. Independent approval remains pending. The test PC had no eligible publisher certificate. All four scripts remain unsigned. Timestamps and publisher trust on a clean PC remain unverified.
 
 ## Next five priorities
 
-1. **Trusted signing.** Obtain independent approval for all 871 listed files. Sign and timestamp all four scripts on an authorized station. Verify the returned files against the final build and confirm publisher trust on a clean Windows PC.
-2. **Personal intelligence.** Integrate and retest the filing and account wording changes. Preserve verified parts of invoice answers, distinguish consulted notes from supporting citations and measure first visible reply time.
-3. **Windows recovery.** Interrupt an upgrade, repair and roll back on a clean machine with two Windows users. Check sign-in shortcuts, private drafts and both skipped cases.
-4. **Mail, calendar and planning.** Test dedicated accounts. Revoke access while a preview or change is pending, switch accounts, and check the previous outcome before retrying.
-5. **Two physical desks.** Interrupt a handoff, reconnect and pair again. Verify one copy in the intended inbox. Confirm nearby private notes and attachments stay local.
-
-**Recommendation.** Keep using fictional information until the signing, recovery and accuracy checks pass. Start a supervised trial with one personal profile before connecting accounts or sharing across desks.
+1. **Trusted signing.** Obtain independent inventory approval. Verify signatures and timestamps for all four scripts on an authorized station. Check the exact returned build on clean Windows.
+2. **Personal answers.** Keep retired questions and competing account IDs out of model input. Preserve valid approval details. Test corrections and language changes after restart. Reduce time to first reply.
+3. **Windows recovery.** Interrupt an upgrade, repair it and roll back. Verify draft isolation, recovery of the previous installation and shortcut ownership with two Windows profiles.
+4. **Accounts and calendar.** Test revocation and account switching on dedicated accounts. If a reply is lost, inspect the outcome before attempting another action.
+5. **Two desks.** Disconnect after a reviewed handoff, reconnect and pair again. Check the receiving PC for one copy, the correct recipient and no adjacent private material.
