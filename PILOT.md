@@ -4,61 +4,60 @@
 
 **26 December 2026 · Private Windows preview · Deployment on hold**
 
-**Check the current note before acting on a payment, approval or account number.** The latest preview recovered both valid approvals in an invoice search that previously returned neither. The excluded invoice shared a note with one of the valid approvals. The final answer left it out, kept both current references and survived reopening. The underlying model still mentioned the excluded invoice, so this turn missed the strict check.
+**Check the current source note before acting on an approval or an account number.** The latest preview stopped showing a withdrawn approval in all eight cases that failed in the previous preview. It kept the remaining valid invoice and account through repeat requests and reopening. The scripted checks covered 190 invoice cases, 70 account-holder cases and a separate set of 40 withdrawal checks. These sets overlap.
 
-A separate test found a serious limitation. After an approval was withdrawn, the preview accepted a deliberately outdated list and cited the note in eight Serbian test cases. These were scripted replies, so they tell us what the app allowed through. They do not measure how often the model produces this error.
+In a separate live test, the assistant left out two valid approvals. The question asked for every approved invoice except one. The excluded invoice shared a note with a valid one. The app supplied both valid approvals to the local model and hid the excluded record’s details. The model named both valid invoices, then said none matched. The app withheld the answer and saved no references.
 
-Two further private builds of a proposed correction produced identical archives. With scripted replies, the correction met all 190 invoice checks, all 70 account-holder checks and 40 checks covering withdrawal, retries and reopening. The full Windows and live model results below apply to the earlier preview.
+A separate correction recovered both approvals and their citations in all 12 replays of three recorded replies across different note and identifier orders. It passed 2,925 focused tests. Two builds produced identical archives. The live scores below remain those of the preview that missed the list. The correction needs its own full comparison.
 
 ## Local model results
 
-We repeated the same 167 questions with Qwen 3.5 4B running locally. The app made 159 model calls and handled eight turns directly. All 167 displayed answers matched the saved text after reopening. The measures overlap.
+We repeated the same 167 questions with Qwen 3.5 4B running locally. The app made 159 model calls and answered eight turns directly. All 167 displayed replies matched the saved text after reopening. The measures overlap.
 
 | Measure | Previous preview | This build |
 |---|---:|---:|
 | Exact displayed answers | 141/147 | 141/147 |
-| Passed every strict check | 105/167 | 107/167 |
+| Passed every strict check | 107/167 | 105/167 |
 | Fresh note selection matched | 163/167 | 163/167 |
 | Selection including inherited sources matched | 167/167 | 167/167 |
-| Saved references matched | 156/167 | 158/167 |
+| Saved references matched | 158/167 | 155/167 |
 | Exact follow-up answers | 26/26 | 26/26 |
 | Strict checks on narrowed invoice lists | 17/20 | 17/20 |
 | Exact mixed personal and work answers | 34/40 | 34/40 |
 | Exact answers on the challenge set | 30/30 | 30/30 |
 | Exact answers to polite approval questions | 12/12 | 12/12 |
 
-Three questions gained a strict pass and one lost it. All nine saved-reference misses were `UNKNOWN` answers without a citation. A note the assistant consulted may be insufficient to support an answer.
+One question gained a strict pass and three lost one. Of the 12 reference mismatches, ten displayed `UNKNOWN`, one declined to identify an approver and one withheld the valid invoice list. A consulted note does not always support a positive answer. The invoice list had no exact-text target, so its omission did not lower the 141/147 score.
 
-Among the 139 generated turns with an exact-text target, 100 matched before processing. App checks brought another 33 to the requested text. The eight direct replies also matched. The remaining six were full sentences about a named person's approval or denial. One Cyrillic follow-up contained a grammatical error.
+Of the 139 generated turns with exact targets, 98 matched before processing. The app brought another 35 to the requested text. The eight direct replies also matched. The six remaining differences were three full-sentence approvals, two individual denials and one refusal.
 
 ## Language and startup
 
-In a separate 22-turn test, the app made 20 model calls and handled two repeats directly. All 22 turns preserved the expected identifiers and references. The displayed format matched in 21 of 22 turns. The French answer used *gris* where the test expected *grise*. All 18 script checks passed. Six of the 20 generated replies matched the requested format before processing. These checks cover a limited set of phrases and languages.
+All 22 replies in the separate multilingual test matched the expected format, identifiers and saved references. All 18 script checks passed. The model matched the format unaided in six of its 20 replies. The app handled two repeats directly. These checks cover selected phrases and languages.
 
 | Measurement | Previous preview | This build |
 |---|---:|---:|
-| First page in a paired comparison, median of four launches each | 1.60 s | 1.55 s |
-| First cold model call | 135.6 s | 170.3 s |
-| Submit to correct answer visible in a separate cold browser trial | 144.5 s | 184.5 s |
-| Submit to correct answer visible with the model warm | 1.32 s | 1.34 s |
+| First page, median of four paired launches per build | 1.572 s | 1.535 s |
+| First cold model call | 170.3 s | 136.7 s |
+| Submit to first correct visible answer in a separate cold browser test | 184.5 s | 160.9 s |
+| Submit to correct visible answer with the model warm | 1.34 s | 1.28 s |
 
-The app now loads the PDF reader and image library on first use. The page appeared earlier in all four paired comparisons. The first answer took longer in the separate cold trial. The cold model call spent 69.3 seconds loading and 100.9 seconds processing the prompt. In five other trials, starting the model in advance gave a median first chat call of 2.05 seconds. The median from starting the test process through that first response was still 185.5 seconds. More paired runs are needed to tell how much of the difference will repeat.
+The page appeared earlier in all four paired launches. The cold model call spent 56.1 seconds loading and 80.6 seconds processing the prompt. In five preloaded trials the median first call took 1.97 seconds, but the median time from starting the test process through that response was 165.3 seconds. One cold browser run per build gives too little evidence to attribute the difference to a code change.
 
 ## Installation and recovery
 
-Two Windows builds produced identical private archives. The full run recorded 6,144 distinct Python passes, 1,834 JavaScript passes, two PowerShell probes and 12 browser walkthroughs. Two checks were skipped because of local script and symbolic-link permissions. Privacy and Plans passed again from the package. All 72 targeted Linux checks passed.
+Two Windows builds produced identical private archives. The full run recorded 6,435 distinct Python passes, 1,834 JavaScript passes, two PowerShell probes and 12 browser walkthroughs. Two checks were skipped because of local script and symbolic-link permissions. Privacy and Plans passed again from the package. All 80 targeted Linux checks passed.
 
 Use an approved 64-bit PowerShell 7.2 or later on Windows x64. The operator guide includes a version check for Windows PowerShell 5.1. Keep the existing execution policy intact.
 
-Local simulations covered recovery, switching users, interrupted calendar actions and reconnecting paired desks. We still need clean Windows installation, separate user logins, live service tests and delivery between two physical PCs.
+Local tests covered recovery, user isolation, interrupted calendar actions and reconnecting paired desks. Clean Windows installation, two real user logins, live service tests and delivery between two physical PCs remain unverified.
 
-The signing handoff can now check a return against the expected job ID. All 871 dependency entries matched the draft inventory. The check found 40 additional host files outside the installer selection. Independent approval is pending. All four scripts are unsigned and there was no eligible local signing certificate. **There is no trusted installer for distribution.**
+All 871 dependency entries matched the draft inventory. The check found 40 additional host files outside the installer selection. Independent approval is pending. All four scripts remain unsigned and no eligible local signing certificate was present. **There is no trusted installer for distribution.**
 
 ## Next five priorities
 
-1. **Invoice and account accuracy** — Integrate the withdrawal correction and repeat the full test and model comparison. Test current and retired accounts, ambiguous owners, stale replies and saved references across languages.
-2. **Trusted signing** — Obtain independent inventory approval and an authorized publisher identity. Sign and timestamp all four scripts. Check the exact returned package on clean Windows and reject delayed or mismatched returns.
-3. **Time to first answer** — Repeat matched cold and warm trials. Measure model loading, prompt processing and the first correct visible answer separately. Test immediate submission, cancellation and recovery.
-4. **Windows recovery** — Interrupt upgrade, repair and rollback under two logins. Verify that drafts, restore choices and shortcuts stay with the right user.
-5. **Connected actions** — Revoke mailbox or calendar access during a pending request. Check the original result before retrying. Re-pair two physical PCs and verify one delivery to the intended peer without transferring private notes.
-
+1. **Invoice and account accuracy** — Verify every exclusion case in both note orders on the next full build. Keep withdrawn approvals out of repeats. Check current and older identifiers, ambiguous names and leading zeros.
+2. **Trusted signing** — Obtain independent inventory approval and an authorized publisher identity. Sign and timestamp the four scripts, reject late or mismatched returns and check the final package on clean Windows.
+3. **First useful answer** — Repeat matched cold and warm runs. Separate loading, prompt processing and display. Test immediate questions, cancellation and recovery.
+4. **Windows recovery** — Interrupt upgrade, repair and rollback under two logins. Check drafts, restore choices and shortcuts for each user.
+5. **Connected actions** — Revoke mailbox or calendar consent during a pending action. Check the original result before retrying. Reconnect two PCs and verify one delivery to the intended desk.
